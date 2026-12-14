@@ -107,6 +107,12 @@ function routeActionObj(action, data) {
     case 'adminSaveModule':
       return handleAdminSaveModule(data);
 
+    case 'getQuizzes':
+      return handleGetQuizzes(data);
+
+    case 'adminSaveQuiz':
+      return handleAdminSaveQuiz(data);
+
     case 'saveStudentProgress':
       return handleSaveStudentProgress(data);
 
@@ -953,6 +959,124 @@ function handleAdminSaveModule(data) {
   }
 
   return { success: true, message: "Module saved to Google Sheet!" };
+}
+
+function normalizeQuizCourse_(course) {
+  var c = (course || "MAL TO ENG").toString().trim().toUpperCase();
+  return c.indexOf("HIND") >= 0 ? "HIND TO ENG" : "MAL TO ENG";
+}
+
+function ensureQuizzesSheet_(ss) {
+  var sheet = getFlexibleSheet(ss, "Quizzes");
+  if (!sheet) {
+    sheet = ss.insertSheet("Quizzes");
+    sheet.appendRow(["Course", "ModuleNumber", "QuestionsJSON", "UpdatedAt"]);
+  } else if (sheet.getLastRow() === 0) {
+    sheet.appendRow(["Course", "ModuleNumber", "QuestionsJSON", "UpdatedAt"]);
+  }
+  return sheet;
+}
+
+function handleGetQuizzes(data) {
+  try {
+    var ss = getMasteredSpreadsheet();
+    var sheet = getFlexibleSheet(ss, "Quizzes");
+    var malMap = {};
+    var hindiMap = {};
+    if (sheet && sheet.getLastRow() > 1) {
+      var rows = sheet.getDataRange().getValues();
+      for (var i = 1; i < rows.length; i++) {
+        var rowCourse = normalizeQuizCourse_(rows[i][0]);
+        var modKey = (rows[i][1] || "").toString().trim();
+        var rawJson = (rows[i][2] || "").toString().trim();
+        if (!modKey || !rawJson) continue;
+        try {
+          var parsedQs = JSON.parse(rawJson);
+          if (Array.isArray(parsedQs) && parsedQs.length > 0) {
+            if (rowCourse === "HIND TO ENG") {
+              hindiMap[modKey] = parsedQs;
+            } else {
+              malMap[modKey] = parsedQs;
+            }
+          }
+        } catch (parseErr) {}
+      }
+    }
+    var reqCourse = normalizeQuizCourse_(data && data.course);
+    return {
+      success: true,
+      course: reqCourse,
+      data: {
+        malayalam: malMap,
+        hindi: hindiMap
+      }
+    };
+  } catch (err) {
+    return { success: false, message: "Failed to load quizzes: " + err.toString() };
+  }
+}
+
+function handleAdminSaveQuiz(data) {
+  var lock = LockService.getScriptLock();
+  try {
+    lock.waitLock(10000);
+    var modNum = parseInt(data && data.moduleNumber, 10);
+    var questions = data && data.questions;
+    if (!modNum || modNum < 1 || modNum > 32 || !Array.isArray(questions)) {
+      return { success: false, message: "Valid moduleNumber (1-32) and questions array required" };
+    }
+    var course = normalizeQuizCourse_(data && data.course);
+    var sanitized = [];
+    for (var qIdx = 0; qIdx < questions.length; qIdx++) {
+      var q = questions[qIdx];
+      if (!q || !q.question || !Array.isArray(q.options) || q.options.length !== 4) continue;
+      var cIdx = parseInt(q.correctIndex, 10);
+      if (isNaN(cIdx) || cIdx < 0 || cIdx > 3) cIdx = 0;
+      sanitized.push({
+        id: qIdx + 1,
+        question: q.question.toString().trim(),
+        options: q.options.map(function(opt) { return (opt || "").toString(); }),
+        correctIndex: cIdx
+      });
+    }
+    if (sanitized.length === 0) {
+      return { success: false, message: "Quiz must contain at least 1 valid 4-option question" };
+    }
+
+    var ss = getMasteredSpreadsheet();
+    var sheet = ensureQuizzesSheet_(ss);
+    var rows = sheet.getDataRange().getValues();
+    var modKey = String(modNum);
+    var foundRow = -1;
+    for (var i = 1; i < rows.length; i++) {
+      if (normalizeQuizCourse_(rows[i][0]) === course && (rows[i][1] || "").toString().trim() === modKey) {
+        foundRow = i + 1;
+        break;
+      }
+    }
+
+    var now = new Date();
+    var rowValues = [course, modKey, JSON.stringify(sanitized), now];
+    if (foundRow > 0) {
+      sheet.getRange(foundRow, 1, 1, rowValues.length).setValues([rowValues]);
+    } else {
+      sheet.appendRow(rowValues);
+    }
+
+    return {
+      success: true,
+      course: course,
+      moduleNumber: modNum,
+      count: sanitized.length,
+      message: "Module " + modNum + " (" + course + ") saved (" + sanitized.length + " questions)!"
+    };
+  } catch (err) {
+    return { success: false, message: "Failed to save quiz: " + err.toString() };
+  } finally {
+    try {
+      lock.releaseLock();
+    } catch (e) {}
+  }
 }
 
 function handleApproveRequest(data) {
@@ -1816,14 +1940,21 @@ function handleSubmitQuizScore(data) {
 
     var adm = (data.admissionNumber || "").toString().trim().toUpperCase();
     var name = (data.studentName || data.name || "").toString().trim();
-    var modNum = parseInt(data.moduleNumber) || 1;
-    var score = parseInt(data.score) || 0;
-    var total = parseInt(data.total) || 0;
-    var pct = parseInt(data.percentage) || Math.round((score / (total || 1)) * 100);
+    var course = normalizeQuizCourse_(data.course);
+    var modNum = parseInt(data.moduleNumber, 10) || 1;
+    var score = parseInt(data.score, 10);
+    if (isNaN(score) || score < 0) score = 0;
+    var total = parseInt(data.total, 10);
+    if (isNaN(total) || total < 0) total = 0;
+    var pct = (data.percentage !== undefined && data.percentage !== null && data.percentage !== "")
+      ? parseInt(data.percentage, 10)
+      : Math.round((score / (total || 1)) * 100);
+    if (isNaN(pct) || pct < 0) pct = 0;
+    if (pct > 100) pct = 100;
     var passed = pct >= 70 ? "YES" : "NO";
     var now = new Date();
 
-    sheet.appendRow([now, adm, name, modNum, score, total, pct, passed]);
+    sheet.appendRow([now, adm, name, modNum, score, total, pct, passed, course]);
 
     // Update StudentProgress map as well
     var progSheet = getFlexibleSheet(ss, "StudentProgress");
@@ -1832,6 +1963,7 @@ function handleSubmitQuizScore(data) {
     }
     ensureStudentProgressHeaders(progSheet);
 
+    var returnProgObj = {};
     if (adm) {
       var pRows = progSheet.getDataRange().getValues();
       var pHeaders = pRows[0] || [];
@@ -1898,9 +2030,14 @@ function handleSubmitQuizScore(data) {
         newRow[dateCol] = now;
         progSheet.appendRow(newRow);
       }
+      returnProgObj = currentProgObj;
     }
 
-    return { success: true, message: "Quiz score recorded live in database!" };
+    return {
+      success: true,
+      message: "Quiz score recorded live in database!",
+      userProgress: returnProgObj
+    };
   } finally {
     try {
       lock.releaseLock();

@@ -1,27 +1,26 @@
 /**
- * Mastered Language Coach - 32-Mission Malayalam Quiz Bank
- * Aligned with Official 32-Mission Curriculum (Missions.pdf & curriculum.js)
- * Exactly 32 missions (keys "1" to "32"), 30 questions each = 960 questions total.
- * Schema: { id, question, questionMl, options: [4], correctIndex: 0..3 }
+ * Mastered Language Coach - 32-Module English Speaking & Grammar Quiz Bank (MAL TO ENG)
+ * Strictly aligned with Official 32-Module Curriculum PDFs
+ * Exactly 32 modules (keys "1" to "32"), 30 unique questions each = 960 questions total.
+ * Pure English grammar, vocabulary, mistake correction & spoken conversation questions (no translations).
+ * Schema: { id, question, options: [4], correctIndex: 0..3 }
  */
 const QUIZ_BANK = {
   "1": [
     {
       "id": 1,
-      "question": "What is the primary goal when introducing yourself in English?",
-      "questionMl": "ഇംഗ്ലീഷിൽ സ്വയം പരിചയപ്പെടുത്തുമ്പോൾ പ്രധാന ലക്ഷ്യം എന്താണ്?",
+      "question": "Which sentence correctly introduces your name in English?",
       "options": [
-        "A) To achieve confident English communication",
-        "B) To memorize complicated grammar rules",
-        "C) To read English literature fluently",
-        "D) To eliminate every spoken mistake immediately"
+        "A) My name Abdul.",
+        "B) My name is Abdul.",
+        "C) I name Abdul.",
+        "D) My name am Abdul."
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     {
       "id": 2,
-      "question": "Which helping verb is specifically paired with the subject pronoun 'I' in the present tense?",
-      "questionMl": "വർത്തമാനകാലത്തിൽ 'I' എന്ന സർവ്വനാമത്തോടൊപ്പം ഉപയോഗിക്കുന്ന സഹായക്രിയ ഏതാണ്?",
+      "question": "Which helping verb is always paired with the subject pronoun 'I' in the present tense?",
       "options": [
         "A) is",
         "B) am",
@@ -32,32 +31,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 3,
-      "question": "What is the literal meaning of the pronoun \"I\" as defined in the Malayalam explanation?",
-      "questionMl": "മലയാളം വിശദീകരണത്തിൽ നിർവ്വചിച്ചിരിക്കുന്നത് പോലെ \"I\" എന്ന പ്രൊനൗണിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "Complete the sentence to describe your feeling: 'I _____ excited to learn English.'",
       "options": [
-        "A) എനിക്ക്",
-        "B) എന്റെ",
-        "C) ഞാൻ",
-        "D) നമ്മൾ"
+        "A) is",
+        "B) are",
+        "C) am",
+        "D) be"
       ],
       "correctIndex": 2
     },
     {
       "id": 4,
-      "question": "Which sentence correctly pairs the pronoun 'I' with its present tense helping verb?",
-      "questionMl": "'I' എന്ന സർവ്വനാമത്തോടൊപ്പം ശരിയായ വർത്തമാനകാല ക്രിയ ഉപയോഗിച്ച വാക്യം ഏതാണ്?",
+      "question": "Which sentence is grammatically correct?",
       "options": [
-        "A) I is ready.",
-        "B) I are ready.",
-        "C) I be ready.",
-        "D) Whenever we use 'I', we always use 'am' (I am ready)"
+        "A) I is ready for the meeting.",
+        "B) I are ready for the meeting.",
+        "C) I be ready for the meeting.",
+        "D) I am ready for the meeting."
       ],
       "correctIndex": 3
     },
     {
       "id": 5,
       "question": "Which of the following sentences contains a grammatical error?",
-      "questionMl": "താഴെ പറയുന്ന വാക്യങ്ങളിൽ വ്യാകരണപരമായ തെറ്റുള്ളത് ഏതിലാണ്?",
       "options": [
         "A) I is happy.",
         "B) I am from Kerala.",
@@ -68,56 +64,51 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "What does the possessive word \"My\" mean according to the Malayalam translation guide?",
-      "questionMl": "മലയാളം വിവർത്തന ഗൈഡ് അനുസരിച്ച് \"My\" എന്ന വാക്കിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "Choose the correct possessive word to show something belongs to you: '_____ goal is to speak fluently.'",
       "options": [
-        "A) ഞാൻ",
-        "B) എന്റെ",
-        "C) നമ്മൾ",
-        "D) അവർ"
+        "A) I",
+        "B) My",
+        "C) Me",
+        "D) Am"
       ],
       "correctIndex": 1
     },
     {
       "id": 7,
-      "question": "What is the absolute definitive rule provided for choosing between the indefinite articles \"a\" and \"an\"?",
-      "questionMl": "അനിശ്ചിതകാല ആർട്ടിക്കിളുകളായ \"a\", \"an\" എന്നിവ തിരഞ്ഞെടുക്കുന്നതിനായി നൽകിയിട്ടുള്ള അന്തിമ നിയമം എന്താണ്?",
+      "question": "What rule determines whether to use the indefinite article 'a' or 'an'?",
       "options": [
-        "A) The choice is strictly determined by the first letter of the written word",
-        "B) Vowel letters always take \"a\", and consonant letters take \"an\"",
-        "C) The choice is completely based on the sound, not just the letter",
-        "D) Articles are selected based on whether the word is singular or plural"
+        "A) Whether the word is long or short",
+        "B) Whether the word is a person or a place",
+        "C) The opening sound (vowel sound vs consonant sound) of the word",
+        "D) Whether the sentence is positive or negative"
       ],
       "correctIndex": 2
     },
     {
       "id": 8,
-      "question": "Why does the word \"University\" properly take the article \"a\" (\"a university\") rather than \"an\"?",
-      "questionMl": "എന്തുകൊണ്ടാണ് \"University\" എന്ന വാക്ക് \"an\" എന്നതിന് പകരം \"a\" (\"a university\") എന്ന ആർട്ടിക്കിൾ സ്വീകരിക്കുന്നത്?",
+      "question": "Why does 'university' take 'a' ('a university') instead of 'an'?",
       "options": [
-        "A) Because it starts with a vowel letter",
-        "B) Because it refers to a specific geographic location",
-        "C) Because the letter 'U' is completely silent in speech",
-        "D) Because it sounds like a consonant sound (\"You-niversity\")"
+        "A) Because it starts with a silent vowel",
+        "B) Because it refers to a large building",
+        "C) Because it is a plural noun",
+        "D) Because it begins with a consonant sound ('you-niversity')"
       ],
       "correctIndex": 3
     },
     {
       "id": 9,
-      "question": "Why does the word \"Hour\" properly take the article \"an\" (\"an hour\")?",
-      "questionMl": "എന്തുകൊണ്ടാണ് \"Hour\" എന്ന വാക്ക് \"an\" (\"an hour\") എന്ന ആർട്ടിക്കിൾ സ്വീകരിക്കുന്നത്?",
+      "question": "Why does 'hour' take 'an' ('an hour') instead of 'a'?",
       "options": [
-        "A) Because the letter 'H' is silent, making it start with a vowel sound",
-        "B) Because it starts with a vowel letter",
-        "C) Because it represents a duration of time",
-        "D) Because it is an irregular noun phrase"
+        "A) Because the letter 'h' is silent, so it starts with a vowel sound",
+        "B) Because it is a four-letter word",
+        "C) Because it refers to time",
+        "D) Because all nouns ending in 'r' take 'an'"
       ],
       "correctIndex": 0
     },
     {
       "id": 10,
-      "question": "Complete the standard polite greeting: \"_____ to meet you.\"",
-      "questionMl": "സ്റ്റാൻഡേർഡ് ഗ്രീറ്റിംഗ് പാറ്റേൺ പൂർത്തിയാക്കുക: \"_____ to meet you.\"",
+      "question": "Complete the standard polite greeting: '_____ to meet you.'",
       "options": [
         "A) Fine",
         "B) Nice",
@@ -128,20 +119,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "What is the stated goal of Person B in the Example Conversation?",
-      "questionMl": "മാതൃകാ സംഭാഷണത്തിൽ ബി വ്യക്തിയുടെ പ്രഖ്യാപിത ലക്ഷ്യം എന്താണ്?",
+      "question": "Correct the sentence: 'I teacher.'",
       "options": [
-        "A) To travel around the world",
-        "B) To write perfect grammar books",
-        "C) To speak English confidently",
-        "D) To pass an upcoming exam"
+        "A) I am teacher.",
+        "B) My am a teacher.",
+        "C) I am a teacher.",
+        "D) I is a teacher."
       ],
       "correctIndex": 2
     },
     {
       "id": 12,
-      "question": "Correct the following common mistake: \"I from Kerala.\"",
-      "questionMl": "താഴെ പറയുന്ന പൊതുവായ തെറ്റ് തിരുത്തുക: \"I from Kerala.\"",
+      "question": "Correct the common mistake: 'I from Kerala.'",
       "options": [
         "A) My from Kerala.",
         "B) I is from Kerala.",
@@ -152,44 +141,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "What core mindset phrase should students remember if they make mistakes during practice?",
-      "questionMl": "പരിശീലനത്തിനിടയിൽ തെറ്റുകൾ വരുത്തിയാൽ വിദ്യാർത്ഥികൾ ഓർമ്മിക്കേണ്ട പ്രധാന മാനസികാവസ്ഥ വാചകം ഏതാണ്?",
+      "question": "Fix the verb error in this sentence: 'I are Abdul.'",
       "options": [
-        "A) Confidence comes before correctness",
-        "B) Correctness comes before confidence",
-        "C) Never speak with mistakes",
-        "D) Grammar rules must be perfect"
+        "A) I am Abdul.",
+        "B) I is Abdul.",
+        "C) My am Abdul.",
+        "D) I be Abdul."
       ],
       "correctIndex": 0
     },
     {
       "id": 14,
-      "question": "Which of the following is NOT a recommended point to include in the self-introduction practice?",
-      "questionMl": "സ്വയം പരിചയപ്പെടുത്തൽ പരിശീലനത്തിൽ ഉൾപ്പെടുത്താൻ ശുപാർശ ചെയ്യാത്ത പോയിന്റ് താഴെ പറയുന്നവയിൽ ഏതാണ്?",
+      "question": "Complete the polite phrase used to begin a self-introduction: 'Let me _____ myself.'",
       "options": [
-        "A) Your name and profession",
-        "B) Detailed financial background",
-        "C) One hobby and one goal",
-        "D) Why you joined this course"
+        "A) introducing",
+        "B) introduce",
+        "C) introduced",
+        "D) introduces"
       ],
       "correctIndex": 1
     },
     {
       "id": 15,
-      "question": "Complete the sentence using the correct Power Vocabulary word: \"Practice makes ___.\"",
-      "questionMl": "ശരിയായ പവർ വൊക്കാബുലറി വാക്ക് ഉപയോഗിച്ച് വാക്യം പൂർത്തിയാക്കുക: \"Practice makes ___.\"",
+      "question": "Fill in the blank with the correct article: 'He is _____ European businessman.'",
       "options": [
-        "A) Perfect",
-        "B) Success",
-        "C) Progress",
-        "D) Confident"
+        "A) an",
+        "B) am",
+        "C) a",
+        "D) are"
       ],
       "correctIndex": 2
     },
     {
       "id": 16,
-      "question": "Which word describes the feeling of being worried or anxious about speaking in front of others?",
-      "questionMl": "സംസാരിക്കുന്നതിനെക്കുറിച്ച് ആശങ്കയോ ഉത്കണ്ഠയോ ഉള്ള വികാരത്തെ സൂചിപ്പിക്കുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which word describes the feeling of being worried or anxious before speaking in front of others?",
       "options": [
         "A) Confident",
         "B) Energetic",
@@ -200,20 +185,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "What instruction is given regarding translation in the preparation for the live session?",
-      "questionMl": "ലൈവ് സെഷനായുള്ള തയ്യാറെടുപ്പിൽ വിവർത്തനത്തെക്കുറിച്ച് (translation) എന്ത് നിർദ്ദേശമാണ് നൽകിയിട്ടുള്ളത്?",
+      "question": "Fill in the blank with the correct article: 'She works as _____ engineer in Kochi.'",
       "options": [
-        "A) Don't translate from Malayalam. Speak naturally",
-        "B) Translate every sentence perfectly from Malayalam first",
-        "C) Write sentences down and translate them word-for-word",
-        "D) Consult a dictionary to verify every single word"
+        "A) an",
+        "B) a",
+        "C) is",
+        "D) my"
       ],
       "correctIndex": 0
     },
     {
       "id": 18,
-      "question": "Choose the vowel sound example that takes the article \"an\" from the options below:",
-      "questionMl": "താഴെ പറയുന്ന ഓപ്ഷനുകളിൽ നിന്ന് \"an\" എന്ന ആർട്ടിക്കിൾ സ്വീകരിക്കുന്ന വവ്വൽ സൗണ്ട് (vowel sound) ഉദാഹരണം തിരഞ്ഞെടുക്കുക:",
+      "question": "Which word begins with a vowel sound and therefore takes the article 'an'?",
       "options": [
         "A) European",
         "B) Opportunity",
@@ -224,8 +207,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 19,
-      "question": "Identify the word that matches the consonant sound rule for using the article \"a\":",
-      "questionMl": "“a” എന്ന ആർട്ടിക്കിൾ ഉപയോഗിക്കുന്നതിനുള്ള കോൺസണന്റ് സൗണ്ട് (consonant sound) നിയമവുമായി പൊരുത്തപ്പെടുന്ന വാക്ക് തിരിച്ചറിയുക:",
+      "question": "Identify the word that begins with a consonant sound and takes the article 'a':",
       "options": [
         "A) Apple",
         "B) Idea",
@@ -236,8 +218,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 20,
-      "question": "Fill in the blank: \"I have an ___ to present my thoughts today.\"",
-      "questionMl": "കോടി പൂരിപ്പിക്കുക: \"I have an ___ to present my thoughts today.\"",
+      "question": "Fill in the blank: 'I have an _____ to present my thoughts today.'",
       "options": [
         "A) Challenge",
         "B) Progress",
@@ -249,7 +230,6 @@ const QUIZ_BANK = {
     {
       "id": 21,
       "question": "How do you introduce yourself to a new colleague at work?",
-      "questionMl": "ജോലിസ്ഥലത്ത് ഒരു പുതിയ സഹപ്രവർത്തകനോട് സ്വയം പരിചയപ്പെടുത്തുന്ന ശരിയായ വാക്യം ഏതാണ്?",
       "options": [
         "A) Hello, I am Rahul and I am an accountant here.",
         "B) Hello, I Rahul and am an accountant.",
@@ -260,35 +240,32 @@ const QUIZ_BANK = {
     },
     {
       "id": 22,
-      "question": "The English vocabulary word 'Career' refers to:",
-      "questionMl": "'Career' എന്ന ഇംഗ്ലീഷ് വാക്ക് എന്തുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു:",
+      "question": "What does the word 'career' refer to?",
       "options": [
-        "A) A family dynamic",
-        "B) A person's professional or job journey",
-        "C) A grammatical term",
-        "D) A specific travel destination"
+        "A) A family celebration",
+        "B) A person's professional or work journey",
+        "C) A weekend hobby",
+        "D) A holiday destination"
       ],
       "correctIndex": 1
     },
     {
       "id": 23,
-      "question": "What does the Malayalam phrase \"സ്വയം കുറിച്ച് സംസാരിക്കുമ്പോൾ എപ്പോഴും ഉപയോഗിക്കണം\" refer to?",
-      "questionMl": "“സ്വയം കുറിച്ച് സംസാരിക്കുമ്പോൾ എപ്പോഴും ഉപയോഗിക്കണം” എന്ന മലയാളം വാചകം എന്തിനെയാണ് സൂചിപ്പിക്കുന്നത്?",
+      "question": "Choose the correct phrase to state your job: 'I work _____ a sales executive.'",
       "options": [
-        "A) My",
-        "B) Am",
-        "C) I",
-        "D) An"
+        "A) is",
+        "B) am",
+        "C) as",
+        "D) an"
       ],
       "correctIndex": 2
     },
     {
       "id": 24,
-      "question": "Which indefinite article is used before a profession starting with a vowel sound, like 'architect'?",
-      "questionMl": "'architect' പോലെ സ്വരാക്ഷര ശബ്ദത്തിൽ തുടങ്ങുന്ന തൊഴിൽപ്പേരിന് മുമ്പ് ഏത് ആർട്ടിക്കിളാണ് ഉപയോഗിക്കുന്നത്?",
+      "question": "Which indefinite article is used before a profession starting with a vowel sound, such as 'architect'?",
       "options": [
         "A) a",
-        "B) the",
+        "B) my",
         "C) at",
         "D) an"
       ],
@@ -296,8 +273,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 25,
-      "question": "How do you state your hometown when someone asks 'Where are you from?'",
-      "questionMl": "\"നിങ്ങൾ എവിടെ നിന്നാണ്?\" എന്ന് ചോദിക്കുമ്പോൾ നിങ്ങളുടെ സ്വദേശം പറയാൻ ഏത് വാക്യമാണ് ഉപയോഗിക്കുന്നത്?",
+      "question": "How do you state your hometown when someone asks, 'Where are you from?'",
       "options": [
         "A) I am from Kochi.",
         "B) I is from Kochi.",
@@ -308,8 +284,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "How do you describe your favorite hobby during a self-introduction?",
-      "questionMl": "സ്വയം പരിചയപ്പെടുത്തുമ്പോൾ നിങ്ങളുടെ വിനോദത്തെക്കുറിച്ച് (hobby) പറയാൻ അനുയോജ്യമായ വാക്യം ഏതാണ്?",
+      "question": "How do you describe your favourite hobby in a self-introduction?",
       "options": [
         "A) My hobby are reading books.",
         "B) My hobby is reading books.",
@@ -320,8 +295,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "Fill in the blank with the correct pronoun: \"_____ name is Sara and I am an engineer.\"",
-      "questionMl": "വിടവ് പൂരിപ്പിക്കുക: \"എന്റെ പേര് സാറ എന്നാണ്, ഞാൻ ഒരു എഞ്ചിനീയറാണ്.\"",
+      "question": "Fill in the blank with the correct possessive word: '_____ name is Sara and I am an engineer.'",
       "options": [
         "A) Me",
         "B) Mine",
@@ -332,8 +306,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "Which sentence is grammatically correct when introducing yourself?",
-      "questionMl": "സ്വയം പരിചയപ്പെടുത്തുമ്പോൾ വ്യാകരണപരമായി ശരിയായ വാക്യം ഏതാണ്?",
+      "question": "Which sentence is grammatically correct when introducing your profession?",
       "options": [
         "A) I am an web designer in Technopark.",
         "B) I is a web designer in Technopark.",
@@ -344,8 +317,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "How do you explain your primary goal for learning English?",
-      "questionMl": "ഇംഗ്ലീഷ് പഠിക്കുന്നതിന്റെ പ്രധാന ലക്ഷ്യം വ്യക്തമാക്കാൻ ഏത് വാക്യമാണ് ഉപയോഗിക്കുന്നത്?",
+      "question": "How do you explain your main objective for learning English?",
       "options": [
         "A) My goal is to speak English fluently and confidently.",
         "B) My goal are to speak English fluently.",
@@ -356,8 +328,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 30,
-      "question": "When someone says 'Nice to meet you', what is the most polite and natural response?",
-      "questionMl": "ഒരാൾ 'Nice to meet you' എന്ന് പറയുമ്പോൾ ഏറ്റവും അനുയോജ്യമായ മറുപടി എന്താണ്?",
+      "question": "When someone says 'Nice to meet you', what is the most polite and natural reply?",
       "options": [
         "A) I am fine.",
         "B) Nice to meet you too!",
@@ -370,8 +341,7 @@ const QUIZ_BANK = {
   "2": [
     {
       "id": 1,
-      "question": "Which pronoun is used to talk about a group of people including yourself?",
-      "questionMl": "നിങ്ങളുൾപ്പെടെയുള്ള ഒരു കൂട്ടം ആളുകളെക്കുറിച്ച് സംസാരിക്കാൻ ഏത് സർവ്വനാമമാണ് ഉപയോഗിക്കുന്നത്?",
+      "question": "Which pronoun is used to talk about a group of people that includes yourself?",
       "options": [
         "A) They",
         "B) She",
@@ -382,56 +352,51 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "What are the Malayalam meanings for the personal pronouns \"He\" and \"She\" respectively?",
-      "questionMl": "“He”, “She” എന്നീ പേഴ്സണൽ പ്രൊനൗണുകളുടെ മലയാളം അർത്ഥങ്ങൾ യഥാക്രമം എന്തൊക്കെയാണ്?",
+      "question": "Which pronoun correctly completes the sentence about one male person: '_____ is my brother.'?",
       "options": [
-        "A) അവൻ (He) / അവർ (She)",
-        "B) അവൾ (He) / അവൻ (She)",
-        "C) നമ്മൾ (He) / അവർ (She)",
-        "D) അവൻ (He) / അവൾ (She)"
+        "A) She",
+        "B) We",
+        "C) They",
+        "D) He"
       ],
       "correctIndex": 3
     },
     {
       "id": 3,
-      "question": "When should a student use the pronoun \"We\" based on the grammar rules?",
-      "questionMl": "വ്യാകരണ നിയമങ്ങൾ അനുസരിച്ച് ഒരു വിദ്യാർത്ഥി \"We\" എന്ന പ്രൊനൗൺ എപ്പോഴാണ് ഉപയോഗിക്കേണ്ടത്?",
+      "question": "Choose the correct sentence using 'We':",
       "options": [
-        "A) When talking about a collective group that includes oneself",
-        "B) When talking about a single male colleague far away",
-        "C) When talking exclusively about a group of third-party strangers",
-        "D) When introducing a single female teacher"
+        "A) We are classmates in the same batch.",
+        "B) We is classmates in the same batch.",
+        "C) We am classmates in the same batch.",
+        "D) We be classmates in the same batch."
       ],
       "correctIndex": 0
     },
     {
       "id": 4,
-      "question": "What is the exact translation of \"They\" provided in the Malayalam explanation?",
-      "questionMl": "മലയാളം വിശദീകരണത്തിൽ നൽകിയിട്ടുള്ള \"They\" എന്ന വാക്കിന്റെ കൃത്യമായ വിവർത്തനം എന്താണ്?",
+      "question": "Fill in the blank to describe a group of neighbours: '_____ live near the park.'",
       "options": [
-        "A) നമ്മൾ",
-        "B) അവർ",
-        "C) അവൻ",
-        "D) അവൾ"
+        "A) He",
+        "B) They",
+        "C) She",
+        "D) It"
       ],
       "correctIndex": 1
     },
     {
       "id": 5,
-      "question": "Which verbs correctly pair with singular pronouns (He/She/It) and plural pronouns (We/You/They)?",
-      "questionMl": "ഏകവചന സർവ്വനാമങ്ങളോടും (He/She/It) ബഹുവചന സർവ്വനാമങ്ങളോടും (We/You/They) ശരിയായി പൊരുത്തപ്പെടുന്ന ക്രിയകൾ ഏവ?",
+      "question": "Which helping verbs correctly pair with singular subjects (He/She/It) and plural subjects (We/You/They)?",
       "options": [
-        "A) Singular pronouns take 'are'; Plural pronouns take 'is'",
-        "B) Singular pronouns take 'am'; Plural pronouns take 'are'",
-        "C) Singular pronouns take 'is'; Plural pronouns take 'are'",
-        "D) Both singular and plural pronouns take 'is' exclusively"
+        "A) Singular takes 'are'; plural takes 'is'",
+        "B) Singular takes 'am'; plural takes 'are'",
+        "C) Singular takes 'is'; plural takes 'are'",
+        "D) Both singular and plural take 'is'"
       ],
       "correctIndex": 2
     },
     {
       "id": 6,
-      "question": "Identify the correct grammatical combination from the examples below:",
-      "questionMl": "താഴെ പറയുന്ന ഉദാഹരണങ്ങളിൽ നിന്ന് ശരിയായ വ്യാകരണ സംയോജനം തിരിച്ചറിയുക:",
+      "question": "Which sentence matches the subject and helping verb correctly?",
       "options": [
         "A) He are my friend.",
         "B) They is happy.",
@@ -442,11 +407,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "Correct the following common error: \"They is happy.\"",
-      "questionMl": "താഴെ പറയുന്ന പൊതുവായ തെറ്റ് തിരുത്തുക: \"They is happy.\"",
+      "question": "Correct the following common error: 'They is happy.'",
       "options": [
         "A) They are happy.",
-        "B) He is happy.",
+        "B) They is happily.",
         "C) They am happy.",
         "D) We is happy."
       ],
@@ -454,8 +418,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "Which of the following words describes a person you work with, as listed in the Power Vocabulary?",
-      "questionMl": "പവർ വൊക്കാബുലറിയിൽ ലിസ്റ്റ് ചെയ്തിട്ടുള്ള, നിങ്ങളോടൊപ്പം ജോലി ചെയ്യുന്ന ഒരു വ്യക്തിയെ വിവരിക്കുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which word describes a person who works with you at the same office?",
       "options": [
         "A) Neighbour",
         "B) Colleague",
@@ -466,20 +429,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "What does the Power Vocabulary word \"Generous\" mean conceptually?",
-      "questionMl": "“Generous” എന്ന പവർ വൊക്കാബുലറി വാക്കിന്റെ ആശയപരമായ അർത്ഥം എന്താണ്?",
+      "question": "Which word describes someone who waits calmly without getting angry or annoyed?",
       "options": [
-        "A) Showing absolute respect to elders",
-        "B) Having high levels of professional intelligence",
-        "C) Willing to give money, help, or kindness freely",
-        "D) Staying calm under stressful conditions"
+        "A) Careless",
+        "B) Rude",
+        "C) Patient",
+        "D) Nervous"
       ],
       "correctIndex": 2
     },
     {
       "id": 10,
-      "question": "Complete the Useful Sentence Pattern: \"They are ___.\"",
-      "questionMl": "ഉപയോഗപ്രദമായ ഈ വാക്യ ഘടന പൂർത്തിയാക്കുക: \"They are ___.\"",
+      "question": "Complete the sentence: 'They are _____.'",
       "options": [
         "A) neighbour",
         "B) a neighbours",
@@ -490,20 +451,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "Which English Power Usage is perfect for introducing a friend to another person?",
-      "questionMl": "ഒരു സുഹൃത്തിനെ മറ്റൊരു വ്യക്തിക്ക് പരിചയപ്പെടുത്താൻ ഏറ്റവും അനുയോജ്യമായ ഇംഗ്ലീഷ് പവർ യൂസേജ് ഏതാണ്?",
+      "question": "How do you politely introduce your friend to someone else?",
       "options": [
         "A) Let me introduce my friend.",
-        "B) He works with me.",
-        "C) They are from...",
-        "D) We study together."
+        "B) He are my friend.",
+        "C) This my friend is.",
+        "D) Introduce him me."
       ],
       "correctIndex": 0
     },
     {
       "id": 12,
-      "question": "How do you introduce your brother and his profession?",
-      "questionMl": "നിങ്ങളുടെ സഹോദരനെയും അദ്ദേഹത്തിന്റെ തൊഴിലിനെയും പരിചയപ്പെടുത്തുന്ന ശരിയായ വാക്യം ഏതാണ്?",
+      "question": "How do you introduce your brother and mention his job?",
       "options": [
         "A) He are my brother and he are a doctor.",
         "B) He is my brother and he is a doctor.",
@@ -514,20 +473,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "In the same Example Conversation, who are \"they\"?",
-      "questionMl": "അതേ മാതൃകാ സംഭാഷണത്തിൽ \"they\" എന്ന് ഉദ്ദേശിക്കുന്നത് ആരെയാണ്?",
+      "question": "Choose the correct sentence using 'are':",
       "options": [
-        "A) Classmates",
-        "B) Colleagues",
-        "C) Neighbours",
-        "D) Relatives"
+        "A) We is ready to start.",
+        "B) She are ready to start.",
+        "C) We are ready to start.",
+        "D) He are ready to start."
       ],
       "correctIndex": 2
     },
     {
       "id": 14,
-      "question": "Fix this sentence pattern mistake: \"She are a doctor.\"",
-      "questionMl": "ഈ വാക്യ ഘടനയിലെ തെറ്റ് തിരുത്തുക: \"She are a doctor.\"",
+      "question": "Fix the error in this sentence: 'She are a doctor.'",
       "options": [
         "A) She am a doctor.",
         "B) They are a doctor.",
@@ -538,32 +495,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "Choose the Power Vocabulary word that describes someone who is always happy and full of positive energy:",
-      "questionMl": "എപ്പോഴും സന്തോഷവാനായിരിക്കുകയും പോസിറ്റീവ് ഊർജ്ജം നിറഞ്ഞുനിൽക്കുകയും ചെയ്യുന്ന ഒരാളെ വിവരിക്കുന്ന പവർ വൊക്കാബുലറി വാക്ക് തിരഞ്ഞെടുക്കുക:",
+      "question": "Which word describes a person who always encourages and helps others succeed?",
       "options": [
-        "A) Cheerful",
-        "B) Polite",
-        "C) Patient",
-        "D) Responsible"
+        "A) Supportive",
+        "B) Unhelpful",
+        "C) Lazy",
+        "D) Selfish"
       ],
       "correctIndex": 0
     },
     {
       "id": 16,
-      "question": "Fill in the blank: \"We are happy to be ___.\"",
-      "questionMl": "കോടി പൂരിപ്പിക്കുക: \"We are happy to be ___.\"",
+      "question": "Fill in the blank with the right pronoun: '_____ is a pen on the desk.'",
       "options": [
-        "A) there",
-        "B) here",
-        "C) away",
-        "D) home"
+        "A) He",
+        "B) It",
+        "C) They",
+        "D) We"
       ],
       "correctIndex": 1
     },
     {
       "id": 17,
-      "question": "What pronoun should you use to talk about a single female person?",
-      "questionMl": "ഒരു സ്ത്രീയെക്കുറിച്ച് മാത്രം സംസാരിക്കാൻ നിങ്ങൾ ഏത് പ്രൊനൗൺ ആണ് ഉപയോഗിക്കേണ്ടത്?",
+      "question": "Which pronoun should you use to talk about one female person?",
       "options": [
         "A) He",
         "B) They",
@@ -574,20 +528,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "If you want to describe a person who behaves well and shows good manners, which vocabulary word fits best?",
-      "questionMl": "നന്നായി പെരുമാറുകയും നല്ല മര്യാദകൾ കാണിക്കുകയും ചെയ്യുന്ന ഒരാളെ വിവരിക്കാൻ ഏറ്റവും അനുയോജ്യമായ വാക്ക് ഏതാണ്?",
+      "question": "Which word describes a person who behaves well and shows good manners?",
       "options": [
-        "A) Intelligent",
-        "B) Successful",
-        "C) Hardworking",
+        "A) Rude",
+        "B) Impatient",
+        "C) Shy",
         "D) Polite"
       ],
       "correctIndex": 3
     },
     {
       "id": 19,
-      "question": "Which sentence correctly describes your best friend's supportive personality?",
-      "questionMl": "നിങ്ങളുടെ സുഹൃത്തിന്റെ നല്ല സ്വഭാവത്തെക്കുറിച്ച് പറയാൻ ഏറ്റവും അനുയോജ്യമായ വാക്യം ഏതാണ്?",
+      "question": "Which sentence correctly describes a kind and helpful friend?",
       "options": [
         "A) She is very kind and always helps others.",
         "B) She are very kind and always help others.",
@@ -598,8 +550,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 20,
-      "question": "Which pronoun represents a group that does NOT include the speaker?",
-      "questionMl": "സംസാരിക്കുന്ന വ്യക്തി ഉൾപ്പെടാത്ത ഒരു ഗ്രൂപ്പിനെ പ്രതിനിധീകരിക്കുന്ന പ്രൊനൗൺ ഏതാണ്?",
+      "question": "Which pronoun refers to a group of other people that does NOT include the speaker?",
       "options": [
         "A) We",
         "B) They",
@@ -610,32 +561,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 21,
-      "question": "Complete the sentence pattern: \"She is interested ___...\"",
-      "questionMl": "ഈ വാക്യ ഘടന പൂർത്തിയാക്കുക: \"She is interested ___...\"",
+      "question": "Complete the sentence to say your friend works in the same office as you: 'He works _____ me.'",
       "options": [
-        "A) at",
-        "B) on",
-        "C) in",
-        "D) for"
+        "A) is",
+        "B) are",
+        "C) with",
+        "D) am"
       ],
       "correctIndex": 2
     },
     {
       "id": 22,
-      "question": "What is the Malayalam meaning given for the structure containing the word \"We\"?",
-      "questionMl": "“We” എന്ന വാക്ക് ഉൾക്കൊള്ളുന്ന ഘടനയ്ക്ക് നൽകിയിട്ടുള്ള മലയാളം അർത്ഥം എന്താണ്?",
+      "question": "Fix the error in this sentence: 'He are my brother.'",
       "options": [
-        "A) അവർ",
-        "B) അവൻ",
-        "C) അവൾ",
-        "D) നമ്മൾ"
+        "A) He am my brother.",
+        "B) Him is my brother.",
+        "C) He be my brother.",
+        "D) He is my brother."
       ],
       "correctIndex": 3
     },
     {
       "id": 23,
-      "question": "How do you introduce two of your coworkers to a visitor?",
-      "questionMl": "നിങ്ങളുടെ രണ്ട് സഹപ്രവർത്തകരെ മറ്റൊരാൾക്ക് പരിചയപ്പെടുത്തുന്ന വാക്യം ഏതാണ്?",
+      "question": "How do you introduce two coworkers to a visitor?",
       "options": [
         "A) They are my colleagues from the marketing team.",
         "B) They is my colleagues from the marketing team.",
@@ -646,20 +594,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "Which vocabulary word means a person who manages a team or office?",
-      "questionMl": "ഒരു ടീമിനെയോ ഓഫീസിനെയോ നിയന്ത്രിക്കുന്ന വ്യക്തി എന്ന അർത്ഥം വരുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which word means a person who leads or supervises a team or department?",
       "options": [
-        "A) Colleague",
+        "A) Neighbour",
         "B) Manager",
-        "C) Friend",
-        "D) Classmate"
+        "C) Student",
+        "D) Driver"
       ],
       "correctIndex": 1
     },
     {
       "id": 25,
-      "question": "Fill in the blank: \"They are very ___.\"",
-      "questionMl": "കോടി പൂരിപ്പിക്കുക: \"They are very ___.\"",
+      "question": "Fill in the blank with the right adjective: 'She is very _____ to everyone she meets.'",
       "options": [
         "A) friend",
         "B) friendliness",
@@ -670,8 +616,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "Which pronoun correctly replaces 'Sarah' in the sentence: 'Sarah is an engineer'?",
-      "questionMl": "'Sarah is an engineer' എന്ന വാക്യത്തിൽ 'Sarah' എന്നതിന് പകരമായി ഉപയോഗിക്കേണ്ട സർവ്വനാമം ഏതാണ്?",
+      "question": "Which pronoun correctly replaces 'Sarah' in the sentence 'Sarah is an engineer'?",
       "options": [
         "A) He",
         "B) They",
@@ -682,8 +627,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "Which helping verb is correctly paired with the plural pronoun 'They' in the present tense?",
-      "questionMl": "വർത്തമാനകാലത്തിൽ 'They' എന്ന ബഹുവചന സർവ്വനാമത്തോടൊപ്പം ഉപയോഗിക്കുന്ന സഹായക്രിയ ഏതാണ്?",
+      "question": "Which helping verb pairs with the plural pronoun 'They' in the present tense?",
       "options": [
         "A) are",
         "B) is",
@@ -694,32 +638,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "Fill in the blank: \"My father and mother _____ teachers in a government school.\"",
-      "questionMl": "എന്റെ അച്ഛനും അമ്മയും അധ്യാപകരാണ് എന്ന് പറയാൻ:",
+      "question": "Fill in the blank: 'My father and mother _____ teachers in a government school.'",
       "options": [
         "A) is",
         "B) are",
         "C) am",
-        "D) was"
+        "D) be"
       ],
       "correctIndex": 1
     },
     {
       "id": 29,
-      "question": "How do you describe your sister's hobby?",
-      "questionMl": "നിങ്ങളുടെ സഹോദരിയുടെ വിനോദത്തെക്കുറിച്ച് പറയാൻ ശരിയായ വാക്യം ഏതാണ്?",
+      "question": "How do you describe a group of students studying together?",
       "options": [
-        "A) She love painting and classical music.",
-        "B) Her loves painting and classical music.",
-        "C) She loves painting and classical music.",
-        "D) She are loving painting."
+        "A) We studies together every evening.",
+        "B) We is studying together every evening.",
+        "C) We study together every evening.",
+        "D) We am study together every evening."
       ],
       "correctIndex": 2
     },
     {
       "id": 30,
       "question": "Which sentence correctly describes your classmate?",
-      "questionMl": "നിങ്ങളുടെ സഹപാഠിയെക്കുറിച്ച് വിവരിക്കുന്ന ശരിയായ വാക്യം ഏതാണ്?",
       "options": [
         "A) He are my classmate and he are very hardworking.",
         "B) Him is my classmate and is very hardworking.",
@@ -732,20 +673,18 @@ const QUIZ_BANK = {
   "3": [
     {
       "id": 1,
-      "question": "What do the verbs 'Have' and 'Has' express in English sentences?",
-      "questionMl": "ഇംഗ്ലീഷ് വാക്യങ്ങളിൽ 'Have', 'Has' എന്നിവ എന്തിനെയാണ് സൂചിപ്പിക്കുന്നത്?",
+      "question": "What do the verbs 'have' and 'has' show in sentences like 'I have a car' or 'She has a laptop'?",
       "options": [
-        "A) ഉണ്ട് / കൈവശമുണ്ട് (Possession)",
-        "B) വരും / പോകും (Movement)",
-        "C) ചെയ്യും / ചെയ്യണം (Action)",
-        "D) വേണം / അരുത് (Prohibition)"
+        "A) Possession or ownership",
+        "B) Past movement",
+        "C) Future predictions",
+        "D) Strict prohibition"
       ],
       "correctIndex": 0
     },
     {
       "id": 2,
-      "question": "Which of the following pronoun groups exclusively takes the verb \"Have\"?",
-      "questionMl": "താഴെ പറയുന്ന പ്രൊനൗൺ ഗ്രൂപ്പുകളിൽ \"Have\" എന്ന വെർബ് മാത്രം സ്വീകരിക്കുന്നത് ഏതാണ്?",
+      "question": "Which group of subjects uses the verb 'have' in the present tense?",
       "options": [
         "A) He, She, It",
         "B) I, You, We, They",
@@ -756,56 +695,51 @@ const QUIZ_BANK = {
     },
     {
       "id": 3,
-      "question": "When is it appropriate to use the demonstrative word \"This\"?",
-      "questionMl": "“This” എന്ന ഡെമോൺസ്ട്രേറ്റീവ് വാക്ക് ഉപയോഗിക്കുന്നത് എപ്പോഴാണ് അനുയോജ്യം?",
+      "question": "When do we use the demonstrative word 'this'?",
       "options": [
-        "A) For many things or people near you",
-        "B) For one person or one thing that is far from you",
-        "C) For one person or one thing that is near you",
-        "D) For many things or people far from you"
+        "A) For many things near you",
+        "B) For one thing far from you",
+        "C) For one person or thing near you",
+        "D) For many things far from you"
       ],
       "correctIndex": 2
     },
     {
       "id": 4,
-      "question": "What is the core geographical difference between using \"This\" and \"That\"?",
-      "questionMl": "“This”, “That” എന്നിവ ഉപയോഗിക്കുന്നതിലെ പ്രധാന ഭൂമിശാസ്ത്രപരമായ (അകലത്തെ അടിസ്ഥാനമാക്കിയുള്ള) വ്യത്യാസം എന്താണ്?",
+      "question": "What is the difference between 'this' and 'that'?",
       "options": [
-        "A) \"This\" is used for plural; \"That\" is used for singular",
-        "B) \"This\" is for formal settings; \"That\" is for informal settings",
-        "C) \"This\" is for family; \"That\" is for objects",
-        "D) \"This\" is for things near you; \"That\" is for things far from you"
+        "A) 'This' is plural; 'that' is singular",
+        "B) 'This' is formal; 'that' is informal",
+        "C) 'This' is for family; 'that' is for objects",
+        "D) 'This' is for one item near you; 'that' is for one item far from you"
       ],
       "correctIndex": 3
     },
     {
       "id": 5,
-      "question": "What is the Malayalam meaning of the plural demonstrative \"These\"?",
-      "questionMl": "“These” എന്ന ബഹുവചന ഡെമോൺസ്ട്രേറ്റീവിന്റെ മലയാളം അർത്ഥം എന്താണ്?",
+      "question": "Choose the correct demonstrative for multiple books in your hands: '_____ are my books.'",
       "options": [
-        "A) ഇവ",
-        "B) ഇത്",
-        "C) അത്",
-        "D) അവ"
+        "A) These",
+        "B) This",
+        "C) That",
+        "D) It"
       ],
       "correctIndex": 0
     },
     {
       "id": 6,
-      "question": "When should a speaker choose \"Those\" instead of \"These\"?",
-      "questionMl": "ഒരു സംസാരിക്കുന്ന വ്യക്തി \"These\" എന്നതിന് പകരം \"Those\" തിരഞ്ഞെടുക്കേണ്ടത് എപ്പോഴാണ്?",
+      "question": "When should you use 'those' instead of 'these'?",
       "options": [
-        "A) When the multiple people or things are near the speaker",
-        "B) When the multiple people or things are far from the speaker",
+        "A) When multiple people or things are near you",
+        "B) When multiple people or things are far from you",
         "C) When there is only one object far away",
-        "D) When the objects are inside a backpack"
+        "D) When holding a single pen"
       ],
       "correctIndex": 1
     },
     {
       "id": 7,
-      "question": "Identify the \"Common Mistake\" regarding the verb \"have/has\" from the options below:",
-      "questionMl": "താഴെ പറയുന്ന ഓപ്ഷനുകളിൽ നിന്ന് \"have/has\" വെർബ് സംബന്ധിച്ച \"Common Mistake\" (പൊതുവായ തെറ്റ്) തിരിച്ചറിയുക:",
+      "question": "Which sentence uses 'have' or 'has' INCORRECTLY?",
       "options": [
         "A) He has a car.",
         "B) I have a bike.",
@@ -816,20 +750,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "Correct this erroneous expression: \"I has a bike.\"",
-      "questionMl": "ഈ തെറ്റായ പ്രയോഗം തിരുത്തുക: \"I has a bike.\"",
+      "question": "Correct the following mistake: 'I has a bike.'",
       "options": [
-        "A) He has a bike.",
+        "A) I having a bike.",
         "B) I am a bike.",
-        "C) They has a bike.",
+        "C) I haves a bike.",
         "D) I have a bike."
       ],
       "correctIndex": 3
     },
     {
       "id": 9,
-      "question": "Which of the following represents an incorrect matching of a demonstrative word and a verb?",
-      "questionMl": "താഴെ പറയുന്നവയിൽ ഒരു ഡെമോൺസ്ട്രേറ്റീവ് വാക്കും വെർബും തമ്മിലുള്ള തെറ്റായ പൊരുത്തപ്പെടുത്തലിനെ പ്രതിനിധീകരിക്കുന്നത് ഏതാണ്?",
+      "question": "Which sentence has a demonstrative agreement error?",
       "options": [
         "A) This are my books.",
         "B) This is my phone.",
@@ -840,8 +772,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "Fix the following error sentence: \"Those is my friend.\"",
-      "questionMl": "താഴെ പറയുന്ന തെറ്റായ വാക്യം തിരുത്തുക: \"Those is my friend.\"",
+      "question": "Fix the error in this sentence: 'Those is my friend.'",
       "options": [
         "A) That are my friend.",
         "B) Those are my friends.",
@@ -852,56 +783,51 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "Which vocabulary word means a child of your aunt or uncle?",
-      "questionMl": "നിങ്ങളുടെ അമ്മായിയുടെയോ അമ്മാവന്റെയോ കുട്ടിയെ അർത്ഥമാക്കുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which family word refers to the child of your aunt or uncle?",
       "options": [
-        "A) Niece",
-        "B) Nephew",
+        "A) Brother",
+        "B) Uncle",
         "C) Cousin",
-        "D) Sibling"
+        "D) Parent"
       ],
       "correctIndex": 2
     },
     {
       "id": 12,
-      "question": "Select the correct English Power Usage to express that something belongs to you:",
-      "questionMl": "ഒരു സാധനം നിങ്ങളുടേതാണെന്ന് പ്രകടിപ്പിക്കുന്നതിനുള്ള ശരിയായ ഇംഗ്ലീഷ് പവർ യൂസേജ് തിരഞ്ഞെടുക്കുക:",
+      "question": "Which sentence naturally states that an item in your hand is yours?",
       "options": [
         "A) Those are yours.",
-        "B) That looks beautiful.",
-        "C) Take a look at this.",
+        "B) That looks far.",
+        "C) These is mine.",
         "D) This belongs to me."
       ],
       "correctIndex": 3
     },
     {
       "id": 13,
-      "question": "Complete the dialogue from the Example Conversation:",
-      "questionMl": "മാതൃകാ സംഭാഷണത്തിൽ നിന്നുള്ള ഡയലോഗ് പൂർത്തിയാക്കുക:",
+      "question": "Complete the dialogue: 'Do they have jobs?' -> 'Yes, _____.'",
       "options": [
         "A) they have jobs",
         "B) they has jobs",
         "C) those is jobs",
-        "D) we are jobs"
+        "D) they having jobs"
       ],
       "correctIndex": 0
     },
     {
       "id": 14,
-      "question": "What does the sentence pattern \"My family is very supportive\" emphasize?",
-      "questionMl": "“My family is very supportive” എന്ന വാക്യ ഘടന എന്തിനെയാണ് ഊന്നിപ്പറയുന്നത്?",
+      "question": "Complete the sentence with the word meaning helpful and encouraging: 'My family is very _____.'",
       "options": [
-        "A) A physical location of the home",
-        "B) A power vocabulary trait meaning helpful and encouraging",
-        "C) The exact number of family members",
-        "D) A specific historical event"
+        "A) relative",
+        "B) supportive",
+        "C) belong",
+        "D) owner"
       ],
       "correctIndex": 1
     },
     {
       "id": 15,
-      "question": "Choose the correct sentence that uses \"has\" with an animal or object:",
-      "questionMl": "ഒരു മൃഗത്തോടൊപ്പമോ വസ്തുവോടൊപ്പമോ \"has\" ഉപയോഗിക്കുന്ന ശരിയായ വാക്യം തിരഞ്ഞെടുക്കുക:",
+      "question": "Choose the correct sentence using 'has' for an animal or object:",
       "options": [
         "A) It have four legs.",
         "B) It is four legs.",
@@ -912,20 +838,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "What does the pronoun \"Those\" mean based on the Malayalam description?",
-      "questionMl": "മലയാളം വിവരണത്തിന്റെ അടിസ്ഥാനത്തിൽ \"Those\" എന്ന പ്രൊനൗണിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "Pointing to a building across the street, which sentence is correct?",
       "options": [
-        "A) ഇത്",
-        "B) അത്",
-        "C) ഇവ",
-        "D) അവ"
+        "A) These is my school.",
+        "B) Those is my school.",
+        "C) This are my school.",
+        "D) That is my school."
       ],
       "correctIndex": 3
     },
     {
       "id": 17,
-      "question": "Fill in the blank with the correct verb: \"We ___ a class today.\"",
-      "questionMl": "ശരിയായ വെർബ് ഉപയോഗിച്ച് കോടി പൂരിപ്പിക്കുക: \"We ___ a class today.\"",
+      "question": "Fill in the blank with the correct verb: 'We _____ a class today.'",
       "options": [
         "A) have",
         "B) has",
@@ -936,32 +860,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "What error is found in the sentence: \"That are my parents\"?",
-      "questionMl": "“That are my parents” എന്ന വാക്യത്തിൽ എന്ത് തെറ്റാണ് കണ്ടെത്താൻ കഴിയുന്നത്?",
+      "question": "Correct the mistake in 'That are my parents.'",
       "options": [
-        "A) \"parents\" must be singular",
-        "B) \"That\" should be replaced with \"Those\" and it should be \"Those are my parents\"",
-        "C) \"are\" must be changed to \"am\"",
-        "D) No error is present"
+        "A) That is my parents.",
+        "B) Those are my parents.",
+        "C) Those is my parents.",
+        "D) This are my parents."
       ],
       "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "Complete the sentence: \"You have a beautiful ___.\"",
-      "questionMl": "വാക്യം പൂർത്തിയാക്കുക: \"You have a beautiful ___.\"",
+      "question": "Fill in the blank to point out relatives standing across the hall: '_____ are my cousins.'",
       "options": [
-        "A) hair",
-        "B) laptop",
-        "C) smile",
-        "D) class"
+        "A) This",
+        "B) That",
+        "C) Those",
+        "D) It"
       ],
       "correctIndex": 2
     },
     {
       "id": 20,
-      "question": "Which sentence correctly expresses having a family member or possession?",
-      "questionMl": "കുടുംബാംഗത്തെയോ സ്വന്തം വസ്തുവിനെയോ സൂചിപ്പിക്കുന്ന ശരിയായ വാക്യം ഏതാണ്?",
+      "question": "Which sentence correctly states how many siblings you have?",
       "options": [
         "A) I having two brothers.",
         "B) I has two brothers.",
@@ -972,20 +893,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 21,
-      "question": "Which sentence correctly describes a special belonging you own?",
-      "questionMl": "നിങ്ങളുടെ പക്കലുള്ള വിലപ്പെട്ട ഒരു വസ്തുവിനെക്കുറിച്ച് പറയാൻ ശരിയായ വാക്യം ഏതാണ്?",
+      "question": "Which sentence correctly describes a watch you own?",
       "options": [
-        "A) I have a precious watch given by my grandfather.",
-        "B) I has a precious watch given by my grandfather.",
-        "C) I having a precious watch.",
-        "D) Mine have a precious watch."
+        "A) I have a valuable watch from my grandfather.",
+        "B) I has a valuable watch from my grandfather.",
+        "C) I having a valuable watch.",
+        "D) Mine have a valuable watch."
       ],
       "correctIndex": 0
     },
     {
       "id": 22,
-      "question": "Which sentence correctly uses 'has' for third-person singular?",
-      "questionMl": "'Has' ശരിയായി ഉപയോഗിച്ചിട്ടുള്ള മൂന്നാം പുരുഷ ഏകവചന വാക്യം ഏതാണ്?",
+      "question": "Which sentence correctly uses 'has' for a third-person singular subject?",
       "options": [
         "A) They has a new laptop.",
         "B) She has a new laptop.",
@@ -996,20 +915,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 23,
-      "question": "When describing things during practice, what is the golden rule for confidence?",
-      "questionMl": "പരിശീലനത്തിനിടയിൽ കാര്യങ്ങൾ വിവരിക്കുമ്പോൾ, ആത്മവിശ്വാസത്തിനായുള്ള സുവർണ്ണ നിയമം എന്താണ്?",
+      "question": "Choose the word that means 'worth a lot of money or very useful': 'This family ring is very _____ to me.'",
       "options": [
-        "A) Focus heavily on grammar rules before making a sound",
-        "B) Translate every single word systematically",
-        "C) Don't worry about mistakes; speak naturally",
-        "D) Speak only if you are 100% correct"
+        "A) relative",
+        "B) owner",
+        "C) valuable",
+        "D) belong"
       ],
       "correctIndex": 2
     },
     {
       "id": 24,
-      "question": "Which pronoun is matched correctly with the verb \"has\"?",
-      "questionMl": "ഏത് പ്രൊനൗൺ ആണ് \"has\" എന്ന വെർബുമായി ശരിയായി പൊരുത്തപ്പെടുന്നത്?",
+      "question": "Which pronoun must be paired with 'has'?",
       "options": [
         "A) You",
         "B) They",
@@ -1020,8 +937,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 25,
-      "question": "Complete the following sentence pattern: \"This is my ___ book.\"",
-      "questionMl": "താഴെ പറയുന്ന വാക്യ ഘടന പൂർത്തിയാക്കുക: \"This is my ___ book.\"",
+      "question": "Complete the sentence: 'This is my _____ book.'",
       "options": [
         "A) favourite",
         "B) has",
@@ -1032,20 +948,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "Which sentence correctly describes things that are near to you in the plural form?",
-      "questionMl": "അടുത്തുനിൽക്കുന്ന ഒന്നിലധികം വസ്തുക്കളെക്കുറിച്ച് പറയാൻ ഉപയോഗിക്കുന്ന വാക്യം ഏതാണ്?",
+      "question": "Which sentence correctly refers to plural books right next to you?",
       "options": [
-        "A) This are my favorite books.",
-        "B) These are my favorite books.",
-        "C) Those is my favorite books.",
-        "D) That are my favorite books."
+        "A) This are my favourite books.",
+        "B) These are my favourite books.",
+        "C) Those is my favourite books.",
+        "D) That are my favourite books."
       ],
       "correctIndex": 1
     },
     {
       "id": 27,
-      "question": "Fill in the blank with 'have' or 'has': \"My brother _____ two mobile phones.\"",
-      "questionMl": "\"എന്റെ സഹോദരന് രണ്ട് മൊബൈൽ ഫോണുകളുണ്ട്\" എന്ന് പറയാൻ ശരിയായ വാക്ക്:",
+      "question": "Fill in the blank with 'have' or 'has': 'My brother _____ two mobile phones.'",
       "options": [
         "A) have",
         "B) having",
@@ -1056,20 +970,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "How do you ask someone if they have a pen you can borrow?",
-      "questionMl": "\"നിങ്ങളുടെ കയ്യിൽ ഒരു പേനയുണ്ടോ?\" എന്ന് ഒരാളോട് ചോദിക്കാൻ:",
+      "question": "How do you ask someone if they own a pen you can borrow?",
       "options": [
         "A) Are you have a pen?",
-        "B) Have you a pen?",
-        "C) Does you have a pen?",
+        "B) Does you have a pen?",
+        "C) Has you a pen?",
         "D) Do you have a pen?"
       ],
       "correctIndex": 3
     },
     {
       "id": 29,
-      "question": "Which demonstrative pronoun is used for a single object that is far away from you?",
-      "questionMl": "അകലെയിരിക്കുന്ന ഒരൊറ്റ വസ്തുവിനെ ചൂണ്ടിക്കാണിക്കാൻ ഏത് വാക്കാണ് ഉപയോഗിക്കുന്നത്?",
+      "question": "Which demonstrative points to a single object far away from you?",
       "options": [
         "A) That",
         "B) This",
@@ -1080,8 +992,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 30,
-      "question": "Fill in the blank: \"We _____ a beautiful garden behind our house.\"",
-      "questionMl": "\"ഞങ്ങളുടെ വീടിന് പിന്നിൽ ഒരു മനോഹരമായ പൂന്തോട്ടമുണ്ട്\" എന്ന് പറയാൻ:",
+      "question": "Fill in the blank: 'We _____ a beautiful garden behind our house.'",
       "options": [
         "A) has",
         "B) have",
@@ -1094,44 +1005,40 @@ const QUIZ_BANK = {
   "4": [
     {
       "id": 1,
-      "question": "Which three core words are introduced in today's lesson as the most used in spoken English?",
-      "questionMl": "ഇന്നത്തെ പാഠഭാഗത്തിൽ ഇംഗ്ലീഷ് സംഭാഷണത്തിൽ ഏറ്റവും കൂടുതൽ ഉപയോഗിക്കുന്നതായി പരിചയപ്പെടുത്തുന്ന മൂന്ന് പ്രധാന വാക്കുകൾ ഏവ?",
+      "question": "Which sentence uses 'can' correctly to talk about a skill?",
       "options": [
-        "A) am, is, are",
-        "B) have, has, had",
-        "C) can, can’t, could",
-        "D) this, that, these"
+        "A) I can to speak English.",
+        "B) I can speaks English.",
+        "C) I can speak English.",
+        "D) I am can speak English."
       ],
       "correctIndex": 2
     },
     {
       "id": 2,
-      "question": "What does the word \"Can\" mean according to the Malayalam explanation?",
-      "questionMl": "മലയാളം വിശദീകരണം അനുസരിച്ച് \"Can\" എന്ന വാക്കിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "What does 'can't' express in the sentence 'She can't come today'?",
       "options": [
-        "A) കഴിയില്ല",
-        "B) വേണം",
-        "C) ചെയ്യാം",
-        "D) കഴിയും"
+        "A) Past possession",
+        "B) A polite order",
+        "C) Future obligation",
+        "D) Inability or that something is not possible"
       ],
       "correctIndex": 3
     },
     {
       "id": 3,
-      "question": "When do we systematically use the word \"Can\" in English grammar?",
-      "questionMl": "ഇംഗ്ലീഷ് വ്യാകരണത്തിൽ നമ്മൾ ഏത് സാഹചര്യത്തിലാണ് \"Can\" എന്ന വാക്ക് വ്യവസ്ഥാപിതമായി ഉപയോഗിക്കുന്നത്?",
+      "question": "When do we use the modal verb 'can' in everyday English?",
       "options": [
         "A) To talk about ability or skill",
-        "B) To talk about past actions",
-        "C) To ask for permission formally",
-        "D) To describe family possessions"
+        "B) To talk only about yesterday",
+        "C) To count plural objects",
+        "D) To show family ownership"
       ],
       "correctIndex": 0
     },
     {
       "id": 4,
-      "question": "Fill in the blank: \"She can ___ a car.\"",
-      "questionMl": "കോടി പൂരിപ്പിക്കുക: \"She can ___ a car.\"",
+      "question": "Fill in the blank: 'She can _____ a car.'",
       "options": [
         "A) drives",
         "B) drive",
@@ -1142,20 +1049,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "What is the Malayalam meaning of the grammatical word \"Can’t\"?",
-      "questionMl": "“Can’t” എന്ന വ്യാകരണ വാക്കിന്റെ മലയാളം അർത്ഥം എന്താണ്?",
+      "question": "Complete the negative ability sentence: 'I _____ swim yet, so I stay in the shallow water.'",
       "options": [
-        "A) കഴിയും",
-        "B) വരാം",
-        "C) കഴിയില്ല",
-        "D) ചെയ്യാം"
+        "A) can",
+        "B) could to",
+        "C) can't",
+        "D) am not"
       ],
       "correctIndex": 2
     },
     {
       "id": 6,
-      "question": "Fill in the blank: \"We can’t ___ you.\"",
-      "questionMl": "കോടി പൂരിപ്പിക്കുക: \"We can’t ___ you.\"",
+      "question": "Fill in the blank: 'We can't _____ you clearly because of the noise.'",
       "options": [
         "A) to hear",
         "B) hears",
@@ -1166,11 +1071,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "Which of the following is a polite way to ask for something or request help?",
-      "questionMl": "താഴെ പറയുന്നവയിൽ സഹായം ചോദിക്കുന്നതിനോ ഒരു കാര്യം ആവശ്യപ്പെടുന്നതിനോ ഉള്ള വിനയപൂർവ്വമായ മാർഗ്ഗം ഏതാണ്?",
+      "question": "Which modal verb makes a request sound especially polite: '_____ you help me?'",
       "options": [
         "A) Could",
-        "B) Can’t",
+        "B) Can't",
         "C) Am",
         "D) Have"
       ],
@@ -1178,20 +1082,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "Translate the contextual purpose of \"Could\" into Malayalam:",
-      "questionMl": "“Could” എന്ന വാക്കിന്റെ സന്ദർഭോചിതമായ ഉപയോഗ ലക്ഷ്യം മലയാളത്തിലേക്ക് വിവർത്തനം ചെയ്യുക:",
+      "question": "What is the speaker doing when asking 'Could you speak a little slowly?'",
       "options": [
-        "A) കഴിയില്ല എന്ന് പറയുമ്പോൾ ഉപയോഗിക്കുന്നു",
-        "B) വിനയത്തോടെ സഹായം ചോദിക്കുമ്പോൾ ഉപയോഗിക്കുന്നു",
-        "C) ഒരു കഴിവ് പറയുമ്പോൾ ഉപയോഗിക്കുന്നു",
-        "D) അനുവാദം കൊടുക്കുമ്പോൾ ഉപയോഗിക്കുന്നു"
+        "A) Describing a family member",
+        "B) Making a polite request",
+        "C) Talking about a past trip",
+        "D) Refusing an invitation"
       ],
       "correctIndex": 1
     },
     {
       "id": 9,
-      "question": "Fill in the blank to complete the polite request: \"Could you ___ that?\"",
-      "questionMl": "വിനയപൂർവ്വമായ ഈ അഭ്യർത്ഥന പൂർത്തിയാക്കാൻ കോടി പൂരിപ്പിക്കുക: \"Could you ___ that?\"",
+      "question": "Fill in the blank to complete the polite request: 'Could you _____ that?'",
       "options": [
         "A) to repeat",
         "B) repeating",
@@ -1202,20 +1104,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "Complete the sentence pattern: \"Could you explain ___?\"",
-      "questionMl": "ഈ വാക്യ ഘടന പൂർത്തിയാക്കുക: \"Could you explain ___?\"",
+      "question": "Complete the sentence pattern: 'Could you explain it _____ so everyone understands?'",
       "options": [
-        "A) slow",
-        "B) carefully",
-        "C) together",
-        "D) again"
+        "A) clear",
+        "B) clarity",
+        "C) clearing",
+        "D) clearly"
       ],
       "correctIndex": 3
     },
     {
       "id": 11,
-      "question": "Which natural spoken English phrase politely tells someone not to hurry?",
-      "questionMl": "തിടുക്കം കൂട്ടേണ്ടതില്ല എന്ന് മര്യാദയോടെ പറയാൻ ഉപയോഗിക്കുന്ന ഇംഗ്ലീഷ് പ്രയോഗം ഏതാണ്?",
+      "question": "Which natural English phrase tells someone there is no need to hurry?",
       "options": [
         "A) Take your time.",
         "B) I can to do it.",
@@ -1226,20 +1126,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "What is the correct response given by Person B when Person A asks \"Could you help me?\" in the Example Conversation?",
-      "questionMl": "മാതൃകാ സംഭാഷണത്തിൽ \"Could you help me?\" എന്ന് എ വ്യക്തി ചോദിക്കുമ്പോൾ ബി വ്യക്തി നൽകുന്ന ശരിയായ മറുപടി എന്താണ്?",
+      "question": "When someone asks, 'Could you help me?', what is a polite and natural reply?",
       "options": [
-        "A) Certainly",
-        "B) Of course",
-        "C) No problem",
-        "D) Thank you"
+        "A) I can't to help.",
+        "B) Of course! No problem.",
+        "C) Why you ask?",
+        "D) Yes, I am help."
       ],
       "correctIndex": 1
     },
     {
       "id": 13,
-      "question": "Identify the grammatically CORRECT sentence from the options below:",
-      "questionMl": "താഴെ പറയുന്ന ഓപ്ഷനുകളിൽ നിന്ന് വ്യാകരണപരമായി ശരിയായ വാക്യം തിരിച്ചറിയുക:",
+      "question": "Identify the grammatically CORRECT sentence:",
       "options": [
         "A) I can to speak English.",
         "B) He can drives.",
@@ -1250,20 +1148,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 14,
-      "question": "What is the error in the sentence \"She can’t to swim\"?",
-      "questionMl": "“She can’t to swim” എന്ന വാക്യത്തിലെ തെറ്റ് എന്താണ്?",
+      "question": "What is the error in the sentence 'She can't to swim'?",
       "options": [
-        "A) The word \"swim\" should be \"swims\"",
-        "B) \"She\" should be replaced with \"They\"",
-        "C) \"can’t\" should be changed to \"could\"",
-        "D) The word \"to\" should be removed"
+        "A) 'swim' should be 'swims'",
+        "B) 'She' should be 'They'",
+        "C) 'can't' should be 'am not'",
+        "D) The word 'to' must be removed"
       ],
       "correctIndex": 3
     },
     {
       "id": 15,
-      "question": "Correct the common mistake: \"Could you to help me?\"",
-      "questionMl": "பொതുവായ ഈ തെറ്റ് തിരുത്തുക: \"Could you to help me?\"",
+      "question": "Correct the common mistake: 'Could you to help me?'",
       "options": [
         "A) Could you help me?",
         "B) Could you helping me?",
@@ -1274,22 +1170,20 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "Fix this sentence structure error: \"He can drives.\"",
-      "questionMl": "ഈ വാക്യ ഘടനയിലെ തെറ്റ് പരിഹരിക്കുക: \"He can drives.\"",
+      "question": "Fix this verb form error: 'He can drives.'",
       "options": [
         "A) He can to drive.",
         "B) He can drive.",
         "C) He could drives.",
-        "D) He can’t to drive."
+        "D) He can't to drive."
       ],
       "correctIndex": 1
     },
     {
       "id": 17,
-      "question": "Complete the useful sentence pattern: \"We can learn ___.\"",
-      "questionMl": "ഉപയോഗപ്രദമായ ഈ വാക്യ ഘടന പൂർത്തിയാക്കുക: \"We can learn ___.\"",
+      "question": "Complete the sentence: 'We can learn _____.'",
       "options": [
-        "A) slowly",
+        "A) slow",
         "B) repeat",
         "C) together",
         "D) confident"
@@ -1298,92 +1192,84 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "Which of the following topics is NOT requested to talk about during the Speaking Practice phase?",
-      "questionMl": "സ്പീക്കിംഗ് പരിശീലന ഘട്ടത്തിൽ സംസാരിക്കാൻ ആവശ്യപ്പെടാത്ത വിഷയം താഴെ പറയുന്നവയിൽ ഏതാണ്?",
+      "question": "How do you ask your teacher politely for permission to ask a question?",
       "options": [
-        "A) Things you can do",
-        "B) Skills you want to learn",
-        "C) Ask your partner for help politely",
-        "D) Things your neighbors cannot do"
+        "A) I asking a question.",
+        "B) Can I to ask a question?",
+        "C) I asks a question now.",
+        "D) Can I ask a question?"
       ],
       "correctIndex": 3
     },
     {
       "id": 19,
-      "question": "Which modal verb is primarily used to express general physical or mental ability?",
-      "questionMl": "പൊതുവായ ശാരീരികമോ മാനസികമോ ആയ കഴിവ് പ്രകടിപ്പിക്കാൻ ഉപയോഗിക്കുന്ന മോഡൽ ക്രിയ ഏതാണ്?",
+      "question": "Which modal verb expresses a physical or mental ability in the present?",
       "options": [
         "A) Can",
-        "B) Must",
-        "C) Should",
-        "D) Might"
+        "B) Was",
+        "C) Did",
+        "D) Have"
       ],
       "correctIndex": 0
     },
     {
       "id": 20,
-      "question": "What golden advice is explicitly repeated during the Speaking Practice instructions?",
-      "questionMl": "സ്പീക്കിംഗ് പരിശീലന നിർദ്ദേശങ്ങൾക്കിടയിൽ വ്യക്തമായി ആവർത്തിച്ചു നൽകുന്ന സുവർണ്ണ ഉപദേശം എന്താണ്?",
+      "question": "Complete the encouraging sentence: 'Don't worry, you _____ do it if you practice daily.'",
       "options": [
-        "A) Focus perfectly on grammar rules first",
-        "B) Don’t worry about mistakes. Keep speaking confidently",
-        "C) Translate carefully from your native language",
-        "D) Stop speaking if you make any errors"
+        "A) can to",
+        "B) can",
+        "C) cans",
+        "D) coulds"
       ],
       "correctIndex": 1
     },
     {
       "id": 21,
-      "question": "Complete the English Power Usage: \"No problem, I can ___.\"",
-      "questionMl": "ഈ ഇംഗ്ലീഷ് പവർ യൂസേജ് പൂർത്തിയാക്കുക: \"No problem, I can ___.\"",
+      "question": "Which word means 'a natural skill or special ability to do something well'?",
       "options": [
-        "A) repeat",
-        "B) explain",
-        "C) help",
-        "D) learn"
+        "A) Repeat",
+        "B) Assist",
+        "C) Talent",
+        "D) Slowly"
       ],
       "correctIndex": 2
     },
     {
       "id": 22,
-      "question": "Which vocabulary word means to speak or act at a low speed?",
-      "questionMl": "കുറഞ്ഞ വേഗതയിൽ സംസാരിക്കുകയോ പ്രവർത്തിക്കുകയോ ചെയ്യുക എന്ന അർത്ഥം വരുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which adverb means 'at a gentle, unhurried speed'?",
       "options": [
         "A) Quickly",
         "B) Loudly",
-        "C) Softly",
+        "C) Carelessly",
         "D) Slowly"
       ],
       "correctIndex": 3
     },
     {
       "id": 23,
-      "question": "Fill in the blank using the correct vocabulary word: \"I want to ___ my English speaking skills.\"",
-      "questionMl": "ശരിയായ വൊക്കാബുലറി വാക്ക് ഉപയോഗിച്ച് കോടി പൂരിപ്പിക്കുക: \"I want to ___ my English speaking skills.\"",
+      "question": "Fill in the blank: 'I want to _____ my English speaking skills.'",
       "options": [
         "A) improve",
-        "B) repeat",
-        "C) talent",
+        "B) talent",
+        "C) ability",
         "D) experience"
       ],
       "correctIndex": 0
     },
     {
       "id": 24,
-      "question": "Fill in the blank: \"Could you open the ___?\"",
-      "questionMl": "കോടി പൂരിപ്പിക്കുക: \"Could you open the ___?\"",
+      "question": "Which sentence politely asks someone to repeat a sentence?",
       "options": [
-        "A) window",
-        "B) door",
-        "C) book",
-        "D) car"
+        "A) Repeat me fast.",
+        "B) Could you repeat that, please?",
+        "C) Could you to repeat that?",
+        "D) You repeating that now."
       ],
       "correctIndex": 1
     },
     {
       "id": 25,
-      "question": "Complete the sentence: \"They can't _____ English fluently yet.\"",
-      "questionMl": "വാക്യം പൂർത്തിയാക്കുക: \"അവർക്ക് ഇതുവരെ ഇംഗ്ലീഷ് നന്നായി സംസാരിക്കാൻ കഴിയില്ല.\"",
+      "question": "Complete the sentence: 'They can't _____ English fluently yet.'",
       "options": [
         "A) speaks",
         "B) spoken",
@@ -1394,20 +1280,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "How do you politely ask someone for help using 'could'?",
-      "questionMl": "ഒരാളോട് വളരെ മാന്യമായി സഹായം അഭ്യർത്ഥിക്കാൻ അനുയോജ്യമായ ചോദ്യം ഏതാണ്?",
+      "question": "Choose the grammatically correct polite request using 'Could':",
       "options": [
-        "A) Can you help me please with this bag?",
-        "B) Could you to help me with this bag?",
-        "C) Can you helping me with this bag?",
+        "A) Could you to help me with this bag?",
+        "B) Could you helping me with this bag?",
+        "C) Could you helps me with this bag?",
         "D) Could you please help me with this bag?"
       ],
       "correctIndex": 3
     },
     {
       "id": 27,
-      "question": "Fill in the blank: \"She _____ swim very well, so she goes to the pool every day.\"",
-      "questionMl": "അവൾക്ക് നന്നായി നീന്താൻ കഴിയും എന്ന് സൂചിപ്പിക്കാൻ ശരിയായ വാക്ക്:",
+      "question": "Fill in the blank: 'She _____ swim very well, so she practises at the pool every day.'",
       "options": [
         "A) can",
         "B) can't",
@@ -1418,10 +1302,9 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "Which sentence correctly expresses an inability to do something in spoken English?",
-      "questionMl": "ഒരു കാര്യം ചെയ്യാൻ കഴിയില്ല എന്ന് വ്യക്തമാക്കുന്ന ശരിയായ വാക്യം ഏതാണ്?",
+      "question": "Which sentence correctly expresses inability in English?",
       "options": [
-        "A) I can't to speak French, but I can.",
+        "A) I can't to speak French.",
         "B) I can't speak French, but I can speak English.",
         "C) I no can speak French.",
         "D) I cannot speaks French."
@@ -1430,20 +1313,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "How do you respond politely when someone asks 'Can you help me carry this box?'",
-      "questionMl": "സഹായം ചോദിക്കുമ്പോൾ സന്തോഷത്തോടെ സമ്മതിക്കുന്ന മാന്യമായ മറുപടി ഏതാണ്?",
+      "question": "How do you reply helpfully when a friend asks, 'Can you help me carry this box?'",
       "options": [
-        "A) No, I am busy always.",
-        "B) Can you carry yourself?",
+        "A) I am doing help.",
+        "B) No, I can to not.",
         "C) Yes, of course! I can help you.",
-        "D) I am doing help."
+        "D) You can carrying yourself."
       ],
       "correctIndex": 2
     },
     {
       "id": 30,
-      "question": "Fill in the blank: \"_____ you please repeat that question slowly?\"",
-      "questionMl": "ആ ചോദ്യം ഒന്നു കൂടി സാവധാനം ആവർത്തിക്കാമോ എന്ന് ചോദിക്കാൻ:",
+      "question": "Fill in the blank: '_____ you please repeat that question slowly?'",
       "options": [
         "A) Should to",
         "B) Are",
@@ -1456,8 +1337,7 @@ const QUIZ_BANK = {
   "5": [
     {
       "id": 1,
-      "question": "Which pronoun group is correctly matched with the grammar rule for \"have to\"?",
-      "questionMl": "“have to” എന്ന വ്യാകരണ നിയമവുമായി ശരിയായി പൊരുത്തപ്പെടുന്ന പ്രൊനൗൺ ഗ്രൂപ്പ് ഏതാണ്?",
+      "question": "Which pronoun group uses 'have to' (not 'has to') for present obligations?",
       "options": [
         "A) I, You, We, They",
         "B) He, She, It",
@@ -1468,20 +1348,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "What does the expression \"have to\" or \"has to\" mean in Malayalam?",
-      "questionMl": "“have to” അല്ലെങ്കിൽ “has to” എന്ന പ്രയോഗത്തിന്റെ മലയാളം അർത്ഥം എന്താണ്?",
+      "question": "Complete the sentence about a daily obligation: 'We _____ attend class on time.'",
       "options": [
-        "A) ചെയ്യേണ്ടി വന്നു",
-        "B) ചെയ്യേണ്ടതുണ്ട്",
-        "C) ചെയ്യുമായിരുന്നു",
-        "D) ചെയ്യണം"
+        "A) has to",
+        "B) have to",
+        "C) having to",
+        "D) should to"
       ],
       "correctIndex": 1
     },
     {
       "id": 3,
-      "question": "Which of the following sentences correctly matches a singular third-person pronoun with its verb?",
-      "questionMl": "താഴെ പറയുന്ന വാക്യങ്ങളിൽ സിംഗുലർ തേർഡ് പേഴ്‌സൺ പ്രൊനൗണും വെർബും ശരിയായി പൊരുത്തപ്പെടുന്നത് ഏതിലാണ്?",
+      "question": "Which sentence correctly matches a singular third-person subject with 'has to'?",
       "options": [
         "A) He have to study.",
         "B) They has to study.",
@@ -1492,68 +1370,62 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "When should you use the grammatical structure \"had to\"?",
-      "questionMl": "“had to” എന്ന വ്യാകരണ ഘടന നിങ്ങൾ എപ്പോഴാണ് ഉപയോഗിക്കേണ്ടത്?",
+      "question": "When do we use the structure 'had to'?",
       "options": [
         "A) To talk about future plans",
         "B) To give general advice to a friend",
-        "C) To describe a daily routine happening now",
-        "D) To talk about a responsibility in the past"
+        "C) To describe a current habit",
+        "D) To talk about a responsibility or necessity in the past"
       ],
       "correctIndex": 3
     },
     {
       "id": 5,
-      "question": "Translate the phrase into Malayalam: \"I had to work yesterday.\"",
-      "questionMl": "“I had to work yesterday” എന്ന വാചകം മലയാളത്തിലേക്ക് വിവർത്തനം ചെയ്യുക:",
+      "question": "Fill in the blank for a past duty: 'I _____ work overtime yesterday.'",
       "options": [
-        "A) എനിക്ക് ഇന്നലെ ജോലി ചെയ്യേണ്ടതുണ്ടായിരുന്നു (ജോലി ചെയ്യേണ്ടി വന്നു)",
-        "B) ഞാൻ ഇന്ന് ജോലി ചെയ്യണം",
-        "C) എനിക്ക് നാളെ ജോലി ചെയ്യേണ്ടതുണ്ട്",
-        "D) ഞാൻ ഇന്നലെ ജോലി ചെയ്യുകയായിരുന്നു"
+        "A) had to",
+        "B) have to",
+        "C) has to",
+        "D) should to"
       ],
       "correctIndex": 0
     },
     {
       "id": 6,
-      "question": "What is the primary purpose of using the word \"should\" in English communication?",
-      "questionMl": "ഇംഗ്ലീഷ് ആശയവിനിമയത്തിൽ \"should\" എന്ന വാക്ക് ഉപയോഗിക്കുന്നതിന്റെ പ്രധാന ഉദ്ദേശ്യം എന്താണ്?",
+      "question": "What is the main purpose of using 'should' in English?",
       "options": [
-        "A) To force someone to do a task past due",
-        "B) To give advice or suggestions",
-        "C) To ask for permission politely",
-        "D) To talk about a mandatory law"
+        "A) To describe a past necessity",
+        "B) To give friendly advice or suggestions",
+        "C) To ask for directions",
+        "D) To talk about ownership"
       ],
       "correctIndex": 1
     },
     {
       "id": 7,
-      "question": "What does the modal verb 'should' express in English sentences?",
-      "questionMl": "ഇംഗ്ലീഷിൽ 'should' എന്ന മോഡൽ വെർബ് എന്തിനെയാണ് സൂചിപ്പിക്കുന്നത്?",
+      "question": "Complete the guidance sentence: 'You _____ drink more water every day.'",
       "options": [
-        "A) Compulsion",
-        "B) Ability",
-        "C) Advice or suggestion",
-        "D) Past habit"
+        "A) has to",
+        "B) had to",
+        "C) should",
+        "D) shoulds"
       ],
       "correctIndex": 2
     },
     {
       "id": 8,
-      "question": "Complete the Useful Sentence Pattern: \"I have to wake up ___.\"",
-      "questionMl": "ഉപയോഗപ്രദമായ ഈ വാക്യ ഘടന പൂർത്തിയാക്കുക: \"I have to wake up ___.\"",
+      "question": "Complete the sentence about a work schedule: 'I have to _____ for the client meeting before 9 AM.'",
       "options": [
-        "A) daily",
-        "B) priority",
-        "C) discipline",
-        "D) early"
+        "A) priority",
+        "B) routine",
+        "C) habit",
+        "D) prepare"
       ],
       "correctIndex": 3
     },
     {
       "id": 9,
-      "question": "Complete the advice pattern: \"You should practise English ___.\"",
-      "questionMl": "ഈ ഉപദേശ ഘടന പൂർത്തിയാക്കുക: \"You should practise English ___.\"",
+      "question": "Complete the advice pattern: 'You should practise English _____.'",
       "options": [
         "A) daily",
         "B) yesterday",
@@ -1564,8 +1436,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "Correct the following common mistake: \"He have to study.\"",
-      "questionMl": "താഴെ പറയുന്ന പൊതുവായ തെറ്റ് തിരുത്തുക: \"He have to study.\"",
+      "question": "Correct the following common mistake: 'He have to study.'",
       "options": [
         "A) He is study.",
         "B) He has to study.",
@@ -1576,8 +1447,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "Correct the following error regarding the use of \"has to\": \"I has to go.\"",
-      "questionMl": "“has to” എന്നതിന്റെ ഉപയോഗവുമായി ബന്ധപ്പെട്ട താഴെ പറയുന്ന തെറ്റ് തിരുത്തുക: \"I has to go.\"",
+      "question": "Fix the error in 'I has to go.'",
       "options": [
         "A) I had to went.",
         "B) I should to go.",
@@ -1588,8 +1458,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "Fix the sentence structure error: \"You should to practise.\"",
-      "questionMl": "ഈ വാക്യ ഘടനയിലെ തെറ്റ് പരിഹരിക്കുക: \"You should to practise.\"",
+      "question": "Fix the structure error: 'You should to practise.'",
       "options": [
         "A) You should practising.",
         "B) You has to practise.",
@@ -1600,20 +1469,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "Identify the mistake in the sentence: \"I had to went.\"",
-      "questionMl": "“I had to went” എന്ന വാക്യത്തിലെ തെറ്റ് എന്താണ്?",
+      "question": "What is the mistake in 'I had to went'?",
       "options": [
-        "A) \"went\" should be replaced with the base form \"go\"",
-        "B) \"I\" should be replaced with \"He\"",
-        "C) \"had to\" should be changed to \"has to\"",
-        "D) \"went\" should be changed to \"gone\""
+        "A) 'went' should be the base verb 'go'",
+        "B) 'I' should be 'He'",
+        "C) 'had to' should be 'has to'",
+        "D) 'went' should be 'gone'"
       ],
       "correctIndex": 0
     },
     {
       "id": 14,
-      "question": "Correct this sentence pattern: \"She should studies.\"",
-      "questionMl": "ഈ വാക്യ ഘടന ശരിയാക്കുക: \"She should studies.\"",
+      "question": "Correct this sentence: 'She should studies.'",
       "options": [
         "A) She have to study.",
         "B) She should study.",
@@ -1624,8 +1491,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "Which sentence correctly gives friendly advice to a colleague who is feeling unwell?",
-      "questionMl": "അസുഖം ബാധിച്ച സുഹൃത്തിന് ഉപദേശം നൽകാൻ ഏറ്റവും അനുയോജ്യമായ വാക്യം ഏതാണ്?",
+      "question": "Which sentence gives friendly advice to someone who feels unwell?",
       "options": [
         "A) You have to see a doctor yesterday.",
         "B) You had to seeing a doctor.",
@@ -1636,56 +1502,51 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "What response does Person B give to the question \"What should I do to improve my English?\" in the conversation?",
-      "questionMl": "സംഭാഷണത്തിൽ \"What should I do to improve my English?\" എന്ന ചോദ്യത്തിന് ബി വ്യക്തി നൽകുന്ന മറുപടി എന്താണ്?",
+      "question": "How do you answer politely when a friend asks, 'What should I do to improve my English?'",
       "options": [
-        "A) You have to go to work.",
-        "B) I had to visit the hospital.",
-        "C) She has to study every evening.",
+        "A) You should to speaking every day.",
+        "B) You has to practise every day.",
+        "C) You had to practise yesterday.",
         "D) You should practise speaking every day."
       ],
       "correctIndex": 3
     },
     {
       "id": 17,
-      "question": "Where did Person B have to go yesterday according to the example conversation?",
-      "questionMl": "മാതൃകാ സംഭാഷണം അനുസരിച്ച് ഇന്നലെ ബി വ്യക്തിക്ക് എവിടെയാണ് പോകേണ്ടി വന്നത്?",
+      "question": "Choose the correct word for a planned meeting at a fixed time with a doctor or client:",
       "options": [
-        "A) To the hospital",
-        "B) To the office",
-        "C) To the school",
-        "D) To the market"
+        "A) Appointment",
+        "B) Advice",
+        "C) Balance",
+        "D) Suggestion"
       ],
       "correctIndex": 0
     },
     {
       "id": 18,
-      "question": "Which vocabulary word refers to a fixed time limit by which something must be completed?",
-      "questionMl": "ഒരു കാര്യം ചെയ്തു തീർക്കേണ്ട അവസാന സമയപരിധിയെ സൂചിപ്പിക്കുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which word refers to a fixed time limit by which a task must be finished?",
       "options": [
-        "A) Schedule",
+        "A) Suggestion",
         "B) Deadline",
-        "C) Routine",
+        "C) Balance",
         "D) Delay"
       ],
       "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "What does the vocabulary word \"Priority\" mean?",
-      "questionMl": "“Priority” എന്ന വൊക്കാബുലറി വാക്കിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "Which word means 'something that is more important than other things and must be done first'?",
       "options": [
-        "A) ഒരു സാധാരണ ശീലം",
-        "B) കഴിഞ്ഞകാല ഉത്തരവാദിത്തം",
-        "C) എറ്റവും പ്രാധാന്യമുള്ള കാര്യം (മുൻഗണന)",
-        "D) ഒരു നിശ്ചിത അപ്പോയിന്റ്മെന്റ്"
+        "A) Excuse",
+        "B) Delay",
+        "C) Priority",
+        "D) Guess"
       ],
       "correctIndex": 2
     },
     {
       "id": 20,
-      "question": "Fill in the blank: \"It’s important to ___ your work.\"",
-      "questionMl": "കോടി പൂരിപ്പിക്കുക: \"It’s important to ___ your work.\"",
+      "question": "Fill in the blank: 'It is important to _____ your work before the meeting.'",
       "options": [
         "A) duty",
         "B) should",
@@ -1696,8 +1557,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 21,
-      "question": "Fill in the blank: \"They have to wear ___ at school.\"",
-      "questionMl": "കോടി പൂരിപ്പിക്കുക: \"They have to wear ___ at school.\"",
+      "question": "Fill in the blank: 'They have to wear _____ at school.'",
       "options": [
         "A) uniforms",
         "B) homework",
@@ -1708,20 +1568,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 22,
-      "question": "Complete the Power Usage phrase: \"Make it a ___.\"",
-      "questionMl": "ഈ പവർ യൂസേജ് വാചകം പൂർത്തിയാക്കുക: \"Make it a ___.\"",
+      "question": "Complete the advice about building daily discipline: 'You should make English practice a daily _____.'",
       "options": [
-        "A) discipline",
+        "A) excuse",
         "B) habit",
-        "C) priority",
-        "D) deadline"
+        "C) delay",
+        "D) trouble"
       ],
       "correctIndex": 1
     },
     {
       "id": 23,
-      "question": "Which of the following is a correct sentence template for plural third-person pronouns?",
-      "questionMl": "താഴെ പറയുന്നവയിൽ ബഹുവചന തേർഡ് പേഴ്‌സൺ പ്രൊനൗണുകൾക്കുള്ള ശരിയായ വാക്യ ഘടന ഏതാണ്?",
+      "question": "Which sentence correctly expresses an obligation for a group ('They')?",
       "options": [
         "A) They has to complete the project.",
         "B) They should to complete the project.",
@@ -1732,8 +1590,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "Which sentence correctly describes a past obligation that you had to fulfill yesterday?",
-      "questionMl": "ഇന്നലെ നിർബന്ധമായും ചെയ്യേണ്ടിവന്ന ഒരു കാര്യത്തെക്കുറിച്ച് പറയുന്ന ശരിയായ വാക്യം ഏതാണ്?",
+      "question": "Which sentence correctly describes a past duty from yesterday?",
       "options": [
         "A) I have to submit my project report yesterday.",
         "B) I has to submit my project report yesterday.",
@@ -1744,11 +1601,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 25,
-      "question": "Choose the correct sentence that represents a past duty:",
-      "questionMl": "കഴിഞ്ഞകാല കടമയെ പ്രതിനിധീകരിക്കുന്ന ശരിയായ വാക്യം തിരഞ്ഞെടുക്കുക:",
+      "question": "Choose the sentence that correctly describes a past obligation:",
       "options": [
-        "A) She had to leave early.",
-        "B) She has to leave early today.",
+        "A) She had to leave early yesterday.",
+        "B) She has to leave early yesterday.",
         "C) She should to leave early.",
         "D) She have to leave early."
       ],
@@ -1756,8 +1612,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "Complete the pattern: \"We should ___ everyone.\"",
-      "questionMl": "ഈ ഘടന പൂർത്തിയാക്കുക: \"We should ___ everyone.\"",
+      "question": "Complete the sentence: 'We should _____ everyone.'",
       "options": [
         "A) to respect",
         "B) respect",
@@ -1768,20 +1623,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "What does the Malayalam definition \"ചെയ്യേണ്ടി വന്നു\" match with?",
-      "questionMl": "“ചെയ്യേണ്ടി വന്നു” എന്ന മലയാളം അർത്ഥം ഏത് ഘടനയുമായാണ് പൊരുത്തപ്പെടുന്നത്?",
+      "question": "Which word means 'a promise or firm decision to do something regularly'?",
       "options": [
-        "A) have to",
-        "B) has to",
-        "C) had to",
-        "D) should"
+        "A) Delay",
+        "B) Complaint",
+        "C) Commitment",
+        "D) Mistake"
       ],
       "correctIndex": 2
     },
     {
       "id": 28,
-      "question": "Fill in the blank: \"He _____ wake up early tomorrow because he has an exam.\"",
-      "questionMl": "നാളെ പരീക്ഷയുള്ളതുകൊണ്ട് അവന് നേരത്തെ എഴുന്നേൽക്കണം:",
+      "question": "Fill in the blank: 'He _____ wake up early tomorrow because he has an exam.'",
       "options": [
         "A) have to",
         "B) had to",
@@ -1792,8 +1645,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "Which sentence correctly expresses a work responsibility using 'have to'?",
-      "questionMl": "ജോലിസ്ഥലത്തെ ഒരു ഉത്തരവാദിത്തത്തെക്കുറിച്ച് പറയുന്ന ശരിയായ വാക്യം ഏതാണ്?",
+      "question": "Which sentence correctly expresses a team responsibility using 'have to'?",
       "options": [
         "A) We have to attend the team meeting at 10 AM.",
         "B) We has to attend the team meeting at 10 AM.",
@@ -1804,8 +1656,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 30,
-      "question": "Fill in the blank: \"You _____ drive carefully when the roads are wet.\"",
-      "questionMl": "റോഡിൽ വെള്ളമുള്ളപ്പോൾ നിങ്ങൾ ശ്രദ്ധിച്ച് വണ്ടിയോടിക്കണം എന്ന് ഉപദേശിക്കാൻ:",
+      "question": "Fill in the blank to give safety advice: 'You _____ drive carefully when the roads are wet.'",
       "options": [
         "A) had to",
         "B) should",
@@ -1818,23 +1669,21 @@ const QUIZ_BANK = {
   "6": [
     {
       "id": 1,
-      "question": "What is the grammatical function of expressions like 'Would you please' and 'I would like to'?",
-      "questionMl": "'Would you please', 'I would like to' തുടങ്ങിയ പ്രയോഗങ്ങളുടെ വ്യാകരണപരമായ പ്രവർത്തനം എന്താണ്?",
+      "question": "What is the communicative function of 'Would you please...' and 'I would like to...'?",
       "options": [
-        "A) Talking about professional routines",
-        "B) Asking structural past tense WH questions",
-        "C) Making polite requests, expressing wishes, and talking about possibilities",
-        "D) Describing items possessed by your family"
+        "A) Describing past childhood stories",
+        "B) Giving strict orders",
+        "C) Making polite requests and expressing wishes",
+        "D) Naming family possessions"
       ],
       "correctIndex": 2
     },
     {
       "id": 2,
-      "question": "Which group of modal verbs is used for polite requests and future possibilities?",
-      "questionMl": "മര്യാദയുള്ള അഭ്യർത്ഥനകൾക്കും സാധ്യതകൾക്കും ഉപയോഗിക്കുന്ന മോഡൽ ക്രിയകൾ ഏവ?",
+      "question": "Which group of expressions is used for polite requests, wishes, permission, and possibilities?",
       "options": [
-        "A) can, can't, could, should",
-        "B) have to, has to, had to, should",
+        "A) am, is, are, was",
+        "B) have to, has to, had to",
         "C) who, what, where, why",
         "D) would, would like to, may, might"
       ],
@@ -1842,32 +1691,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 3,
-      "question": "In the polite request 'Would you please help me?', what is 'Would' used for?",
-      "questionMl": "'Would you please help me?' എന്ന വാക്യത്തിൽ 'Would' എന്തിനാണ് ഉപയോഗിക്കുന്നത്?",
+      "question": "In 'Would you help me?', what is 'Would' used for?",
       "options": [
-        "A) For polite requests",
-        "B) To talk about past habits",
-        "C) To express complete certainty",
-        "D) To show sudden anger"
+        "A) Making a polite request",
+        "B) Talking about a past habit",
+        "C) Expressing 100% certainty",
+        "D) Giving an angry command"
       ],
       "correctIndex": 0
     },
     {
       "id": 4,
-      "question": "What is the Malayalam meaning of the polite request: \"Would you help me?\"",
-      "questionMl": "“Would you help me?” എന്ന വിനയപൂർവ്വമായ അഭ്യർത്ഥനയുടെ മലയാളം അർത്ഥം എന്താണ്?",
+      "question": "How do you ask a classmate for help politely using 'Would'?",
       "options": [
-        "A) ഞാൻ നിങ്ങളെ സഹായിക്കണോ?",
-        "B) ദയവായി എന്നെ സഹായിക്കാമോ?",
-        "C) നിങ്ങൾക്ക് എന്നെ സഹായിക്കാൻ കഴിയില്ലേ?",
-        "D) അവൻ എന്നെ സഹായിക്കും"
+        "A) Would you helps me?",
+        "B) Would you help me, please?",
+        "C) Would you to help me?",
+        "D) Would help me you?"
       ],
       "correctIndex": 1
     },
     {
       "id": 5,
-      "question": "What structure should you use to express a wish or preference?",
-      "questionMl": "ഒരു ആഗ്രഹമോ മുൻഗണനയോ പ്രകടിപ്പിക്കാൻ നിങ്ങൾ ഏത് ഘടനയാണ് ഉപയോഗിക്കേണ്ടത്?",
+      "question": "Which structure is used to express a polite wish or preference?",
       "options": [
         "A) May",
         "B) Might",
@@ -1878,68 +1724,62 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "Translate this wish into English: \"എനിക്ക് ഇംഗ്ലീഷ് പഠിക്കാൻ ആഗ്രഹമുണ്ട്.\"",
-      "questionMl": "“എനിക്ക് ഇംഗ്ലീഷ് പഠിക്കാൻ ആഗ്രഹമുണ്ട്” എന്ന വാചകം ഇംഗ്ലീഷിലേക്ക് വിവർത്തനം ചെയ്യുക:",
+      "question": "Which sentence expresses a polite wish to study?",
       "options": [
-        "A) I can speak English.",
-        "B) I might learn English tomorrow.",
-        "C) I have to learn English now.",
+        "A) I would like learn English.",
+        "B) I would likes to learn English.",
+        "C) I like to would learn English.",
         "D) I would like to learn English."
       ],
       "correctIndex": 3
     },
     {
       "id": 7,
-      "question": "What are the two primary uses of the modal verb 'May'?",
-      "questionMl": "'May' എന്ന മോഡൽ വെർബിന്റെ രണ്ട് പ്രധാന ഉപയോഗങ്ങൾ ഏവ?",
+      "question": "What are the two main uses of the modal verb 'may'?",
       "options": [
-        "A) Asking permission and expressing possibility",
-        "B) Obligation and necessity",
-        "C) Past action and future continuous",
-        "D) Refusal and command"
+        "A) Asking for permission and expressing possibility",
+        "B) Past obligation and duty",
+        "C) Counting plural nouns",
+        "D) Describing finished past stories"
       ],
       "correctIndex": 0
     },
     {
       "id": 8,
-      "question": "Translate the possibility sentence: \"It may rain today.\"",
-      "questionMl": "“It may rain today” എന്ന വാക്യം വിവർത്തനം ചെയ്യുക:",
+      "question": "Complete the possibility sentence: 'Look at those clouds; it _____ rain today.'",
       "options": [
-        "A) ഇന്ന് മഴ പെയ്തേക്കാം (ചെറിയ സാധ്യത)",
-        "B) ഇന്ന് മഴ പെയ്യാൻ സാധ്യതയുണ്ട്",
-        "C) ഇന്നലെ മഴ പെയ്തു",
-        "D) ഇന്ന് മഴ പെയ്യണം"
+        "A) may to",
+        "B) may",
+        "C) would like",
+        "D) mays"
       ],
       "correctIndex": 1
     },
     {
       "id": 9,
-      "question": "What is the difference between \"May\" and \"Might\" when talking about possibilities?",
-      "questionMl": "സാധ്യതകളെക്കുറിച്ച് സംസാരിക്കുമ്പോൾ \"May\", \"Might\" എന്നിവ തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?",
+      "question": "How do 'may' and 'might' compare when expressing possibility?",
       "options": [
-        "A) \"May\" shows past actions; \"Might\" shows future actions",
-        "B) \"May\" is completely informal; \"Might\" is strictly formal",
-        "C) \"Might\" is used for a smaller possibility than \"May\"",
-        "D) There is absolutely no difference between them"
+        "A) 'May' is only past; 'might' is only present",
+        "B) 'May' is rude; 'might' is polite",
+        "C) 'Might' usually expresses a smaller or more tentative possibility than 'may'",
+        "D) 'Might' requires 'to' after it"
       ],
       "correctIndex": 2
     },
     {
       "id": 10,
-      "question": "Translate this smaller possibility into English: \"ഞാൻ വൈകിയേക്കാം.\"",
-      "questionMl": "“ഞാൻ വൈകിയേക്കാം” എന്ന വാചകം ഇംഗ്ലീഷിലേക്ക് വിവർത്തനം ചെയ്യുക:",
+      "question": "Which sentence correctly uses 'might' for a smaller possibility?",
       "options": [
-        "A) I am late today.",
-        "B) I would like to be late.",
-        "C) May I be late?",
-        "D) I might be late."
+        "A) I might to be late today.",
+        "B) She might comes tomorrow.",
+        "C) They mights not join us.",
+        "D) I might be a little late today."
       ],
       "correctIndex": 3
     },
     {
       "id": 11,
-      "question": "Which word from the Power Vocabulary list means to ask someone to come to a social event or meeting?",
-      "questionMl": "ഒരു സാമൂഹിക പരിപാടിക്കോ മീറ്റിംഗിനോ ഒരാളെ ക്ഷണിക്കുക എന്ന അർത്ഥം വരുന്ന പവർ വൊക്കാബുലറിയിലെ വാക്ക് ഏതാണ്?",
+      "question": "Which verb means 'to politely ask someone to come to an event or meeting'?",
       "options": [
         "A) Invite",
         "B) Accept",
@@ -1950,8 +1790,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "Fill in the blank with the correct phrase: \"___ you mind helping me move this?\"",
-      "questionMl": "ശരിയായ പദപ്രയോഗം ഉപയോഗിച്ച് കോടി പൂരിപ്പിക്കുക: \"___ you mind helping me move this?\"",
+      "question": "Fill in the blank: '_____ you mind helping me move this table?'",
       "options": [
         "A) May",
         "B) Would",
@@ -1962,44 +1801,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "What is the short, natural contraction pattern for \"I would like to...\" taught in Power Usages?",
-      "questionMl": "പവർ യൂസേജിൽ പഠിപ്പിക്കുന്ന \"I would like to...\" എന്നതിന്റെ ചുരുക്കരൂപം ഏതാണ്?",
+      "question": "What is the natural short contraction for 'I would like to...'?",
       "options": [
-        "A) I’m like to…",
-        "B) I’ve like to…",
-        "C) I’d like to…",
-        "D) I’ll like to…"
+        "A) I'm like to...",
+        "B) I've like to...",
+        "C) I'd like to...",
+        "D) I'll like to..."
       ],
       "correctIndex": 2
     },
     {
       "id": 14,
-      "question": "In the Example Conversation, what is the English phrase for \"അതെ, സന്തോഷത്തോടെ\"?",
-      "questionMl": "മാതൃകാ സംഭാഷണത്തിൽ \"അതെ, സന്തോഷത്തോടെ\" എന്നതിനുള്ള ഇംഗ്ലീഷ് വാചകം ഏതാണ്?",
+      "question": "When someone asks, 'Would you like some coffee?', what is an enthusiastic polite reply?",
       "options": [
-        "A) Of course.",
-        "B) No problem.",
-        "C) Certainly.",
-        "D) Yes, I’d love to."
+        "A) Give me coffee.",
+        "B) I might coffee.",
+        "C) Would you coffee.",
+        "D) Yes, I'd love to!"
       ],
       "correctIndex": 3
     },
     {
       "id": 15,
-      "question": "Correct the following common mistake: \"I would like learn English.\"",
-      "questionMl": "താഴെ പറയുന്ന പൊതുവായ തെറ്റ് തിരുത്തുക: \"I would like learn English.\"",
+      "question": "Correct the common mistake: 'I would like learn English.'",
       "options": [
         "A) I would like to learn English.",
         "B) I would like learning English.",
-        "C) I would likes tea.",
+        "C) I would likes to learn English.",
         "D) I may to learn English."
       ],
       "correctIndex": 0
     },
     {
       "id": 16,
-      "question": "Correct this permission mistake: \"May I to come in?\"",
-      "questionMl": "അനുവാദം ചോദിക്കുന്നതിലെ ഈ തെറ്റ് തിരുത്തുക: \"May I to come in?\"",
+      "question": "Correct this permission mistake: 'May I to come in?'",
       "options": [
         "A) May I coming in?",
         "B) May I come in?",
@@ -2010,8 +1845,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "Fix the sentence structure error: \"He might comes.\"",
-      "questionMl": "ഈ വാക്യ ഘടനയിലെ തെറ്റ് പരിഹരിക്കുക: \"He might comes.\"",
+      "question": "Fix the verb error: 'He might comes.'",
       "options": [
         "A) He might to come.",
         "B) He may comes.",
@@ -2022,8 +1856,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "Fix this question pattern mistake: \"Would you likes tea?\"",
-      "questionMl": "ഈ ചോദ്യ ഘടനയിലെ തെറ്റ് പരിഹരിക്കുക: \"Would you likes tea?\"",
+      "question": "Fix this question mistake: 'Would you likes tea?'",
       "options": [
         "A) Would you to like tea?",
         "B) May you like tea?",
@@ -2034,32 +1867,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 19,
-      "question": "Complete the Useful Sentence Pattern: \"We might visit Kochi ___.\"",
-      "questionMl": "ഉപയോഗപ്രദമായ ഈ വാക്യ ഘടന പൂർത്തിയാക്കുക: \"We might visit Kochi ___.\"",
+      "question": "Complete the polite sentence: 'They _____ not join us for dinner tonight.'",
       "options": [
-        "A) next week",
-        "B) today",
-        "C) yesterday",
-        "D) perhaps"
+        "A) might",
+        "B) might to",
+        "C) would like",
+        "D) mights"
       ],
       "correctIndex": 0
     },
     {
       "id": 20,
-      "question": "Which vocabulary word means to politely say 'no' to an invitation or offer?",
-      "questionMl": "ഒരു ക്ഷണമോ ഓഫറോ മാന്യമായി നിരസിക്കുക എന്ന അർത്ഥം വരുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which verb means 'to say no politely to an invitation or offer'?",
       "options": [
         "A) Accept",
-        "B) Decline",
-        "C) Postpone",
-        "D) Inquire"
+        "B) Refuse",
+        "C) Invite",
+        "D) Welcome"
       ],
       "correctIndex": 1
     },
     {
       "id": 21,
-      "question": "Fill in the blank: \"It’s ___ that Ahmed will arrive later.\"",
-      "questionMl": "കോടി പൂരിപ്പിക്കുക: \"It’s ___ that Ahmed will arrive later.\"",
+      "question": "Fill in the blank: 'It's _____ that Ahmed will arrive later this evening.'",
       "options": [
         "A) refuse",
         "B) decision",
@@ -2070,11 +1900,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 22,
-      "question": "Complete the conversation pattern: \"May I sit here? Yes, you ___.\"",
-      "questionMl": "ഈ സംഭാഷണ ശൈലി പൂർത്തിയാക്കുക: \"May I sit here? Yes, you ___.\"",
+      "question": "Complete the permission reply: 'May I sit here?' -> 'Yes, you _____.'",
       "options": [
         "A) would",
-        "B) might",
+        "B) might to",
         "C) like to",
         "D) may"
       ],
@@ -2082,8 +1911,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 23,
-      "question": "Select the correct sentence that describes a wish for a group:",
-      "questionMl": "ഒരു ഗ്രൂപ്പിന്റെ ആഗ്രഹത്തെ വിവരിക്കുന്ന ശരിയായ വാക്യം തിരഞ്ഞെടുക്കുക:",
+      "question": "Select the correct sentence expressing a group wish:",
       "options": [
         "A) We would like to join the course.",
         "B) We would like join the course.",
@@ -2094,20 +1922,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "Complete the Power Usage phrase: \"No problem, ___.\"",
-      "questionMl": "ഈ പവർ യൂസേജ് വാചകം പൂർത്തിയാക്കുക: \"No problem, ___.\"",
+      "question": "Complete the polite response: 'Could you pass the salt, please?' -> '_____! Here you go.'",
       "options": [
-        "A) Of course",
-        "B) I’d love to",
-        "C) Certainly",
-        "D) It might happen"
+        "A) It might happen",
+        "B) Certainly",
+        "C) Refuse",
+        "D) I might"
       ],
       "correctIndex": 1
     },
     {
       "id": 25,
-      "question": "How do you politely invite a coworker for a cup of coffee?",
-      "questionMl": "ഒരു സഹപ്രവർത്തകനെ കാപ്പി കുടിക്കാൻ മാന്യമായി ക്ഷണിക്കുന്നത് എങ്ങനെയാണ്?",
+      "question": "How do you politely invite a colleague to join you for coffee?",
       "options": [
         "A) Will you having coffee with me?",
         "B) May you drink coffee now?",
@@ -2118,8 +1944,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "Fill in the blank: \"Would you ___ that?\"",
-      "questionMl": "കോടി പൂരിപ്പിക്കുക: \"Would you ___ that?\"",
+      "question": "Fill in the blank: 'Would you _____ that again, please?'",
       "options": [
         "A) repeating",
         "B) repeats",
@@ -2130,32 +1955,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "Which word means the act of choosing or making up your mind?",
-      "questionMl": "ഒരു തീരുമാനം എടുക്കുക എന്ന അർത്ഥം വരുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which word means 'the choice or conclusion you make after thinking carefully'?",
       "options": [
         "A) Decision",
-        "B) Opportunity",
-        "C) Chance",
+        "B) Guest",
+        "C) Perhaps",
         "D) Permission"
       ],
       "correctIndex": 0
     },
     {
       "id": 28,
-      "question": "How do you politely ask permission to leave an office meeting early?",
-      "questionMl": "മീറ്റിംഗിൽ നിന്ന് നേരത്തെ പോകാൻ മാന്യമായി അനുവാദം ചോദിക്കുന്നത് എങ്ങനെ?",
+      "question": "How do you politely ask permission to leave a meeting early?",
       "options": [
         "A) Would I leave early today?",
-        "B) May I leave early today, sir?",
-        "C) Might I leave today early?",
-        "D) I will leave early today."
+        "B) May I leave early today, please?",
+        "C) May I to leave early today?",
+        "D) I leaving early today."
       ],
       "correctIndex": 1
     },
     {
       "id": 29,
-      "question": "Complete the sentence to express a possibility: \"Take an umbrella; it _____ rain later today.\"",
-      "questionMl": "മഴ പെയ്യാൻ സാധ്യതയുണ്ട് എന്ന് പറയാൻ ശരിയായ വാക്ക്:",
+      "question": "Complete the sentence to express a slight chance: 'Take an umbrella; it _____ rain later today.'",
       "options": [
         "A) would to",
         "B) must to",
@@ -2166,8 +1988,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 30,
-      "question": "What is the most polite way to order water in a café using 'would like'?",
-      "questionMl": "കഫേയിൽ മാന്യമായി ഒരു ഗ്ലാസ്സ് വെള്ളം ആവശ്യപ്പെടാൻ:",
+      "question": "What is the most polite way to order water in a cafe?",
       "options": [
         "A) I want water quickly.",
         "B) Give me water now.",
@@ -2180,8 +2001,7 @@ const QUIZ_BANK = {
   "7": [
     {
       "id": 1,
-      "question": "Which question word is used when asking about a place or location?",
-      "questionMl": "ഒരു സ്ഥലത്തെക്കുറിച്ച് ചോദിക്കാൻ ഉപയോഗിക്കുന്ന ചോദ്യ വാക്ക് ഏതാണ്?",
+      "question": "Which question word is used to ask about a place or location?",
       "options": [
         "A) Where",
         "B) When",
@@ -2192,44 +2012,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "What is the word \"Who\" used to ask about in English grammar focus?",
-      "questionMl": "ഇംഗ്ലീഷ് വ്യാകരണത്തിൽ \"Who\" എന്ന വാക്ക് എന്തിനെക്കുറിച്ച് ചോദിക്കാനാണ് ഉപയോഗിക്കുന്നത്?",
+      "question": "What does the question word 'Who' ask about?",
       "options": [
         "A) A location or place",
         "B) A person",
-        "C) A time frame",
+        "C) A time of day",
         "D) A hidden reason"
       ],
       "correctIndex": 1
     },
     {
       "id": 3,
-      "question": "What is the Malayalam meaning of the question word \"Whom\"?",
-      "questionMl": "“Whom” എന്ന ചോദ്യ വാക്കിന്റെ മലയാളം അർത്ഥം എന്താണ്?",
+      "question": "Which question word is used formally for the object (receiver) of an action: '_____ should I contact?'",
       "options": [
-        "A) ആര്",
-        "B) എവിടെ",
-        "C) ആരെ",
-        "D) എന്ത്"
+        "A) Whose",
+        "B) Where",
+        "C) Whom",
+        "D) When"
       ],
       "correctIndex": 2
     },
     {
       "id": 4,
       "question": "In natural everyday spoken English, which question word is most commonly used when asking about a person?",
-      "questionMl": "ദൈനംദിന സംസാര ഇംഗ്ലീഷിൽ ഒരു വ്യക്തിയെക്കുറിച്ച് ചോദിക്കാൻ സാധാരണയായി ഏത് വാക്കാണ് ഉപയോഗിക്കുന്നത്?",
       "options": [
-        "A) Whom is preferred in casual speech",
-        "B) Both are used identically in speech",
-        "C) Neither word should be used spoken aloud",
-        "D) Who is most commonly used in spoken English"
+        "A) Whom is always used casually",
+        "B) Whose replaces Who",
+        "C) Which is used for people",
+        "D) Who is most commonly used in everyday speech"
       ],
       "correctIndex": 3
     },
     {
       "id": 5,
       "question": "Which question word is specifically used to ask about time?",
-      "questionMl": "സമയത്തെക്കുറിച്ച് ചോദിക്കാൻ പ്രത്യേകമായി ഉപയോഗിക്കുന്ന ചോദ്യ വാക്ക് ഏതാണ്?",
       "options": [
         "A) When",
         "B) Where",
@@ -2240,44 +2056,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "What does the question word 'Where' mean in Malayalam?",
-      "questionMl": "'Where' എന്ന ഇംഗ്ലീഷ് ചോദ്യ വാക്കിന്റെ മലയാള അർത്ഥം എന്താണ്?",
+      "question": "Complete the location question: '_____ is your office located?'",
       "options": [
-        "A) എപ്പോൾ (When)",
-        "B) എവിടെ (Where)",
-        "C) എന്തുകൊണ്ട് (Why)",
-        "D) എങ്ങനെ (How)"
+        "A) When",
+        "B) Where",
+        "C) Why",
+        "D) Whom"
       ],
       "correctIndex": 1
     },
     {
       "id": 7,
-      "question": "Translate the question: \"Why are you late?\"",
-      "questionMl": "“Why are you late?” എന്ന ചോദ്യം വിവർത്തനം ചെയ്യുക:",
+      "question": "Choose the correct question to ask a colleague why they arrived after the start time:",
       "options": [
-        "A) നിങ്ങൾ എപ്പോഴാണ് വരുന്നത്?",
-        "B) നിങ്ങളുടെ ഓഫീസ് എവിടെയാണ്?",
-        "C) നിങ്ങൾ എന്തുകൊണ്ടാണ് വൈകിയത്?",
-        "D) നിങ്ങൾ ആരാണ്?"
+        "A) When are you late?",
+        "B) Where you are late?",
+        "C) Why are you late?",
+        "D) Who are you late?"
       ],
       "correctIndex": 2
     },
     {
       "id": 8,
-      "question": "When should you choose to use the question word \"Which\"?",
-      "questionMl": "“Which” എന്ന ചോദ്യ വാക്ക് നിങ്ങൾ എപ്പോഴാണ് ഉപയോഗിക്കേണ്ടത്?",
+      "question": "When should you use the question word 'Which'?",
       "options": [
-        "A) To ask about ownership or possession",
-        "B) To ask for a structural location",
-        "C) To gather general time data",
-        "D) To choose from options"
+        "A) To ask about ownership",
+        "B) To ask for a location",
+        "C) To ask for a time",
+        "D) To choose from specific options"
       ],
       "correctIndex": 3
     },
     {
       "id": 9,
-      "question": "Which question word is used to discover ownership or possession?",
-      "questionMl": "ഉടമസ്ഥതയോ കൈവശമുള്ള കാര്യങ്ങളോ കണ്ടെത്തുന്നതിന് ഉപയോഗിക്കുന്ന ചോദ്യ വാക്ക് ഏതാണ്?",
+      "question": "Which question word asks about ownership or possession?",
       "options": [
         "A) Whose",
         "B) Which",
@@ -2288,20 +2100,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "Translate this ownership question into English: \"ഇത് ആരുടെ ബാഗാണ്?\"",
-      "questionMl": "“ഇത് ആരുടെ ബാഗാണ്?” എന്ന ചോദ്യം ഇംഗ്ലീഷിലേക്ക് വിവർത്തനം ചെയ്യുക:",
+      "question": "Complete the ownership question: '_____ bag is this on the chair?'",
       "options": [
-        "A) Which bag is this?",
-        "B) Whose bag is this?",
-        "C) What bag is this?",
-        "D) Where bag is this?"
+        "A) Who",
+        "B) Whose",
+        "C) Whom",
+        "D) Where"
       ],
       "correctIndex": 1
     },
     {
       "id": 11,
-      "question": "Fill in the blank to ask about method or condition: \"___ can I improve my English?\"",
-      "questionMl": "രീതിയെയോ അവസ്ഥയെയോ കുറിച്ച് ചോദിക്കാൻ കോടി പൂരിപ്പിക്കുക: \"___ can I improve my English?\"",
+      "question": "Fill in the blank to ask about a method: '_____ can I improve my English speaking?'",
       "options": [
         "A) Why",
         "B) Who",
@@ -2312,8 +2122,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "Which vocabulary word describes a state of being eager to know or learn something?",
-      "questionMl": "ഒരു കാര്യത്തെക്കുറിച്ച് അറിയാൻ താൽപ്പര്യമുള്ള അവസ്ഥയെ സൂചിപ്പിക്കുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which word describes someone who is eager to know or learn more?",
       "options": [
         "A) Silent",
         "B) Busy",
@@ -2324,8 +2133,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "Correct the following extremely common spoken mistake: \"Where you live?\"",
-      "questionMl": "സംസാരത്തിൽ സാധാരണയായി വരുത്താറുള്ള താഴെ പറയുന്ന തെറ്റ് തിരുത്തുക: \"Where you live?\"",
+      "question": "Correct this common spoken mistake: 'Where you live?'",
       "options": [
         "A) Where do you live?",
         "B) Where are you live?",
@@ -2336,20 +2144,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 14,
-      "question": "Correct the following direct missing-verb error: \"What your name?\"",
-      "questionMl": "വെർബ് ഇല്ലാത്ത താഴെ പറയുന്ന തെറ്റ് തിരുത്തുക: \"What your name?\"",
+      "question": "Correct the missing-verb mistake: 'What your name?'",
       "options": [
         "A) What do your name?",
         "B) What is your name?",
-        "C) What name is yours?",
+        "C) What name yours?",
         "D) Whose your name?"
       ],
       "correctIndex": 1
     },
     {
       "id": 15,
-      "question": "Fix this question word order mistake: \"Why you are late?\"",
-      "questionMl": "ഈ ചോദ്യത്തിലെ പദങ്ങളുടെ ക്രമത്തിലുള്ള തെറ്റ് തിരുത്തുക: \"Why you are late?\"",
+      "question": "Fix the word-order mistake: 'Why you are late?'",
       "options": [
         "A) Why late you are?",
         "B) Why do you late?",
@@ -2360,8 +2166,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "Fix the following error sentence: \"How you improve English?\"",
-      "questionMl": "താഴെ പറയുന്ന തെറ്റായ വാക്യം തിരുത്തുക: \"How you improve English?\"",
+      "question": "Correct the sentence: 'How you improve English?'",
       "options": [
         "A) How do you to improve English?",
         "B) How you are improve English?",
@@ -2372,8 +2177,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "Fix this teacher-related question mistake: \"Whom is your teacher?\"",
-      "questionMl": "അധ്യാപകനെക്കുറിച്ചുള്ള ഈ ചോദ്യത്തിലെ തെറ്റ് തിരുത്തുക: \"Whom is your teacher?\"",
+      "question": "Fix the subject pronoun mistake: 'Whom is your teacher?'",
       "options": [
         "A) Who is your teacher?",
         "B) What is your teacher?",
@@ -2384,44 +2188,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "Which of the following is a polite \"English Power Usage\" used to initiate a question conversationally?",
-      "questionMl": "സംഭാഷണത്തിനിടയിൽ വിനയപൂർവ്വം ഒരു ചോദ്യം ചോദിക്കാൻ ഉപയോഗിക്കുന്ന \"English Power Usage\" ഏതാണ്?",
+      "question": "Which polite phrase is best before asking someone a question?",
       "options": [
-        "A) Tell me more.",
-        "B) Can I ask you something?",
-        "C) That’s interesting.",
-        "D) Thank you for answering."
+        "A) Answer me now.",
+        "B) Excuse me, can I ask you something?",
+        "C) Why are you quiet?",
+        "D) Give me information."
       ],
       "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "In the Example Conversation, why is Ahmed learning English?",
-      "questionMl": "മാതൃകാ സംഭാഷണത്തിൽ അഹമ്മദ് എന്തുകൊണ്ടാണ് ഇംഗ്ലീഷ് പഠിക്കുന്നത്?",
+      "question": "How do you ask a classmate politely to clarify a confusing point?",
       "options": [
-        "A) Because he wants to travel to Kochi",
-        "B) Because his friend requested it",
-        "C) Because he wants a better job",
-        "D) To talk to his family members"
+        "A) What mean you?",
+        "B) Why you say this?",
+        "C) What do you mean? Could you explain?",
+        "D) Explain me now."
       ],
       "correctIndex": 2
     },
     {
       "id": 20,
-      "question": "How does Ahmed say he practises English every day?",
-      "questionMl": "താൻ ദിവസവും എങ്ങനെയാണ് ഇംഗ്ലീഷ് പരിശീലിക്കുന്നത് എന്നാണ് അഹമ്മദ് പറയുന്നത്?",
+      "question": "Complete the friendly follow-up response when someone shares an interesting fact: 'That's interesting! Tell me _____.'",
       "options": [
-        "A) With his classmates at school",
-        "B) By reading massive grammar files",
-        "C) By translating news channels",
-        "D) With AI every day"
+        "A) less",
+        "B) quiet",
+        "C) stop",
+        "D) more"
       ],
       "correctIndex": 3
     },
     {
       "id": 21,
-      "question": "Which WH-question word is used to ask about someone's reason or purpose?",
-      "questionMl": "ഒരു കാര്യത്തിന്റെ കാരണം ചോദിക്കാൻ ഏത് ചോദ്യവാക്കാണ് ഉപയോഗിക്കുന്നത്?",
+      "question": "Which WH-word is used to ask for a reason or purpose?",
       "options": [
         "A) Why",
         "B) Where",
@@ -2432,8 +2232,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 22,
-      "question": "Complete the Useful Sentence Pattern: \"Whose book is ___?\"",
-      "questionMl": "ഉപയോഗപ്രദമായ ഈ വാക്യ ഘടന പൂർത്തിയാക്കുക: \"Whose book is ___?\"",
+      "question": "Complete the question: 'Whose book is _____?'",
       "options": [
         "A) these",
         "B) this",
@@ -2444,8 +2243,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 23,
-      "question": "Fill in the blank: \"Which one do you ___?\"",
-      "questionMl": "കോടി പൂരിപ്പിക്കുക: \"Which one do you ___?\"",
+      "question": "Fill in the blank: 'Which one do you _____?'",
       "options": [
         "A) discover",
         "B) direction",
@@ -2456,44 +2254,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "Complete the conversation phrase: \"When will you ___?\"",
-      "questionMl": "ഈ സംഭാഷണ വാചകം പൂർത്തിയാക്കുക: \"When will you ___?\"",
+      "question": "Complete the time question: '_____ did your train arrive at the station?'",
       "options": [
-        "A) arrive",
-        "B) live",
-        "C) happen",
-        "D) come"
+        "A) Who",
+        "B) Whose",
+        "C) Which",
+        "D) When"
       ],
       "correctIndex": 3
     },
     {
       "id": 25,
-      "question": "Complete the Power Usage phrase: \"Excuse me, I’d like to ___.\"",
-      "questionMl": "ഈ പവർ യൂസേജ് വാചകം പൂർത്തിയാക്കുക: \"Excuse me, I’d like to ___.\"",
+      "question": "Complete the polite phrase: 'Excuse me, I'd like to _____ where the office is.'",
       "options": [
-        "A) know…",
-        "B) explain…",
-        "C) response…",
-        "D) discover…"
+        "A) know",
+        "B) response",
+        "C) answer",
+        "D) curiosity"
       ],
       "correctIndex": 0
     },
     {
       "id": 26,
-      "question": "How do you ask a new acquaintance about their daily commute to work?",
-      "questionMl": "ദിവസവും ജോലിസ്ഥലത്തേക്ക് എങ്ങനെയാണ് യാത്ര ചെയ്യുന്നത് എന്ന് ചോദിക്കാൻ:",
+      "question": "Which question asks about the transport method someone uses to reach the office?",
       "options": [
-        "A) Where do you travel to work every day?",
-        "B) How do you travel to work every day?",
-        "C) When do you work travel?",
+        "A) Where do you travel to work?",
+        "B) How do you travel to work?",
+        "C) When you travel to work?",
         "D) Who do you travel to work?"
       ],
       "correctIndex": 1
     },
     {
       "id": 27,
-      "question": "Complete the template: \"___ colour do you like?\"",
-      "questionMl": "ഈ ഘടന പൂർത്തിയാക്കുക: \"___ colour do you like?\"",
+      "question": "Complete the question: '_____ colour do you like best?'",
       "options": [
         "A) Who",
         "B) Whose",
@@ -2504,20 +2298,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "Which question word is used to ask about ownership or possession?",
-      "questionMl": "ഒരു വസ്തു ആരുടേതാണ് എന്ന് ചോദിക്കാൻ ഏത് ചോദ്യവാക്കാണ് ഉപയോഗിക്കുന്നത്?",
+      "question": "Fill in the blank to ask who telephoned earlier: '_____ called you five minutes ago?'",
       "options": [
         "A) Whom",
-        "B) Who",
+        "B) Whose",
         "C) Which",
-        "D) Whose"
+        "D) Who"
       ],
       "correctIndex": 3
     },
     {
       "id": 29,
-      "question": "Complete the question: \"_____ one do you prefer, tea or coffee?\"",
-      "questionMl": "തെരഞ്ഞെടുപ്പ് ചോദിക്കാൻ ഏത് ചോദ്യവാക്കാണ് ഉപയോഗിക്കുന്നത്?",
+      "question": "Complete the question: '_____ one do you prefer, tea or coffee?'",
       "options": [
         "A) Which",
         "B) What",
@@ -2528,13 +2320,12 @@ const QUIZ_BANK = {
     },
     {
       "id": 30,
-      "question": "How do you ask someone politely about their free-time hobbies?",
-      "questionMl": "ഒഴിവുസമയങ്ങളിൽ എന്തൊക്കെ ചെയ്യാനാണ് ഇഷ്ടം എന്ന് ചോദിക്കാൻ:",
+      "question": "How do you ask someone correctly about their free-time hobbies?",
       "options": [
         "A) When you enjoy your free time?",
         "B) What do you enjoy doing in your free time?",
-        "C) Why do you like free time?",
-        "D) Who enjoys your free time?"
+        "C) Why you like free time?",
+        "D) Who enjoys you free time?"
       ],
       "correctIndex": 1
     }
@@ -2542,8 +2333,7 @@ const QUIZ_BANK = {
   "8": [
     {
       "id": 1,
-      "question": "Which preposition should you use when describing months, years, countries, or cities?",
-      "questionMl": "മാസങ്ങൾ, വർഷങ്ങൾ, രാജ്യങ്ങൾ, അല്ലെങ്കിൽ നഗരങ്ങൾ എന്നിവ വിവരിക്കുമ്പോൾ നിങ്ങൾ ഏത് പ്രെപ്പോസിഷൻ ആണ് ഉപയോഗിക്കേണ്ടത്?",
+      "question": "Which preposition is used with months, years, countries, and cities?",
       "options": [
         "A) on",
         "B) at",
@@ -2554,20 +2344,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "Translate the sentence into Malayalam: \"My birthday is in July.\"",
-      "questionMl": "“My birthday is in July” എന്ന വാചകം മലയാളത്തിലേക്ക് വിവർത്തനം ചെയ്യുക:",
+      "question": "Fill in the blank with the right preposition: 'My birthday is _____ July.'",
       "options": [
-        "A) എന്റെ ജന്മദിനം ജൂലൈ 10-നാണ്.",
-        "B) എന്റെ ക്ലാസ് തിങ്കളാഴ്ചയാണ്.",
-        "C) ഞാൻ ജൂലൈയിൽ വരാം.",
-        "D) എന്റെ ജന്മദിനം ജൂലൈയിലാണ്."
+        "A) at",
+        "B) on",
+        "C) to",
+        "D) in"
       ],
       "correctIndex": 3
     },
     {
       "id": 3,
-      "question": "Which preposition is strictly designated for days, dates, and surfaces?",
-      "questionMl": "ദിവസങ്ങൾ, തീയതികൾ, ഉപരിതലങ്ങൾ (surfaces) എന്നിവയ്ക്ക് വേണ്ടി കൃത്യമായി നിശ്ചയിച്ചിട്ടുള്ള പ്രെപ്പോസിഷൻ ഏതാണ്?",
+      "question": "Which preposition is used for days, dates, and flat surfaces?",
       "options": [
         "A) on",
         "B) in",
@@ -2578,8 +2366,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "Fill in the blank using the correct preposition: \"The phone is ___ the table.\"",
-      "questionMl": "ശരിയായ പ്രെപ്പോസിഷൻ ഉപയോഗിച്ച് കോടി പൂരിപ്പിക്കുക: \"The phone is ___ the table.\"",
+      "question": "Fill in the blank: 'The phone is _____ the table.'",
       "options": [
         "A) in",
         "B) on",
@@ -2590,8 +2377,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "Correct the following common mistake: \"Meet me in 9 PM.\"",
-      "questionMl": "താഴെ പറയുന്ന പൊതുവായ തെറ്റ് തിരുത്തുക: \"Meet me in 9 PM.\"",
+      "question": "Correct the common mistake: 'Meet me in 9 PM.'",
       "options": [
         "A) Meet me on 9 PM.",
         "B) Meet me to 9 PM.",
@@ -2602,20 +2388,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "What does the preposition \"To\" show in a sentence pattern?",
-      "questionMl": "ഒരു വാക്യ ഘടനയിൽ \"To\" എന്ന പ്രെപ്പോസിഷൻ എന്തിനെയാണ് കാണിക്കുന്നത്?",
+      "question": "What does the preposition 'to' show in 'She went to Kochi'?",
       "options": [
         "A) Duration",
         "B) Companionship",
         "C) Surface position",
-        "D) Direction"
+        "D) Direction or destination"
       ],
       "correctIndex": 3
     },
     {
       "id": 7,
-      "question": "Fill in the blank: \"She went ___ Kochi.\"",
-      "questionMl": "കോടി പൂരിപ്പിക്കുക: \"She went ___ Kochi.\"",
+      "question": "Fill in the blank: 'She went _____ Kochi.'",
       "options": [
         "A) to",
         "B) in",
@@ -2626,32 +2410,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "What are the two functions shown by the preposition \"For\"?",
-      "questionMl": "“For” എന്ന പ്രെപ്പോസിഷൻ കാണിക്കുന്ന രണ്ട് ധർമ്മങ്ങൾ ഏവ?",
+      "question": "What two main ideas does the preposition 'for' show in sentences like 'This gift is for you' and 'I studied for two hours'?",
       "options": [
-        "A) Exact time and specific place",
-        "B) Purpose or duration",
+        "A) Exact time and surface",
+        "B) Purpose and duration",
         "C) Origin and starting point",
-        "D) Singular and plural relationship"
+        "D) Singular and plural nouns"
       ],
       "correctIndex": 1
     },
     {
       "id": 9,
-      "question": "Translate the duration expression: \"I studied for two hours.\"",
-      "questionMl": "“I studied for two hours” എന്ന കാലയളവ് വ്യക്തമാക്കുന്ന വാചകം വിവർത്തനം ചെയ്യുക:",
+      "question": "Complete the duration sentence: 'I studied English _____ two hours.'",
       "options": [
-        "A) ഞാൻ രണ്ട് മണിക്ക് പഠിച്ചു.",
-        "B) ഞാൻ രണ്ട് ദിവസമായി പഠിക്കുന്നു.",
-        "C) ഞാൻ രണ്ട് മണിക്കൂർ പഠിച്ചു.",
-        "D) ഞാൻ രണ്ടു തവണ പഠിച്ചു."
+        "A) on",
+        "B) at",
+        "C) for",
+        "D) of"
       ],
       "correctIndex": 2
     },
     {
       "id": 10,
-      "question": "Which preposition shows the starting point or origin?",
-      "questionMl": "തുടങ്ങുന്ന സ്ഥലത്തെയോ ഉത്ഭവത്തെയോ കാണിക്കുന്ന പ്രെപ്പോസിഷൻ ഏതാണ്?",
+      "question": "Which preposition shows a starting point or origin?",
       "options": [
         "A) to",
         "B) inside",
@@ -2662,8 +2443,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "Complete the sentence pattern: \"This train comes ___ Chennai.\"",
-      "questionMl": "ഈ വാക്യ ഘടന പൂർത്തിയാക്കുക: \"This train comes ___ Chennai.\"",
+      "question": "Complete the sentence: 'This train comes _____ Chennai.'",
       "options": [
         "A) from",
         "B) to",
@@ -2674,8 +2454,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "Fill in the blank: \"Write ___ a pen.\"",
-      "questionMl": "കോടി പൂരിപ്പിക്കുക: \"Write ___ a pen.\"",
+      "question": "Fill in the blank: 'Write _____ a pen.'",
       "options": [
         "A) of",
         "B) with",
@@ -2686,8 +2465,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "Which preposition shows relationship or possession, such as \"the colour of the car\"?",
-      "questionMl": "“the colour of the car” എന്നതിലെ പോലെ ബന്ധത്തെയോ ഉടമസ്ഥതയെയോ കാണിക്കുന്ന പ്രെപ്പോസിഷൻ ഏതാണ്?",
+      "question": "Which preposition shows relationship or belonging in 'the colour _____ the car'?",
       "options": [
         "A) with",
         "B) for",
@@ -2698,8 +2476,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 14,
-      "question": "Correct the article error in this sentence: \"She is a engineer.\"",
-      "questionMl": "ഈ വാക്യത്തിലെ ആർട്ടിക്കിൾ തെറ്റ് തിരുത്തുക: \"She is a engineer.\"",
+      "question": "Correct the article mistake: 'She is a engineer.'",
       "options": [
         "A) She is the engineer.",
         "B) She is one engineer.",
@@ -2710,8 +2487,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "What is the correct irregular plural form of the noun 'child'?",
-      "questionMl": "'Child' എന്ന വാക്കിന്റെ ശരിയായ ബഹുവചന രൂപം ഏതാണ്?",
+      "question": "What is the correct irregular plural form of 'child'?",
       "options": [
         "A) children",
         "B) childs",
@@ -2722,8 +2498,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "What is the plural form of the word \"person\" listed in Singular & Plural focus?",
-      "questionMl": "“Singular & Plural” ഫോക്കസിൽ നൽകിയിട്ടുള്ള \"person\" എന്ന വാക്കിന്റെ ബഹുവചനം ഏതാണ്?",
+      "question": "What is the standard plural form of 'person'?",
       "options": [
         "A) persons",
         "B) people",
@@ -2734,8 +2509,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "Choose the correct plural match for \"foot\":",
-      "questionMl": "“foot” എന്ന വാക്കിന്റെ ശരിയായ ബഹുവചനം തിരഞ്ഞെടുക്കുക:",
+      "question": "What is the irregular plural form of 'foot'?",
       "options": [
         "A) foots",
         "B) feets",
@@ -2746,8 +2520,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "Which of the following words belongs to the Power Vocabulary and means the place to which someone is going?",
-      "questionMl": "പവർ വൊക്കാബുലറിയിൽ ഉൾപ്പെടുന്നതും ഒരാൾ എവിടേക്കാണോ പോകുന്നത് ആ സ്ഥലത്തെ അർത്ഥമാക്കുന്നതുമായ വാക്ക് ഏതാണ്?",
+      "question": "Which word means 'the place to which someone is travelling'?",
       "options": [
         "A) Journey",
         "B) Entrance",
@@ -2758,44 +2531,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 19,
-      "question": "Complete the Power Usage phrase: \"See you ___...\"",
-      "questionMl": "ഈ പവർ യൂസേജ് വാചകം പൂർത്തിയാക്കുക: \"See you ___...\"",
+      "question": "Complete the time phrase: 'See you _____ 5 PM.'",
       "options": [
-        "A) at…",
-        "B) on time",
-        "C) right now",
-        "D) welcome to"
+        "A) at",
+        "B) on",
+        "C) in",
+        "D) of"
       ],
       "correctIndex": 0
     },
     {
       "id": 20,
-      "question": "In the Example Conversation, where does Person B live?",
-      "questionMl": "മാതൃകാ സംഭാഷണത്തിൽ ബി വ്യക്തി എവിടെയാണ് താമസിക്കുന്നത്?",
+      "question": "What is the irregular plural form of 'woman'?",
       "options": [
-        "A) Kochi",
-        "B) Perinthalmanna",
-        "C) Chennai",
-        "D) Dubai"
+        "A) womans",
+        "B) women",
+        "C) womens",
+        "D) womanes"
       ],
       "correctIndex": 1
     },
     {
       "id": 21,
-      "question": "Who is Person B coming with in the example conversation?",
-      "questionMl": "മാതൃകാ സംഭാഷണത്തിൽ ബി വ്യക്തി ആരുടെ കൂടെയാണ് വരുന്നത്?",
+      "question": "Correct the day preposition mistake: 'My class is in Monday.'",
       "options": [
-        "A) Friend",
-        "B) Colleague",
-        "C) Brother",
-        "D) Father"
+        "A) My class is at Monday.",
+        "B) My class is to Monday.",
+        "C) My class is on Monday.",
+        "D) My class is from Monday."
       ],
       "correctIndex": 2
     },
     {
       "id": 22,
-      "question": "Correct the common mistake: \"I live at Kerala.\"",
-      "questionMl": "പൊതുവായ ഈ തെറ്റ് തിരുത്തുക: \"I live at Kerala.\"",
+      "question": "Correct the place preposition mistake: 'I live at Kerala.'",
       "options": [
         "A) I live on Kerala.",
         "B) I live to Kerala.",
@@ -2806,8 +2575,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 23,
-      "question": "Correct this mistake: \"I am going in school.\"",
-      "questionMl": "ഈ തെറ്റ് തിരുത്തുക: \"I am going in school.\"",
+      "question": "Correct this direction mistake: 'I am going in school.'",
       "options": [
         "A) I am going to school.",
         "B) I am going at school.",
@@ -2818,20 +2586,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "Which word from Power Vocabulary means the space between sides or walls (e.g., inside vs outside)?",
-      "questionMl": "ഉൾഭാഗം എന്ന അർത്ഥം വരുന്ന പവർ വൊക്കാബുലറിയിലെ വാക്ക് ഏതാണ്?",
+      "question": "Which word means 'within the inner part of a building or container'?",
       "options": [
         "A) Outside",
         "B) Inside",
-        "C) Between",
+        "C) Far",
         "D) Beside"
       ],
       "correctIndex": 1
     },
     {
       "id": 25,
-      "question": "Complete the Useful Sentence Pattern: \"A cup ___ coffee, please.\"",
-      "questionMl": "ഉപയോഗപ്രദമായ ഈ വാക്യ ഘടന പൂർത്തിയാക്കുക: \"A cup ___ coffee, please.\"",
+      "question": "Complete the common phrase: 'A cup _____ coffee, please.'",
       "options": [
         "A) with",
         "B) for",
@@ -2842,8 +2608,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "Which preposition is correctly used before days of the week, like Monday or Friday?",
-      "questionMl": "ആഴ്ചയിലെ ദിവസങ്ങൾക്ക് മുമ്പ് ഏത് പ്രിപ്പോസിഷനാണ് ഉപയോഗിക്കുന്നത്?",
+      "question": "Which preposition is used before specific dates like '10 July'?",
       "options": [
         "A) in",
         "B) at",
@@ -2854,20 +2619,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "What is the correct English translation for 'ഫോൺ മേശപ്പുറത്താണ്'?",
-      "questionMl": "'ഫോൺ മേശപ്പുറത്താണ്' എന്നതിന്റെ ശരിയായ ഇംഗ്ലീഷ് വിവർത്തനം ഏതാണ്?",
+      "question": "Which sentence combines origin, destination, exact time, and companionship correctly?",
       "options": [
-        "A) The phone is on the table.",
-        "B) The phone is in the table.",
-        "C) The phone is at the table.",
-        "D) The phone is under the table."
+        "A) I came from Kerala to the office at 9 PM with my friend.",
+        "B) I came to Kerala from the office in 9 PM by my friend.",
+        "C) I came in Kerala at the office on 9 PM for my friend.",
+        "D) I came on Kerala to the office for 9 PM of my friend."
       ],
       "correctIndex": 0
     },
     {
       "id": 28,
-      "question": "Fill in the blank: \"She arrived _____ the airport two hours before departure.\"",
-      "questionMl": "എയർപോർട്ടിൽ എത്തിച്ചേർന്നു എന്ന് പറയാൻ ശരിയായ പ്രിപ്പോസിഷൻ:",
+      "question": "Fill in the blank: 'She arrived _____ the airport two hours before departure.'",
       "options": [
         "A) on",
         "B) at",
@@ -2878,25 +2641,23 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "Which sentence correctly uses the definite article 'the' for a specific item?",
-      "questionMl": "മേശപ്പുറത്തിരിക്കുന്ന നിർദ്ദിഷ്ട പുസ്തകം ആവശ്യപ്പെടുന്ന ശരിയായ വാക്യം:",
+      "question": "Which sentence correctly uses the definite article 'the' for something unique?",
       "options": [
-        "A) Please pass me an book on table.",
-        "B) Please pass me a book on a table.",
-        "C) Please pass me the book on the table.",
-        "D) Please pass the me book."
+        "A) A sun rises in an east.",
+        "B) Sun rises in the east.",
+        "C) The sun rises in the east.",
+        "D) The sun rises in a east."
       ],
       "correctIndex": 2
     },
     {
       "id": 30,
-      "question": "What is the correct plural form of the irregular noun 'child'?",
-      "questionMl": "'child' എന്ന വാക്കിന്റെ ശരിയായ ബഹുവചന രൂപം ഏതാണ്?",
+      "question": "What is the irregular plural form of 'man'?",
       "options": [
-        "A) childs",
-        "B) childrens",
-        "C) childes",
-        "D) children"
+        "A) mans",
+        "B) mens",
+        "C) manes",
+        "D) men"
       ],
       "correctIndex": 3
     }
@@ -2904,32 +2665,29 @@ const QUIZ_BANK = {
   "9": [
     {
       "id": 1,
-      "question": "What is the correct structural formula for plural pronouns (I/You/We/They) in the Simple Present Tense?",
-      "questionMl": "സിംപിൾ പ്രസന്റ് ടെൻസിൽ ബഹുവചന പ്രൊനൗണുകൾക്കുള്ള (I/You/We/They) ശരിയായ ഘടന ഏതാണ്?",
+      "question": "What is the correct Simple Present formula for plural subjects (I, You, We, They)?",
       "options": [
-        "A) Pronoun + Verb (V1)",
-        "B) Pronoun + Verb + s/es",
-        "C) Pronoun + am/is/are + Verb",
-        "D) Pronoun + had + Verb"
+        "A) Subject + base verb (V1)",
+        "B) Subject + verb + s/es",
+        "C) Subject + am/is/are + V1",
+        "D) Subject + had + V1"
       ],
       "correctIndex": 0
     },
     {
       "id": 2,
-      "question": "Translate the everyday pattern: \"I wake up at 6 AM.\"",
-      "questionMl": "“I wake up at 6 AM” എന്ന സാധാരണ വാചകം മലയാളത്തിലേക്ക് വിവർത്തനം ചെയ്യുക:",
+      "question": "Choose the correct Simple Present sentence for a daily morning habit:",
       "options": [
-        "A) ഞാൻ രാവിലെ 6 മണിക്ക് എഴുന്നേൽക്കുമായിരുന്നു.",
-        "B) ഞാൻ രാവിലെ 6 മണിക്ക് എഴുന്നേൽക്കും.",
-        "C) ഞാൻ വൈകിട്ട് 6 മണിക്ക് ഉറങ്ങും.",
-        "D) ഞാൻ രാവിലെ എഴുന്നേൽക്കാറുണ്ട്."
+        "A) I wakes up at 6 AM.",
+        "B) I wake up at 6 AM.",
+        "C) I waking up at 6 AM.",
+        "D) I am wake up at 6 AM."
       ],
       "correctIndex": 1
     },
     {
       "id": 3,
-      "question": "Fill in the blank using the plural rule: \"They ___ football every Sunday.\"",
-      "questionMl": "ബഹുവചന നിയമം ഉപയോഗിച്ച് കോടി പൂരിപ്പിക്കുക: \"They ___ football every Sunday.\"",
+      "question": "Fill in the blank: 'They _____ football every Sunday.'",
       "options": [
         "A) plays",
         "B) playing",
@@ -2940,8 +2698,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "Apply the He/She/It rule to fill in the blank: \"She ___ coffee every morning.\"",
-      "questionMl": "He/She/It നിയമം ഉപയോഗിച്ച് കോടി പൂരിപ്പിക്കുക: \"She ___ coffee every morning.\"",
+      "question": "Apply the He/She/It rule: 'She _____ coffee every morning.'",
       "options": [
         "A) drink",
         "B) drinking",
@@ -2953,7 +2710,6 @@ const QUIZ_BANK = {
     {
       "id": 5,
       "question": "Which sentence correctly describes a daily morning routine?",
-      "questionMl": "രാവിലത്തെ ദിനചര്യയെക്കുറിച്ച് പറയുന്ന ശരിയായ വാക്യം ഏതാണ്?",
       "options": [
         "A) I wake up at 6 AM and go for a morning walk.",
         "B) I wakes up at 6 AM and goes for a walk.",
@@ -2964,8 +2720,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "Fill in the blank for a regular timetable action: \"The train ___ at 7 PM.\"",
-      "questionMl": "ഒരു നിശ്ചിത സമയക്രമത്തിലുള്ള പ്രവർത്തനം സൂചിപ്പിക്കാൻ കോടി പൂരിപ്പിക്കുക: \"The train ___ at 7 PM.\"",
+      "question": "Fill in the blank for a regular timetable action: 'The train _____ at 7 PM.'",
       "options": [
         "A) leave",
         "B) leaves",
@@ -2976,11 +2731,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "Which vocabulary word means a plan that gives expected times for different things to happen?",
-      "questionMl": "വ്യത്യസ്ത കാര്യങ്ങൾ നടക്കേണ്ട നിശ്ചിത സമയക്രമം നൽകുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which word means a written plan showing expected times for classes, work, or events?",
       "options": [
         "A) Holiday",
-        "B) Routine",
+        "B) Habit",
         "C) Schedule",
         "D) Memory"
       ],
@@ -2988,83 +2742,76 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "Complete the Useful Sentence Pattern: \"I always ___ before work.\"",
-      "questionMl": "ഉപയോഗപ്രദമായ ഈ വാക്യ ഘടന പൂർത്തിയാക്കുക: \"I always ___ before work.\"",
+      "question": "Complete the daily routine sentence: 'I always _____ my teeth before breakfast.'",
       "options": [
-        "A) wake up",
-        "B) wash",
-        "C) brush",
-        "D) (Any base verb/V1 activity)"
+        "A) brushes",
+        "B) brushing",
+        "C) brushed",
+        "D) brush"
       ],
       "correctIndex": 3
     },
     {
       "id": 9,
-      "question": "Complete the negative sentence pattern: \"I never ___.\"",
-      "questionMl": "ഈ നെഗറ്റീവ് വാക്യ ഘടന പൂർത്തിയാക്കുക: \"I never ___.\"",
+      "question": "Complete the routine sentence with 'never': 'I never _____ fast food at night.'",
       "options": [
-        "A) (Any base verb/V1 action you never do)",
-        "B) plays cricket",
-        "C) goes to office",
-        "D) works in Dubai"
+        "A) eat",
+        "B) eats",
+        "C) eating",
+        "D) ate"
       ],
       "correctIndex": 0
     },
     {
       "id": 10,
-      "question": "Correct the common mistake: \"He work every day.\"",
-      "questionMl": "പൊതുവായ ഈ തെറ്റ് തിരുത്തുക: \"He work every day.\"",
+      "question": "Correct the common mistake: 'He work every day.'",
       "options": [
         "A) He working every day.",
         "B) He works every day.",
-        "C) He goes to work every day.",
+        "C) He is work every day.",
         "D) He don't work every day."
       ],
       "correctIndex": 1
     },
     {
       "id": 11,
-      "question": "Fix the following error sentence: \"She study English.\"",
-      "questionMl": "താഴെ പറയുന്ന തെറ്റായ വാക്യം തിരുത്തുക: \"She study English.\"",
+      "question": "Fix this sentence: 'She study English.'",
       "options": [
         "A) She is study English.",
         "B) She studying English.",
         "C) She studies English.",
-        "D) She go to study English."
+        "D) She study Englishes."
       ],
       "correctIndex": 2
     },
     {
       "id": 12,
-      "question": "Fix this plural pronoun mistake: \"I goes to work.\"",
-      "questionMl": "ഈ പ്രൊനൗൺ തെറ്റ് തിരുത്തുക: \"I goes to work.\"",
+      "question": "Fix this subject-verb mistake: 'I goes to work.'",
       "options": [
         "A) I going to work.",
         "B) I am go to work.",
-        "C) He goes to work.",
+        "C) I goed to work.",
         "D) I go to work."
       ],
       "correctIndex": 3
     },
     {
       "id": 13,
-      "question": "Fix this third-person plural mistake: \"They plays football.\"",
-      "questionMl": "ഈ ബഹുവചന തെറ്റ് തിരുത്തുക: \"They plays football.\"",
+      "question": "Fix this plural subject mistake: 'They plays football.'",
       "options": [
         "A) They play football.",
         "B) They playing football.",
         "C) They is play football.",
-        "D) She plays football."
+        "D) They played football every Sunday."
       ],
       "correctIndex": 0
     },
     {
       "id": 14,
-      "question": "Correct the negative auxiliary mistake: \"He don’t drink tea.\"",
-      "questionMl": "ഈ നെഗറ്റീവ് തെറ്റ് തിരുത്തുക: \"He don’t drink tea.\"",
+      "question": "Correct the negative verb mistake: 'He don't drink tea.'",
       "options": [
         "A) He not drink tea.",
-        "B) He doesn’t drink tea.",
+        "B) He doesn't drink tea.",
         "C) He isn't drink tea.",
         "D) He don't drinks tea."
       ],
@@ -3072,44 +2819,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "Which English Power Usage can be used to describe the final step in a routine sequence?",
-      "questionMl": "ഒരു ദിനചര്യയുടെ അവസാന പടിയെ വിവരിക്കാൻ ഉപയോഗിക്കുന്ന പവർ യൂസേജ് ഏതാണ്?",
+      "question": "Which sequence marker introduces the last step in a daily routine?",
       "options": [
-        "A) After that…",
-        "B) Then…",
-        "C) Finally…",
-        "D) Usually…"
+        "A) First",
+        "B) Usually",
+        "C) Finally",
+        "D) Every morning"
       ],
       "correctIndex": 2
     },
     {
       "id": 16,
-      "question": "In the Example Conversation, what does Person B do after breakfast?",
-      "questionMl": "മാതൃകാ സംഭാഷണത്തിൽ പ്രഭാതഭക്ഷണത്തിന് ശേഷം ബി വ്യക്തി എന്താണ് ചെയ്യുന്നത്?",
+      "question": "Complete the daily-life dialogue: 'What time do you sleep?' -> 'I _____ sleep at 10 PM.'",
       "options": [
-        "A) Practise English",
-        "B) Go to sleep",
-        "C) Play football",
-        "D) Go to work."
+        "A) yesterday",
+        "B) tomorrow",
+        "C) sleeps",
+        "D) usually"
       ],
       "correctIndex": 3
     },
     {
       "id": 17,
-      "question": "When does Person B state that they practise English?",
-      "questionMl": "താൻ എപ്പോഴാണ് ഇംഗ്ലീഷ് പരിശീലിക്കുന്നത് എന്നാണ് ബി വ്യക്തി പറയുന്നത്?",
+      "question": "Complete the sentence about a shop timetable: 'The shop _____ at 9 AM every day.'",
       "options": [
-        "A) Every evening.",
-        "B) Every morning",
-        "C) Only on Sundays",
-        "D) At 6 AM"
+        "A) opens",
+        "B) open",
+        "C) opening",
+        "D) is open every morning to"
       ],
       "correctIndex": 0
     },
     {
       "id": 18,
-      "question": "Fill in the blank with the correct simple present verb: \"My brother _____ in an IT company in Bangalore.\"",
-      "questionMl": "എന്റെ സഹോദരൻ ബാംഗ്ലൂരിലെ ഒരു ഐടി കമ്പനിയിൽ ജോലി ചെയ്യുന്നു:",
+      "question": "Fill in the blank: 'My brother _____ in an IT company in Bangalore.'",
       "options": [
         "A) work",
         "B) works",
@@ -3120,8 +2863,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 19,
-      "question": "Which vocabulary word indicates an action that happens almost all the time?",
-      "questionMl": "മിക്കപ്പോഴും നടക്കുന്ന ഒരു പ്രവർത്തിയെ സൂചിപ്പിക്കുന്ന വൊക്കാബുലറി വാക്ക് ഏതാണ്?",
+      "question": "Which frequency adverb means '100% of the time / every single time'?",
       "options": [
         "A) Rarely",
         "B) Sometimes",
@@ -3132,44 +2874,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 20,
-      "question": "What is the Malayalam translation for the adverb \"usually\"?",
-      "questionMl": "“usually” എന്ന അഡ്വെർബിന്റെ മലയാളം അർത്ഥം എന്താണ്?",
+      "question": "Which frequency adverb describes something you do most days (around 80% of the time)?",
       "options": [
-        "A) ഒരിക്കലും ഇല്ല",
-        "B) അപൂർവ്വമായി",
-        "C) എപ്പോഴും",
-        "D) സാധാരണയായി (സാധാരണ)"
+        "A) Never",
+        "B) Rarely",
+        "C) Once",
+        "D) Usually"
       ],
       "correctIndex": 3
     },
     {
       "id": 21,
-      "question": "Complete the pattern: \"We practise English ___.\"",
-      "questionMl": "ഈ ഘടന പൂർത്തിയാക്കുക: \"We practise English ___.\"",
+      "question": "Complete the sentence: 'We practise English _____.'",
       "options": [
-        "A) every day.",
+        "A) every day",
         "B) yesterday",
-        "C) plays",
-        "D) rarely completed"
+        "C) last night",
+        "D) two days ago"
       ],
       "correctIndex": 0
     },
     {
       "id": 22,
-      "question": "Fill in the blank for an evening action: \"I finish my work at ___.\"",
-      "questionMl": "വൈകുന്നേരത്തെ ഒരു പ്രവർത്തനം സൂചിപ്പിക്കാൻ കോടി പൂരിപ്പിക്കുക: \"I finish my work at ___.\"",
+      "question": "Fill in the blank to describe an evening schedule: 'I finish my office work at _____ every evening.'",
       "options": [
         "A) 6 AM",
-        "B) 6 PM.",
+        "B) 6 PM",
         "C) morning",
-        "D) weekend"
+        "D) breakfast"
       ],
       "correctIndex": 1
     },
     {
       "id": 23,
-      "question": "Which word represents the absolute absence of an action (0% frequency)?",
-      "questionMl": "ഒരു പ്രവർത്തിയെ പൂർണ്ണമായും നിഷേധിക്കുന്ന വാക്ക് ഏതാണ് (0% ആവൃത്തി)?",
+      "question": "Which word means '0% of the time / not at all'?",
       "options": [
         "A) Often",
         "B) Sometimes",
@@ -3180,20 +2918,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "Fill in the blank using the correct verb form: \"My mother ___ delicious food.\"",
-      "questionMl": "ശരിയായ വെർബ് രൂപം ഉപയോഗിച്ച് കോടി പൂരിപ്പിക്കുക: \"My mother ___ delicious food.\"",
+      "question": "Fill in the blank: 'My mother _____ delicious food.'",
       "options": [
         "A) cook",
         "B) cooking",
-        "C) cooked",
+        "C) cooker",
         "D) cooks"
       ],
       "correctIndex": 3
     },
     {
       "id": 25,
-      "question": "How do you describe how you usually spend your weekends?",
-      "questionMl": "വാരാന്ത്യങ്ങൾ കുടുംബത്തോടൊപ്പം ചെലവഴിക്കുന്നതിനെക്കുറിച്ച് പറയാൻ:",
+      "question": "How do you describe your weekend routine correctly?",
       "options": [
         "A) On weekends, I usually relax at home with my family.",
         "B) On weekends, I am usually relax with family.",
@@ -3204,20 +2940,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "Complete the routine sequence pattern: \"I wake up at 6 AM. ___ I brush my teeth.\"",
-      "questionMl": "ദിനചര്യയുടെ ക്രമം പൂർത്തിയാക്കുക: \"I wake up at 6 AM. ___ I brush my teeth.\"",
+      "question": "Complete the sequence: 'I wake up at 6 AM. _____, I brush my teeth.'",
       "options": [
         "A) Finally",
-        "B) Then / After that",
+        "B) After that",
         "C) Never",
-        "D) Usually"
+        "D) Yesterday"
       ],
       "correctIndex": 1
     },
     {
       "id": 27,
-      "question": "Which negative auxiliary verb is used with 'He' and 'She' in the simple present tense?",
-      "questionMl": "സിമ്പിൾ പ്രസന്റ് ടെൻസിൽ 'He', 'She' എന്നിവയോടൊപ്പം ഉപയോഗിക്കുന്ന നെഗറ്റീവ് സഹായക്രിയ ഏതാണ്?",
+      "question": "Which negative helper is used with 'He' and 'She' in the Simple Present Tense?",
       "options": [
         "A) don't",
         "B) isn't",
@@ -3228,20 +2962,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "What does the Malayalam phrase \"ഞാൻ ബസിൽ ജോലിക്ക് പോകും\" mean in English?",
-      "questionMl": "“ഞാൻ ബസിൽ ജോലിക്ക് പോകും” എന്ന മലയാളം വാചകത്തിന്റെ ഇംഗ്ലീഷ് രൂപം എന്താണ്?",
+      "question": "Choose the correct sentence about commuting every day:",
       "options": [
-        "A) He goes to work by bus.",
-        "B) They go to work by bus.",
-        "C) I went to work by bus.",
+        "A) I goes to work by bus.",
+        "B) I going to work by bus.",
+        "C) I am go to work by bus.",
         "D) I go to work by bus."
       ],
       "correctIndex": 3
     },
     {
       "id": 29,
-      "question": "Complete the sentence: \"She _____ drink coffee; she prefers green tea.\"",
-      "questionMl": "അവൾ കാപ്പി കുടിക്കാറില്ല, ഗ്രീൻ ടീയാണ് ഇഷ്ടപ്പെടുന്നത്:",
+      "question": "Complete the sentence: 'She _____ drink coffee; she prefers green tea.'",
       "options": [
         "A) doesn't",
         "B) don't",
@@ -3252,8 +2984,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 30,
-      "question": "Fill in the blank: \"How often _____ you exercise each week?\"",
-      "questionMl": "ആഴ്ചയിൽ എത്ര തവണ വ്യായാമം ചെയ്യാറുണ്ട് എന്ന് ചോദിക്കാൻ:",
+      "question": "Fill in the blank: 'How often _____ you exercise each week?'",
       "options": [
         "A) does",
         "B) do",
@@ -3266,44 +2997,40 @@ const QUIZ_BANK = {
   "10": [
     {
       "id": 1,
-      "question": "Translate the definition into Malayalam: \"Verb എന്നാൽ ഒരു പ്രവർത്തിയെ (Action) സൂചിപ്പിക്കുന്ന വാക്കാണ്.\"",
-      "questionMl": "“Verb എന്നാൽ ഒരു പ്രവർത്തിയെ (Action) സൂചിപ്പിക്കുന്ന വാക്കാണ്” എന്ന ഇംഗ്ലീഷ് നിർവ്വചനം ഏതാണ്?",
+      "question": "In English grammar, what does an action verb tell us?",
       "options": [
-        "A) A verb is a decorative phrase.",
-        "B) A verb shows time.",
-        "C) A verb is an action word.",
-        "D) A verb describes options."
+        "A) A place name",
+        "B) A person's age",
+        "C) What someone does",
+        "D) A date on the calendar"
       ],
       "correctIndex": 2
     },
     {
       "id": 2,
-      "question": "Match the verb base form (V1) to its corresponding meaning: \"buy\"",
-      "questionMl": "“buy” എന്ന വെർബ് രൂപത്തിന്റെ ശരിയായ മലയാളം അർത്ഥം കണ്ടെത്തുക:",
+      "question": "Which sentence uses an action verb correctly in the Simple Present Tense?",
       "options": [
-        "A) വിൽക്കുക",
-        "B) പാചകം ചെയ്യുക",
-        "C) യാത്ര ചെയ്യുക",
-        "D) വാങ്ങുക"
+        "A) We writes emails every morning.",
+        "B) He read the newspaper every morning.",
+        "C) They buys fresh fruit daily.",
+        "D) I buy fresh fruit every morning."
       ],
       "correctIndex": 3
     },
     {
       "id": 3,
-      "question": "What is the V1 base form for the past verb \"went\" as shown in the Verb Forms chart?",
-      "questionMl": "വെർബ് ഫോം ചാർട്ടിൽ കാണിച്ചിരിക്കുന്നത് പോലെ \"went\" എന്ന വെർബിന്റെ V1 രൂപം ഏതാണ്?",
+      "question": "What is the base form (V1) of the past verb 'went'?",
       "options": [
         "A) go",
         "B) gone",
-        "C) come",
+        "C) going",
         "D) wented"
       ],
       "correctIndex": 0
     },
     {
       "id": 4,
-      "question": "Fill in the blank according to the plural subject rule: \"They ___ football.\"",
-      "questionMl": "ബഹുവചന സബ്ജക്റ്റ് നിയമം അനുസരിച്ച് കോടി പൂരിപ്പിക്കുക: \"They ___ football.\"",
+      "question": "Fill in the blank with the present simple form: 'They _____ football every Saturday.'",
       "options": [
         "A) plays",
         "B) play",
@@ -3314,8 +3041,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "Apply the singular third-person rule to fill in the blank: \"She ___ English.\"",
-      "questionMl": "ഏകവചന തേർഡ് പേഴ്‌സൺ നിയമം ഉപയോഗിച്ച് കോടി പൂരിപ്പിക്കുക: \"She ___ English.\"",
+      "question": "Apply the singular third-person rule: 'She _____ English every evening.'",
       "options": [
         "A) study",
         "B) studying",
@@ -3326,23 +3052,21 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "Translate the expression of liking: \"I like coffee.\"",
-      "questionMl": "“I like coffee” എന്ന വാചകം മലയാളത്തിലേക്ക് വിവർത്തനം ചെയ്യുക:",
+      "question": "Which sentence correctly expresses a personal like?",
       "options": [
-        "A) എനിക്ക് കാപ്പി ഇഷ്ടമല്ല.",
-        "B) അവൾക്ക് കാപ്പി ഇഷ്ടമാണ്.",
-        "C) എനിക്ക് ചായയാണ് ഇഷ്ടം.",
-        "D) എനിക്ക് കാപ്പി ഇഷ്ടമാണ്."
+        "A) I am like coffee.",
+        "B) I likes coffee.",
+        "C) I liking coffee.",
+        "D) I like coffee."
       ],
       "correctIndex": 3
     },
     {
       "id": 7,
-      "question": "How do you correctly state a dislike for a singular third person (He/She)?",
-      "questionMl": "ഒരു ഏകവചന തേർഡ് പേഴ്‌സണോട് (He/She) ബന്ധപ്പെടുത്തി ‘ഇഷ്ടമല്ല’ എന്ന് എങ്ങനെയാണ് ശരിയായി പറയുക?",
+      "question": "How do you correctly express a dislike for a third-person singular subject ('He')?",
       "options": [
-        "A) He doesn’t like tea.",
-        "B) He don’t like tea.",
+        "A) He doesn't like tea.",
+        "B) He don't like tea.",
         "C) He not like tea.",
         "D) He isn't like tea."
       ],
@@ -3350,44 +3074,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "Which phrase is used to express a structural choice or preference over something else?",
-      "questionMl": "ഒരു കാര്യത്തിന് പകരം മറ്റൊരു കാര്യത്തോടുള്ള മുൻഗണന പ്രകടിപ്പിക്കാൻ ഉപയോഗിക്കുന്ന വാചകം ഏതാണ്?",
+      "question": "Which sentence correctly states a preference between two drinks?",
       "options": [
-        "A) I like travel",
+        "A) I prefer tea than coffee.",
         "B) I prefer tea to coffee.",
-        "C) I think it is important.",
-        "D) I don't like waiting."
+        "C) I prefers tea to coffee.",
+        "D) I am prefer tea over coffee."
       ],
       "correctIndex": 1
     },
     {
       "id": 9,
-      "question": "Translate the opinion structure: \"I think English is important.\"",
-      "questionMl": "“I think English is important” എന്ന അഭിപ്രായ പ്രകടന വാചകം വിവർത്തനം ചെയ്യുക:",
+      "question": "Which sentence correctly expresses an opinion about learning?",
       "options": [
-        "A) ഞാൻ ഇംഗ്ലീഷ് പഠിക്കുന്നു.",
-        "B) ഇംഗ്ലീഷ് പഠിക്കാൻ എനിക്ക് ആഗ്രഹമുണ്ട്.",
-        "C) എന്റെ അഭിപ്രായത്തിൽ ഇംഗ്ലീഷ് പ്രധാനമാണ്.",
-        "D) ഇംഗ്ലീഷ് എളുപ്പമാണെന്ന് ഞാൻ കരുതുന്നു."
+        "A) I am think English is important.",
+        "B) I thinks English is important.",
+        "C) I think English is important.",
+        "D) I thinking English is important."
       ],
       "correctIndex": 2
     },
     {
       "id": 10,
-      "question": "Complete the belief pattern: \"I believe practice ___ confidence.\"",
-      "questionMl": "ഈ വിശ്വാസ പ്രകടന ഘടന പൂർത്തിയാക്കുക: \"I believe practice ___ confidence.\"",
+      "question": "Complete the belief statement: 'I believe practice _____ confidence.'",
       "options": [
-        "A) key to success",
-        "B) interesting",
-        "C) opinion",
+        "A) improve",
+        "B) improving",
+        "C) to improve",
         "D) improves"
       ],
       "correctIndex": 3
     },
     {
       "id": 11,
-      "question": "Which vocabulary word describes something that causes boredom or is uninteresting?",
-      "questionMl": "വിരസത ഉണ്ടാക്കുന്ന അല്ലെങ്കിൽ താൽപ്പര്യമില്ലാത്ത ഒരു കാര്യത്തെ വിവരിക്കുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which adjective describes something dull or uninteresting?",
       "options": [
         "A) Boring",
         "B) Exciting",
@@ -3398,107 +3118,98 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "Correct the common mistake: \"She like music.\"",
-      "questionMl": "പൊതുവായ ഈ തെറ്റ് തിരുത്തുക: \"She like music.\"",
+      "question": "Correct the common mistake: 'She like music.'",
       "options": [
         "A) She is like music.",
         "B) She likes music.",
-        "C) She don't like music.",
-        "D) She prefers music."
+        "C) She liking music.",
+        "D) She don't like music."
       ],
       "correctIndex": 1
     },
     {
       "id": 13,
-      "question": "Fix the following error sentence: \"He don’t like coffee.\"",
-      "questionMl": "താഴെ പറയുന്ന തെറ്റായ വാക്യം തിരുത്തുക: \"He don’t like coffee.\"",
+      "question": "Fix the negative mistake: 'He don't like coffee.'",
       "options": [
         "A) He not like coffee.",
         "B) He don't likes coffee.",
-        "C) He doesn’t like coffee.",
+        "C) He doesn't like coffee.",
         "D) He isn't like coffee."
       ],
       "correctIndex": 2
     },
     {
       "id": 14,
-      "question": "Fix this preference error pattern: \"I prefers tea.\"",
-      "questionMl": "മുൻഗണന വ്യക്തമാക്കുന്നതിലെ ഈ തെറ്റ് തിരുത്തുക: \"I prefers tea.\"",
+      "question": "Fix this error: 'I prefers tea.'",
       "options": [
         "A) I am prefer tea.",
-        "B) I prefering tea.",
-        "C) He prefers tea.",
+        "B) I preferring tea.",
+        "C) I prefering tea.",
         "D) I prefer tea."
       ],
       "correctIndex": 3
     },
     {
       "id": 15,
-      "question": "Correct this addition error: \"I am like football.\"",
-      "questionMl": "ഈ തെറ്റ് തിരുത്തുക: \"I am like football.\"",
+      "question": "Correct this common addition error: 'I am like football.'",
       "options": [
         "A) I like football.",
         "B) I liking football.",
         "C) I likes football.",
-        "D) I do like football."
+        "D) I am liking football."
       ],
       "correctIndex": 0
     },
     {
       "id": 16,
-      "question": "Complete the dialogue from the example conversation:",
-      "questionMl": "മാതൃകാ സംഭാഷണത്തിലെ ഭാഗം പൂർത്തിയാക്കുക:",
+      "question": "Complete the dialogue: 'What do you like to do in your free time?' -> 'I _____ reading books.'",
       "options": [
-        "A) like",
-        "B) prefer",
-        "C) think",
-        "D) believe"
+        "A) am like",
+        "B) like",
+        "C) likes",
+        "D) liking"
       ],
       "correctIndex": 1
     },
     {
       "id": 17,
-      "question": "In the same example conversation, what is Person B's opinion about learning English?",
-      "questionMl": "അതേ മാതൃകാ സംഭാഷണത്തിൽ, ഇംഗ്ലീഷ് പഠിക്കുന്നതിനെക്കുറിച്ച് ബി വ്യക്തിയുടെ അഭിപ്രായം എന്താണ്?",
+      "question": "Complete the reply about coffee: 'Do you like coffee?' -> 'No, I _____ tea.'",
       "options": [
-        "A) It is very boring",
-        "B) It is healthy",
-        "C) It is very important.",
-        "D) It is comfortable"
+        "A) prefers",
+        "B) am prefer",
+        "C) prefer",
+        "D) preferring"
       ],
       "correctIndex": 2
     },
     {
       "id": 18,
-      "question": "Which of the following is an \"English Power Usage\" used to express agreement with an opinion?",
-      "questionMl": "ഒരു അഭിപ്രായത്തോട് യോജിക്കുന്നു എന്ന് പ്രകടിപ്പിക്കാൻ ഉപയോഗിക്കുന്ന പവർ യൂസേജ് ഏതാണ്?",
+      "question": "When someone shares a view you completely support, which short response shows agreement?",
       "options": [
         "A) I disagree.",
-        "B) That’s my opinion.",
-        "C) My favourite…",
+        "B) I am agree.",
+        "C) No opinion.",
         "D) I agree."
       ],
       "correctIndex": 3
     },
     {
       "id": 19,
-      "question": "What does the vocabulary word \"delicious\" relate to?",
-      "questionMl": "“delicious” എന്ന വൊക്കാബുലറി വാക്ക് ഏതുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?",
+      "question": "Which adjective describes food that has a very pleasant taste?",
       "options": [
-        "A) Highly pleasant taste in food.",
-        "B) High speed travel",
-        "C) An opinion on grammar charts",
-        "D) A physical workspace structure"
+        "A) Delicious",
+        "B) Boring",
+        "C) Busy",
+        "D) Nervous"
       ],
       "correctIndex": 0
     },
     {
       "id": 20,
-      "question": "Complete the Useful Sentence Pattern: \"My favourite hobby is ___.\"",
-      "questionMl": "ഉപയോഗപ്രദമായ ഈ വാക്യ ഘടന പൂർത്തിയാക്കുക: \"My favourite hobby is ___.\"",
+      "question": "Complete the sentence: 'My favourite hobby is _____.'",
       "options": [
-        "A) travel",
-        "B) reading.",
+        "A) read",
+        "B) reading",
         "C) think",
         "D) important"
       ],
@@ -3506,32 +3217,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 21,
-      "question": "Translate the Malayalam phrase: \"പരിശീലനം ആത്മവിശ്വാസം വർധിപ്പിക്കുമെന്ന് ഞാൻ വിശ്വസിക്കുന്നു.\"",
-      "questionMl": "“പരിശീലനം ആത്മവിശ്വാസം വർധിപ്പിക്കുമെന്ന് ഞാൻ വിശ്വസിക്കുന്നു” എന്ന വാചകത്തിന്റെ ഇംഗ്ലീഷ് രൂപം എന്താണ്?",
+      "question": "Which sentence correctly uses 'believe' to share a positive view?",
       "options": [
-        "A) I think practice is key to success.",
-        "B) In my opinion, speaking is important.",
-        "C) I believe practice improves confidence.",
-        "D) My favourite hobby is reading."
+        "A) I am believe practice helps everyone.",
+        "B) I believes practice helps everyone.",
+        "C) I believe practice helps everyone.",
+        "D) I believing practice helps everyone."
       ],
       "correctIndex": 2
     },
     {
       "id": 22,
-      "question": "Which verb from the Important Verbs list means to move from one place to another, usually far away?",
-      "questionMl": "പ്രധാന വെർബുകളുടെ ലിസ്റ്റിൽ ഉൾപ്പെടുന്നതും ഒരു സ്ഥലത്തുനിന്ന് മറ്റൊരു സ്ഥലത്തേക്ക് യാത്ര ചെയ്യുക എന്ന അർത്ഥം വരുന്നതുമായ വാക്ക് ഏതാണ്?",
+      "question": "Which verb means 'to make a journey from one place to another'?",
       "options": [
-        "A) drive",
-        "B) play",
-        "C) cook",
-        "D) travel"
+        "A) Drive",
+        "B) Play",
+        "C) Cook",
+        "D) Travel"
       ],
       "correctIndex": 3
     },
     {
       "id": 23,
-      "question": "Fill in the blank using the correct verb form: \"My father ___ a car.\"",
-      "questionMl": "ശരിയായ വെർബ് രൂപം ഉപയോഗിച്ച് കോടി പൂരിപ്പിക്കുക: \"My father ___ a car.\"",
+      "question": "Fill in the blank: 'My father _____ a car.'",
       "options": [
         "A) drives",
         "B) drive",
@@ -3542,10 +3250,9 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "How do you politely express your personal opinion during a group discussion?",
-      "questionMl": "ഒരു ചർച്ചയിൽ സ്വന്തം അഭിപ്രായം മാന്യമായി വ്യക്തമാക്കാൻ ഏത് വാക്യമാണ് ഉപയോഗിക്കുന്നത്?",
+      "question": "How do you politely introduce your personal opinion in a discussion?",
       "options": [
-        "A) In mine opinion, online learning offer.",
+        "A) In mine opinion, online learning offer flexibility.",
         "B) In my opinion, online learning offers great flexibility.",
         "C) To my opinion, online learning is flex.",
         "D) For my opinion, online learning offer."
@@ -3554,8 +3261,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 25,
-      "question": "Complete the opinion phrase: \"In my ___, speaking is more important than memorizing.\"",
-      "questionMl": "ഈ അഭിപ്രായ പ്രകടന വാചകം പൂർത്തിയാക്കുക: \"In my ___, speaking is more important than memorizing.\"",
+      "question": "Complete the opinion phrase: 'In my _____, speaking is more important than memorizing rules.'",
       "options": [
         "A) believe",
         "B) recommendation",
@@ -3566,20 +3272,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "What is the base form (V1) for the verb meaning \"സംസാരിക്കുക\"?",
-      "questionMl": "“സംസാരിക്കുക” എന്ന് അർത്ഥം വരുന്ന വെർബിന്റെ V1 (ബേസ് ഫോം) ഏതാണ്?",
+      "question": "What is the V1 base form of the verb 'spoke'?",
       "options": [
-        "A) spoke",
-        "B) spoken",
-        "C) speaking",
+        "A) spoken",
+        "B) speaking",
+        "C) speaks",
         "D) speak"
       ],
       "correctIndex": 3
     },
     {
       "id": 27,
-      "question": "Which of the following sentences represents an accurate opinion structure?",
-      "questionMl": "താഴെ പറയുന്നവയിൽ ശരിയായ ഒരു അഭിപ്രായ പ്രകടന വാചകം ഏതാണ്?",
+      "question": "Which sentence expresses an opinion grammatically?",
       "options": [
         "A) I think this course is useful.",
         "B) I am think this course is useful.",
@@ -3590,8 +3294,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "Complete the sentence: \"I _____ reading non-fiction books to watching TV.\"",
-      "questionMl": "ടിവി കാണുന്നതിനേക്കാൾ ഞാൻ ഇഷ്ടപ്പെടുന്നത് പുസ്തകം വായിക്കാനാണ്:",
+      "question": "Complete the sentence: 'I _____ reading non-fiction books to watching TV.'",
       "options": [
         "A) prefers",
         "B) prefer",
@@ -3602,20 +3305,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "How do you express that you really like a particular South Indian dish?",
-      "questionMl": "ദോശ കഴിക്കാൻ തനിക്ക് വളരെ ഇഷ്ടമാണ് എന്ന് പറയാൻ:",
+      "question": "Which sentence expresses enjoyment naturally?",
       "options": [
-        "A) I really loves eating hot dosa.",
-        "B) I loving hot dosa with chutney.",
-        "C) I really love eating hot dosa with coconut chutney.",
-        "D) Mine love is hot dosa."
+        "A) I am really enjoy listening to music.",
+        "B) I really enjoys listening to music.",
+        "C) I really enjoy listening to music.",
+        "D) Mine enjoy listening to music."
       ],
       "correctIndex": 2
     },
     {
       "id": 30,
-      "question": "Fill in the blank: \"She _____ that teamwork is the key to business success.\"",
-      "questionMl": "ടീം വർക്കാണ് വിജയത്തിന്റെ രഹസ്യമെന്ന് അവൾ വിശ്വസിക്കുന്നു:",
+      "question": "Fill in the blank: 'She _____ that teamwork is the key to success.'",
       "options": [
         "A) believe",
         "B) believing",
@@ -3628,8 +3329,7 @@ const QUIZ_BANK = {
   "11": [
     {
       "id": 1,
-      "question": "Which sentence is grammatically correct?",
-      "questionMl": "\"അവൻ ഇവിടെ ജോലി ചെയ്യുമോ?\" എന്ന് ചോദിക്കാൻ 'Does' വന്നുകഴിഞ്ഞാൽ ക്രിയയുടെ കൂടെ 's' ചേർക്കരുത്.2",
+      "question": "Which Yes/No question in the Simple Present Tense is grammatically correct?",
       "options": [
         "A) Does he work here?",
         "B) Does he works here?",
@@ -3640,20 +3340,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "Choose the correct statement:",
-      "questionMl": "'She' എന്ന ഏകവചനത്തിനൊപ്പം ചോദ്യം ചോദിക്കാൻ 'Does' ഉപയോഗിക്കണം, കൂടാതെ ക്രിയ 'speak' എന്ന് ബേസ് ഫോം ആയിരിക്കണം.2",
+      "question": "Choose the grammatically correct question:",
       "options": [
         "A) Do she speak English?",
         "B) Does she speak English?",
         "C) Does she speaks English?",
-        "D) She speaks English?"
+        "D) Is she speak English?"
       ],
       "correctIndex": 1
     },
     {
       "id": 3,
-      "question": "Identify the mistake: \"Where you live?\"",
-      "questionMl": "\"നിങ്ങൾ എവിടെയാണ് താമസിക്കുന്നത്?\" എന്ന് കൃത്യമായി ചോദിക്കാൻ 'do' ആവശ്യമാണ്.2",
+      "question": "Correct the mistake: 'Where you live?'",
       "options": [
         "A) Where does you live?",
         "B) Where you are live?",
@@ -3664,8 +3362,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "What is the correct question for \"I work in a hospital\"?",
-      "questionMl": "\"നിങ്ങൾ എന്ത് ജോലി ചെയ്യുന്നു?\" എന്ന് ചോദിക്കാനുള്ള ശരിയായ രൂപം.2",
+      "question": "What is the correct question to ask about someone's occupation?",
       "options": [
         "A) What does you do?",
         "B) What you do?",
@@ -3676,8 +3373,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "Fill in the blank: \"He never ______ tea.\"",
-      "questionMl": "'He' എന്ന സബ്ജക്റ്റ് വരുമ്പോൾ സാധാരണ പ്രസ്താവനകളിൽ ക്രിയയുടെ കൂടെ 's' അല്ലെങ്കിൽ 'es' ചേർക്കണം (He never drinks tea - അവൻ ഒരിക്കലും കള്ളം പറയില്ല/ചായ കുടിക്കില്ല).2",
+      "question": "Fill in the blank: 'He never _____ tea.'",
       "options": [
         "A) drinks",
         "B) drink",
@@ -3688,56 +3384,51 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "What does \"Always\" mean in Malayalam?",
-      "questionMl": "Always എന്നാൽ എപ്പോഴും.2",
+      "question": "Complete the habit sentence: 'She _____ misses her class; she attends almost every day.'",
       "options": [
-        "A) സാധാരണ",
-        "B) എപ്പോഴും",
-        "C) പലപ്പോഴും",
-        "D) ചിലപ്പോൾ"
+        "A) always",
+        "B) rarely",
+        "C) often",
+        "D) usually"
       ],
       "correctIndex": 1
     },
     {
       "id": 7,
-      "question": "Choose the correct translation: \"ഞാൻ സാധാരണ ചായ കുടിക്കും.\"",
-      "questionMl": "'Usually' എന്നാൽ 'സാധാരണ' എന്നാണ് അർത്ഥം.2",
+      "question": "Fill in the blank with the right verb form: '_____ your father work in another city?'",
       "options": [
-        "A) I always drink tea.",
-        "B) I often drink tea.",
-        "C) I usually drink tea.",
-        "D) I sometimes drink tea."
+        "A) Do",
+        "B) Is",
+        "C) Does",
+        "D) Are"
       ],
       "correctIndex": 2
     },
     {
       "id": 8,
-      "question": "Complete the sentence: \"I ______ practise English.\" (ഞാൻ പലപ്പോഴും ഇംഗ്ലീഷ് പരിശീലിക്കും.)",
-      "questionMl": "'Often' എന്നാൽ പലപ്പോഴും.2",
+      "question": "Complete the frequency sentence: 'I _____ practise English in the evening—about four or five times a week.'",
       "options": [
         "A) never",
-        "B) rarely",
-        "C) always",
+        "B) once",
+        "C) hardly",
         "D) often"
       ],
       "correctIndex": 3
     },
     {
       "id": 9,
-      "question": "Which word means \"അപൂർവ്വമായി\"?",
-      "questionMl": "Rarely എന്നാൽ അപൂർവ്വമായി.2",
+      "question": "Which sentence places the frequency adverb in the natural position?",
       "options": [
-        "A) Rarely",
-        "B) Sometimes",
-        "C) Usually",
-        "D) Never"
+        "A) I always wake up early.",
+        "B) I wake always up early.",
+        "C) Always I wakes up early.",
+        "D) I am always wake up early."
       ],
       "correctIndex": 0
     },
     {
       "id": 10,
-      "question": "Complete the response: \"Do you practise English every day?\" -> \"Yes, ______.\"",
-      "questionMl": "'Do' ഉപയോഗിച്ച് ചോദിക്കുന്ന ചോദ്യങ്ങൾക്ക് അതെ എന്ന് പറയാൻ 'Yes, I do' എന്ന് ഉപയോഗിക്കാം.2",
+      "question": "Complete the short answer: 'Do you practise English every day?' -> 'Yes, _____.'",
       "options": [
         "A) I practise",
         "B) I do",
@@ -3748,20 +3439,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "\"Does your father work abroad?\" - What is the Malayalam meaning?",
-      "questionMl": "വിദേശത്ത് ജോലി ചെയ്യുമോ എന്ന് ചോദിക്കുന്ന ലളിതമായ ചോദ്യം.2",
+      "question": "Choose the correct short affirmative answer to 'Does he drive a car?'",
       "options": [
-        "A) നിങ്ങളുടെ അച്ഛൻ എവിടെയാണ് ജോലി ചെയ്യുന്നത്?",
-        "B) നിങ്ങളുടെ അച്ഛൻ ജോലി ചെയ്യുകയാണോ?",
-        "C) നിങ്ങളുടെ അച്ഛൻ വിദേശത്ത് ജോലി ചെയ്യുമോ?",
-        "D) അച്ഛൻ എപ്പോഴാണ് വരുന്നത്?"
+        "A) Yes, he do.",
+        "B) Yes, he is.",
+        "C) Yes, he does.",
+        "D) Yes, he drives."
       ],
       "correctIndex": 2
     },
     {
       "id": 12,
-      "question": "Fill in the blank: \"______ language do you speak at home?\"",
-      "questionMl": "\"നിങ്ങൾ വീട്ടിൽ ഏത് ഭാഷയാണ് സംസാരിക്കുന്നത്?\" എന്നതിൽ 'ഏത്' എന്നതിന് 'Which' ഉപയോഗിക്കുന്നു.2",
+      "question": "Fill in the blank: '_____ language do you speak at home?'",
       "options": [
         "A) Who",
         "B) Whose",
@@ -3772,20 +3461,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "Choose the correct WH-word: \"______ do you wake up?\" (നിങ്ങൾ എപ്പോഴാണ് എഴുന്നേൽക്കുന്നത്?)",
-      "questionMl": "'എപ്പോൾ' എന്ന് ചോദിക്കാൻ 'When' ഉപയോഗിക്കണം.2",
+      "question": "Choose the correct WH-word to ask about someone's wake-up time: '_____ do you wake up?'",
       "options": [
         "A) When",
-        "B) What",
+        "B) Who",
         "C) Where",
-        "D) Why"
+        "D) Which"
       ],
       "correctIndex": 0
     },
     {
       "id": 14,
-      "question": "What is the correct structure for a question with 'They'?",
-      "questionMl": "'They' ബഹുവചനം ആയതുകൊണ്ട് 'Do' ഉപയോഗിക്കണം.2",
+      "question": "Which question with 'they' is grammatically correct?",
       "options": [
         "A) Does they play football?",
         "B) Do they play football?",
@@ -3796,44 +3483,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "What does the power usage \"Tell me more\" mean?",
-      "questionMl": "Tell me more എന്നാൽ കൂടുതൽ വിവരങ്ങൾ പങ്കുവെക്കാൻ ആവശ്യപ്പെടുന്നത്.2",
+      "question": "When a friend begins sharing an interesting story, how do you encourage them to continue?",
       "options": [
-        "A) അത് താല്പര്യമുണർത്തുന്നതാണ്.",
-        "B) എനിക്ക് മനസ്സിലായി.",
-        "C) എന്നോട് കൂടുതൽ പറയൂ.",
-        "D) ശരി."
+        "A) Stop talking.",
+        "B) Never mind.",
+        "C) Tell me more!",
+        "D) I don't listen."
       ],
       "correctIndex": 2
     },
     {
       "id": 16,
-      "question": "What is the English vocabulary word for \"ദിനചര്യ\"?",
-      "questionMl": "Routine എന്നാൽ ദിനചര്യ.2",
+      "question": "Which word means 'the regular order in which you usually do things every day'?",
       "options": [
-        "A) Conversation",
-        "B) Confidence",
-        "C) Interview",
+        "A) Interview",
+        "B) Surprise",
+        "C) Accident",
         "D) Routine"
       ],
       "correctIndex": 3
     },
     {
       "id": 17,
-      "question": "Translate to English: \"നിങ്ങൾ എങ്ങനെയാണ് ജോലിക്ക് പോകുന്നത്?\"",
-      "questionMl": "'എങ്ങനെ' എന്നതിന് 'How' ഉപയോഗിക്കുന്നു.2",
+      "question": "Complete the question asking about transport: '_____ do you travel to work every morning?'",
       "options": [
-        "A) How do you travel to work?",
-        "B) Where do you travel to work?",
-        "C) When do you travel to work?",
-        "D) Why do you travel to work?"
+        "A) How",
+        "B) Who",
+        "C) Whose",
+        "D) Whom"
       ],
       "correctIndex": 0
     },
     {
       "id": 18,
-      "question": "Choose the negative answer for: \"Does she study every day?\"",
-      "questionMl": "'Does' ചോദ്യത്തിന്റെ നെഗറ്റീവ് ഷോർട്ട് ആൻസർ 'No, she doesn't' എന്നാണ്.2",
+      "question": "Choose the correct short negative answer to 'Does she study every day?'",
       "options": [
         "A) No, she don't.",
         "B) No, she doesn't.",
@@ -3844,80 +3527,73 @@ const QUIZ_BANK = {
     },
     {
       "id": 19,
-      "question": "\"Whose book do you use?\" - What is the Malayalam meaning?",
-      "questionMl": "'Whose' എന്നാൽ 'ആരുടെ' എന്നാണ് അർത്ഥം.2",
+      "question": "Fill in the blank to ask who owns the book: '_____ book do you use for practice?'",
       "options": [
-        "A) നിങ്ങൾ ഏത് പുസ്തകമാണ് ഉപയോഗിക്കുന്നത്?",
-        "B) നിങ്ങൾ എവിടെയാണ് പുസ്തകം വെച്ചത്?",
-        "C) നിങ്ങൾ ആരുടെ പുസ്തകമാണ് ഉപയോഗിക്കുന്നത്?",
-        "D) ആരാണ് ഈ പുസ്തകം തന്നത്?"
+        "A) Who",
+        "B) Whom",
+        "C) Whose",
+        "D) Where"
       ],
       "correctIndex": 2
     },
     {
       "id": 20,
-      "question": "Fill in the blank: \"We usually ______ at night.\"",
-      "questionMl": "'We' എന്ന സബ്ജക്റ്റിനൊപ്പം ക്രിയയുടെ ബേസ് ഫോം (study) ഉപയോഗിക്കുന്നു.2",
+      "question": "Fill in the blank: 'We usually _____ at night.'",
       "options": [
         "A) studies",
         "B) studying",
-        "C) studied",
+        "C) to study",
         "D) study"
       ],
       "correctIndex": 3
     },
     {
       "id": 21,
-      "question": "Which word matches with \"ഒരിക്കലും ഇല്ല\"?",
-      "questionMl": "Never എന്നാൽ ഒരിക്കലും ഇല്ല.2",
+      "question": "Complete the negative short answer: 'Do they live near your office?' -> 'No, _____.'",
       "options": [
-        "A) Never",
-        "B) Rarely",
-        "C) Sometimes",
-        "D) Often"
+        "A) they don't",
+        "B) they doesn't",
+        "C) they aren't",
+        "D) they not"
       ],
       "correctIndex": 0
     },
     {
       "id": 22,
-      "question": "Select the correct vocabulary for \"ആശയവിനിമയം\":",
-      "questionMl": "Communication എന്നാൽ ആശയവിനിമയം.2",
+      "question": "Which word means 'the exchange of ideas and information through speaking or writing'?",
       "options": [
-        "A) Practice",
+        "A) Schedule",
         "B) Communication",
-        "C) Schedule",
+        "C) Silence",
         "D) Habit"
       ],
       "correctIndex": 1
     },
     {
       "id": 23,
-      "question": "What is the meaning of \"That’s interesting\"?",
-      "questionMl": "സംഭാഷണങ്ങളിൽ താല്പര്യം പ്രകടിപ്പിക്കാൻ ഉപയോഗിക്കുന്ന ശൈലി.2",
+      "question": "Which response politely shows curiosity when someone tells you a surprising fact?",
       "options": [
-        "A) തീർച്ചയായും.",
-        "B) നന്ദി.",
-        "C) അത് വളരെ കൗതുകകരമാണ് / താല്പര്യമുണർത്തുന്നതാണ്.",
-        "D) എനിക്ക് മനസ്സിലായി."
+        "A) Boring.",
+        "B) Stop now.",
+        "C) That's interesting!",
+        "D) I doesn't care."
       ],
       "correctIndex": 2
     },
     {
       "id": 24,
-      "question": "\"Who teaches you English?\" - What is the translation?",
-      "questionMl": "'Who' എന്നാൽ 'ആര്'.2",
+      "question": "Fill in the blank: '_____ teaches you English?'",
       "options": [
-        "A) നിങ്ങൾ എപ്പോഴാണ് ഇംഗ്ലീഷ് പഠിക്കുന്നത്?",
-        "B) നിങ്ങൾ എങ്ങനെയാണ് ഇംഗ്ലീഷ് പഠിക്കുന്നത്?",
-        "C) നിങ്ങൾ എവിടെയാണ് ഇംഗ്ലീഷ് പഠിക്കുന്നത്?",
-        "D) നിങ്ങളെ ഇംഗ്ലീഷ് പഠിപ്പിക്കുന്നത് ആരാണ്?"
+        "A) Whom",
+        "B) Whose",
+        "C) Where",
+        "D) Who"
       ],
       "correctIndex": 3
     },
     {
       "id": 25,
-      "question": "Complete the statement: \"She always ______ on time.\"",
-      "questionMl": "ഏകവചനമായ 'She' ഒപ്പം 'comes' വരുന്നു.2",
+      "question": "Complete the sentence: 'She always _____ on time.'",
       "options": [
         "A) comes",
         "B) come",
@@ -3928,8 +3604,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "Fill in the blank: \"______ do you live?\" - \"I live in Malappuram.\"",
-      "questionMl": "സ്ഥലത്തെക്കുറിച്ച് ചോദിക്കാൻ 'Where' ഉപയോഗിക്കുന്നു.2",
+      "question": "Fill in the blank: '_____ do you live?' -> 'I live in Malappuram.'",
       "options": [
         "A) What",
         "B) Where",
@@ -3940,11 +3615,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "Find the incorrect sentence structure:",
-      "questionMl": "'You' വിനൊപ്പം 'does' ഉപയോഗിക്കാൻ പാടില്ല, 'do' ആണ് വരേണ്ടത്.2",
+      "question": "Which question contains a grammatical error?",
       "options": [
-        "A) I always wake up early.",
-        "B) I never miss my class.",
+        "A) When do you wake up?",
+        "B) Why do you learn English?",
         "C) What does you do?",
         "D) Do you work on Sundays?"
       ],
@@ -3952,32 +3626,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "What does \"Habit\" mean?",
-      "questionMl": "Habit എന്നാൽ ശീലം.2",
+      "question": "Which word means 'something that you do often and regularly, almost without thinking'?",
       "options": [
-        "A) ദിനചര്യ",
-        "B) സംഭാഷണം",
-        "C) ആത്മവിശ്വാസം",
-        "D) ശീലം"
+        "A) Interview",
+        "B) Conversation",
+        "C) Reply",
+        "D) Habit"
       ],
       "correctIndex": 3
     },
     {
       "id": 29,
-      "question": "\"I see.\" in a conversation expression means:",
-      "questionMl": "മറ്റൊരാൾ പറയുന്നത് കേട്ട് മനസ്സിലായി എന്ന് കാണിക്കുന്ന പ്രയോഗം.2",
+      "question": "Which short expression shows that you understand what the other speaker just explained?",
       "options": [
-        "A) എനിക്ക് മനസ്സിലായി / ഓ അങ്ങനെയാണോ.",
-        "B) ഞാൻ കാണുന്നുണ്ട്.",
-        "C) ശരി പോകാം.",
-        "D) ഇതൊരു നല്ല ചോദ്യമാണ്."
+        "A) I see.",
+        "B) Tell me never.",
+        "C) Ask me.",
+        "D) I doesn't know."
       ],
       "correctIndex": 0
     },
     {
       "id": 30,
-      "question": "Correct this question: \"Do you speaks English?\"",
-      "questionMl": "'You' വിനൊപ്പം 'Do' വരണം, ക്രിയയിൽ 's' വരാൻ പാടില്ല.2",
+      "question": "Correct this question: 'Do you speaks English?'",
       "options": [
         "A) Does you speak English?",
         "B) Do you speak English?",
@@ -3990,32 +3661,29 @@ const QUIZ_BANK = {
   "12": [
     {
       "id": 1,
-      "question": "What is the basic structure of the Present Continuous Tense?",
-      "questionMl": "നിലവിൽ നടക്കുന്ന കാര്യങ്ങൾ പറയാനുള്ള വാചകഘടന.3",
+      "question": "What is the structure of the Present Continuous Tense?",
       "options": [
         "A) Subject + V1 + s/es",
         "B) Subject + have/has + V3",
-        "C) Subject + am/is/are + Verb + ing",
+        "C) Subject + am/is/are + Verb-ing",
         "D) Subject + do/does + V1"
       ],
       "correctIndex": 2
     },
     {
       "id": 2,
-      "question": "Which sentence represents an action happening right now?",
-      "questionMl": "\"ഞാൻ ഇംഗ്ലീഷ് പഠിച്ചുകൊണ്ടിരിക്കുന്നു\".3",
+      "question": "Which sentence describes an action happening right now?",
       "options": [
         "A) I study English every day.",
         "B) I studied English yesterday.",
         "C) I always study English.",
-        "D) I am studying English."
+        "D) I am studying English right now."
       ],
       "correctIndex": 3
     },
     {
       "id": 3,
-      "question": "Correct the mistake: \"I studying English.\"",
-      "questionMl": "'I' എന്നതിനൊപ്പം എപ്പോഴും 'am' ചേർക്കണം.3",
+      "question": "Correct the mistake: 'I studying English.'",
       "options": [
         "A) I am studying English.",
         "B) I is studying English.",
@@ -4026,8 +3694,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "Complete the sentence: \"He ______ working now.\"",
-      "questionMl": "'He' എന്ന ഏകവചനത്തിനൊപ്പം 'is' ഉപയോഗിക്കുന്നു.3",
+      "question": "Complete the sentence: 'He _____ working at his desk right now.'",
       "options": [
         "A) are",
         "B) is",
@@ -4038,32 +3705,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "Choose the correct form: \"They ______ playing football.\"",
-      "questionMl": "'They' ബഹുവചനമായതിനാൽ 'are' വരുന്നു.3",
+      "question": "Choose the correct helping verb: 'They _____ playing football.'",
       "options": [
         "A) is",
         "B) am",
         "C) are",
-        "D) was"
+        "D) be"
       ],
       "correctIndex": 2
     },
     {
       "id": 6,
-      "question": "What is the Malayalam translation for \"She is cooking dinner.\"?",
-      "questionMl": "Dinner എന്നാൽ രാത്രിയിലെ ഭക്ഷണം.3",
+      "question": "Which sentence correctly uses Present Continuous with 'she'?",
       "options": [
-        "A) അവൾ ഉച്ചഭക്ഷണം കഴിക്കുകയാണ്.",
-        "B) അവൾ ഭക്ഷണം വിളമ്പുകയാണ്.",
-        "C) അവൾ എപ്പോഴും പാചകം ചെയ്യും.",
-        "D) അവൾ രാത്രി ഭക്ഷണം പാചകം ചെയ്യുകയാണ്."
+        "A) She cooking dinner now.",
+        "B) She are cooking dinner now.",
+        "C) She am cooking dinner now.",
+        "D) She is cooking dinner now."
       ],
       "correctIndex": 3
     },
     {
       "id": 7,
-      "question": "Complete the sentence: \"The baby ______ sleeping.\"",
-      "questionMl": "കുഞ്ഞ് (ഏകവചനം) ഉറങ്ങുകയാണ്.3",
+      "question": "Complete the sentence: 'The baby _____ sleeping peacefully.'",
       "options": [
         "A) is",
         "B) are",
@@ -4074,8 +3738,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "Fill in the blank: \"We are ______ for the bus.\"",
-      "questionMl": "തുടർച്ചയായ പ്രവർത്തിയെ കാണിക്കാൻ verb + ing വേണം.3",
+      "question": "Fill in the blank: 'We are _____ for the bus at the moment.'",
       "options": [
         "A) wait",
         "B) waiting",
@@ -4086,32 +3749,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "Identify the incorrect sentence:",
-      "questionMl": "'They' എന്നതിനൊപ്പം 'is' ഉപയോഗിച്ചത് തെറ്റാണ്, 'are' ആണ് വരേണ്ടത്.3",
+      "question": "Which Present Continuous sentence has a subject-verb agreement error?",
       "options": [
         "A) He is driving a car.",
         "B) We are learning English.",
-        "C) They is playing.",
+        "C) They is playing football.",
         "D) I am watching a movie."
       ],
       "correctIndex": 2
     },
     {
       "id": 10,
-      "question": "Translate to English: \"ഞാൻ എന്റെ സുഹൃത്തിനോട് സംസാരിക്കുകയാണ്.\"",
-      "questionMl": "ഇപ്പോൾ സംസാരിച്ചുകൊണ്ടിരിക്കുന്നതിനാൽ Present Continuous രൂപം.3",
+      "question": "Complete the phone update: 'I _____ talking to my manager right now; I will call you back.'",
       "options": [
-        "A) I talk to my friend.",
-        "B) I speaking to my friend.",
-        "C) I was talking to my friend.",
-        "D) I am talking to my friend."
+        "A) is",
+        "B) are",
+        "C) be",
+        "D) am"
       ],
       "correctIndex": 3
     },
     {
       "id": 11,
-      "question": "What is the \"ing\" form of the verb \"drive\"?",
-      "questionMl": "'drive' എന്ന വാക്കിന്റെ ഒടുവിലെ 'e' ഒഴിവാക്കിയാണ് 'ing' ചേർക്കുന്നത്.3",
+      "question": "What is the correct '-ing' spelling of the verb 'drive'?",
       "options": [
         "A) driving",
         "B) driveing",
@@ -4122,56 +3782,51 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "Which word means \"നിലവിൽ\" or \"ഇപ്പോൾ\"?",
-      "questionMl": "Currently എന്നാൽ നിലവിൽ.3",
+      "question": "Which time adverb means 'at the present time / right now'?",
       "options": [
         "A) Yesterday",
         "B) Currently",
-        "C) Always",
+        "C) Last year",
         "D) Rarely"
       ],
       "correctIndex": 1
     },
     {
       "id": 13,
-      "question": "Fill in the blank: \"They are travelling ______ Kochi.\"",
-      "questionMl": "കൊച്ചിയിലേക്ക് യാത്ര ചെയ്യുകയാണ് എന്ന് പറയാൻ 'to' ഉപയോഗിക്കുന്നു.3",
+      "question": "Fill in the blank: 'They are travelling _____ Kochi today.'",
       "options": [
         "A) at",
         "B) on",
         "C) to",
-        "D) in"
+        "D) of"
       ],
       "correctIndex": 2
     },
     {
       "id": 14,
-      "question": "What does the power usage \"Hold on…\" mean?",
-      "questionMl": "Hold on എന്നാൽ അല്പം കാത്തുനിൽക്കാൻ ആവശ്യപ്പെടുന്നത്.3",
+      "question": "Which short spoken phrase politely asks someone to wait for a few seconds?",
       "options": [
-        "A) ഞാൻ വന്നുകൊണ്ടിരിക്കുകയാണ്.",
-        "B) എനിക്ക് തിരക്കാണ്.",
-        "C) ഞാൻ അതിൽ വർക്ക് ചെയ്യുകയാണ്.",
-        "D) അല്പം കാത്തിരിക്കൂ / ഒരു മിനിറ്റ്."
+        "A) I finished yesterday.",
+        "B) Stop now.",
+        "C) Never mind.",
+        "D) Hold on, please."
       ],
       "correctIndex": 3
     },
     {
       "id": 15,
-      "question": "Translate to English: \"അവർ ഉച്ചഭക്ഷണം കഴിക്കുകയാണ്.\"",
-      "questionMl": "Lunch എന്നാൽ ഉച്ചഭക്ഷണം.3",
+      "question": "Choose the correct Present Continuous sentence for an action at lunchtime:",
       "options": [
-        "A) They are having lunch.",
-        "B) They are cooking lunch.",
-        "C) They have lunch.",
-        "D) They are eating dinner."
+        "A) They are having lunch right now.",
+        "B) They having lunch right now.",
+        "C) They is having lunch right now.",
+        "D) They are have lunch right now."
       ],
       "correctIndex": 0
     },
     {
       "id": 16,
-      "question": "What is the correct short answer to: \"Is your brother working now?\"",
-      "questionMl": "'Is' വെച്ച് ചോദിച്ച ചോദ്യത്തിന് 'Yes, he is' എന്ന് മറുപടി നൽകാം.3",
+      "question": "What is the correct short answer to 'Is your brother working now?'",
       "options": [
         "A) Yes, he does.",
         "B) Yes, he is.",
@@ -4182,20 +3837,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "\"Give me a moment.\" means:",
-      "questionMl": "സമയത്തിനായി അപേക്ഷിക്കുന്ന പ്രയോഗം.3",
+      "question": "If you need a few seconds before answering a call, what is a polite phrase to say?",
       "options": [
-        "A) എനിക്ക് ഒരു അവസരം തരൂ.",
-        "B) എനിക്ക് വഴി തരൂ.",
-        "C) എനിക്ക് ഒരു നിമിഷം തരൂ.",
-        "D) ഞാൻ പോവുകയാണ്."
+        "A) Go away.",
+        "B) I am late yesterday.",
+        "C) Give me a moment.",
+        "D) Do not call."
       ],
       "correctIndex": 2
     },
     {
       "id": 18,
-      "question": "\"We ______ practising together.\"",
-      "questionMl": "We എന്നതിനൊപ്പം 'are' വരുന്നു.3",
+      "question": "Complete the sentence: 'We _____ practising English speaking together.'",
       "options": [
         "A) am",
         "B) is",
@@ -4206,8 +3859,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 19,
-      "question": "Find the mistake: \"She cooking now.\"",
-      "questionMl": "തുണക്രിയയായ 'is' ഇവിടെ വിട്ടുപോയിരിക്കുന്നു.3",
+      "question": "Correct the missing-verb mistake: 'She cooking now.'",
       "options": [
         "A) She is cooking now.",
         "B) She are cooking now.",
@@ -4218,44 +3870,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 20,
-      "question": "\"Right now…\" is best translated as:",
-      "questionMl": "ഇപ്പോൾ നടന്നുകൊണ്ടിരിക്കുന്ന കാര്യങ്ങൾക്ക് ഊന്നൽ നൽകാൻ.3",
+      "question": "Choose the correct '-ing' spelling for 'practise':",
       "options": [
-        "A) ശരിയായ വശത്ത്",
-        "B) ഈ നിമിഷത്തിൽ / ഇപ്പോൾ തന്നെ",
-        "C) പിന്നീട്",
-        "D) എപ്പോഴും"
+        "A) practiseing",
+        "B) practising",
+        "C) practissing",
+        "D) practisings"
       ],
       "correctIndex": 1
     },
     {
       "id": 21,
-      "question": "What is the vocabulary word for \"കാത്തിരിക്കുന്നു\"?",
-      "questionMl": "Waiting എന്നാൽ കാത്തിരിക്കുന്നു.3",
+      "question": "Fill in the blank with the right verb: 'I am _____ for my friend outside the gate.'",
       "options": [
-        "A) Learning",
-        "B) Travelling",
-        "C) Waiting",
-        "D) Speaking"
+        "A) wait",
+        "B) waited",
+        "C) waiting",
+        "D) waits"
       ],
       "correctIndex": 2
     },
     {
       "id": 22,
-      "question": "\"He is talking on the phone.\" - What is the Malayalam meaning?",
-      "questionMl": "നിലവിൽ ഫോണിൽ സംസാരിച്ചുകൊണ്ടിരിക്കുന്നു.3",
+      "question": "Correct the error in 'He are working on the report.'",
       "options": [
-        "A) അവൻ ഫോൺ വിളിക്കുകയായിരുന്നു.",
-        "B) അവൻ ഫോൺ വാങ്ങുകയാണ്.",
-        "C) അവൻ ഫോൺ തിരയുകയാണ്.",
-        "D) അവൻ ഫോണിൽ സംസാരിക്കുകയാണ്."
+        "A) He am working on the report.",
+        "B) He working on the report.",
+        "C) He does working on the report.",
+        "D) He is working on the report."
       ],
       "correctIndex": 3
     },
     {
       "id": 23,
-      "question": "Fill in the blank: \"I am ______ a movie.\"",
-      "questionMl": "സിനിമ കണ്ടുകൊണ്ടിരിക്കുകയാണ്.3",
+      "question": "Fill in the blank: 'I am _____ a movie with my family tonight.'",
       "options": [
         "A) watching",
         "B) watch",
@@ -4266,8 +3914,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "Choose the correctly spelled \"-ing\" word for \"write\":",
-      "questionMl": "'write' എന്ന വാക്ക് 'writing' ആയി മാറുന്നു.3",
+      "question": "Choose the correctly spelled '-ing' form of 'write':",
       "options": [
         "A) writeing",
         "B) writing",
@@ -4278,35 +3925,32 @@ const QUIZ_BANK = {
     },
     {
       "id": 25,
-      "question": "What does \"I’m on my way.\" mean?",
-      "questionMl": "യാത്രയിലാണ് എന്ന് അറിയിക്കാൻ ഉപയോഗിക്കുന്ന കോമൺ പ്രയോഗം.3",
+      "question": "When a colleague asks 'Where are you?', which natural phrase tells them you are currently travelling there?",
       "options": [
-        "A) ഞാൻ എന്റെ സ്വന്തം വഴിയിലാണ്.",
-        "B) എനിക്ക് വഴി അറിയാം.",
-        "C) ഞാൻ വന്നുകൊണ്ടിരിക്കുകയാണ് / വഴിയിലാണ്.",
-        "D) ഞാൻ തിരക്കിലാണ്."
+        "A) I am yesterday.",
+        "B) I was there tomorrow.",
+        "C) I'm on my way.",
+        "D) I went every day."
       ],
       "correctIndex": 2
     },
     {
       "id": 26,
-      "question": "\"You are speaking very well.\" - What does this sentence convey?",
-      "questionMl": "മറുപക്ഷത്തുള്ളയാളുടെ നിലവിലെ സംസാരത്തെ അഭിനന്ദിക്കുന്നു.3",
+      "question": "Complete the question: 'What _____ you doing at the moment?'",
       "options": [
-        "A) നിങ്ങൾ സംസാരിക്കണം.",
-        "B) നിങ്ങൾ നന്നായി സംസാരിക്കാറില്ല.",
-        "C) നിങ്ങൾ സംസാരിക്കാൻ പഠിക്കുകയാണ്.",
-        "D) നിങ്ങൾ വളരെ നന്നായി സംസാരിക്കുകയാണ്."
+        "A) is",
+        "B) do",
+        "C) am",
+        "D) are"
       ],
       "correctIndex": 3
     },
     {
       "id": 27,
-      "question": "Complete: \"I am learning ______ words.\"",
-      "questionMl": "\"ഞാൻ പുതിയ വാക്കുകൾ പഠിക്കുകയാണ്.\"3",
+      "question": "Complete the sentence: 'I am learning _____ words today.'",
       "options": [
         "A) new",
-        "B) now",
+        "B) newly",
         "C) currently",
         "D) right now"
       ],
@@ -4314,8 +3958,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "Correct this sentence: \"We am learning English.\"",
-      "questionMl": "'We' വിനൊപ്പം 'are' ആണ് ഉപയോഗിക്കേണ്ടത്.3",
+      "question": "Correct this sentence: 'We am learning English.'",
       "options": [
         "A) We is learning English.",
         "B) We are learning English.",
@@ -4326,25 +3969,23 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "\"I am drinking coffee.\" - What is the action time?",
-      "questionMl": "പ്രസന്റ് കണ്ടിന്യൂവസ് തത്സമയ പ്രവർത്തനങ്ങളെ സൂചിപ്പിക്കുന്നു.3",
+      "question": "What time frame does 'I am drinking coffee' normally describe?",
       "options": [
-        "A) Past time",
-        "B) Every day habit",
-        "C) Right now (ഇപ്പോൾ)",
-        "D) Future plan"
+        "A) Yesterday morning",
+        "B) Next year",
+        "C) Happening right now / around this moment",
+        "D) A finished action ten years ago"
       ],
       "correctIndex": 2
     },
     {
       "id": 30,
-      "question": "\"At the moment…\" has the same meaning as:",
-      "questionMl": "At the moment എന്നാൽ ഈ സമയത്ത് / ഇപ്പോൾ.3",
+      "question": "Which phrase has the same meaning as 'at the moment'?",
       "options": [
-        "A) Always",
-        "B) Sometimes",
+        "A) Last week",
+        "B) Always",
         "C) Never",
-        "D) Right now / Currently"
+        "D) Right now"
       ],
       "correctIndex": 3
     }
@@ -4352,56 +3993,51 @@ const QUIZ_BANK = {
   "13": [
     {
       "id": 1,
-      "question": "What is the sentence structure for a negative sentence in Present Continuous?",
-      "questionMl": "ഇല്ല എന്ന് നെഗറ്റീവ് ആയി പറയാൻ 'not' ചേർക്കുന്ന രീതി.1",
+      "question": "What is the structure for a negative sentence in the Present Continuous Tense?",
       "options": [
-        "A) Subject + am/is/are + not + Verb+ing",
+        "A) Subject + am/is/are + not + Verb-ing",
         "B) Subject + not + V1",
         "C) Subject + do/does + not + V1",
-        "D) Subject + am/is/are + Verb+ing + not"
+        "D) Subject + am/is/are + Verb-ing + not"
       ],
       "correctIndex": 0
     },
     {
       "id": 2,
-      "question": "Choose the correct negative sentence:",
-      "questionMl": "\"അവൻ ഇന്ന് ജോലി ചെയ്യുന്നില്ല\".1",
+      "question": "Choose the grammatically correct negative sentence in Present Continuous:",
       "options": [
         "A) He not working today.",
-        "B) He isn’t working today.",
-        "C) He aren’t working today.",
-        "D) He doesn’t working today."
+        "B) He isn't working today.",
+        "C) He aren't working today.",
+        "D) He doesn't working today."
       ],
       "correctIndex": 1
     },
     {
       "id": 3,
-      "question": "Identify the mistake: \"They aren’t comes.\"",
-      "questionMl": "നെഗറ്റീവ് ആക്കുമ്പോഴും ക്രിയ 'ing' രൂപത്തിൽ തന്നെ ആയിരിക്കണം.1",
+      "question": "Fix the error in 'They aren't comes.'",
       "options": [
-        "A) They aren’t come.",
-        "B) They isn’t coming.",
-        "C) They aren’t coming.",
-        "D) They don’t coming."
+        "A) They aren't come.",
+        "B) They isn't coming.",
+        "C) They aren't coming.",
+        "D) They don't coming."
       ],
       "correctIndex": 2
     },
     {
       "id": 4,
-      "question": "What is the translation for \"ഞങ്ങൾ കാത്തിരിക്കുന്നില്ല.\"?",
-      "questionMl": "'aren't waiting' എന്നാൽ കാത്തിരിക്കുന്നില്ല.1",
+      "question": "Complete the negative Present Continuous sentence: 'We _____ waiting for the bus anymore.'",
       "options": [
-        "A) We are waiting.",
-        "B) We don’t wait.",
-        "C) We not waiting.",
-        "D) We aren’t waiting."
+        "A) not",
+        "B) isn't",
+        "C) don't",
+        "D) aren't"
       ],
       "correctIndex": 3
     },
     {
       "id": 5,
-      "question": "Complete the question: \"______ you studying now?\"",
-      "questionMl": "'You' വിനോട് ചോദ്യം ചോദിക്കാൻ 'Are' മുന്നിൽ ചേർക്കണം.1",
+      "question": "Complete the Yes/No question: '_____ you studying right now?'",
       "options": [
         "A) Are",
         "B) Is",
@@ -4412,8 +4048,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "Correct the short answer: \"Are you coming? — Yes, I coming.\"",
-      "questionMl": "കൃത്യമായ മറുപടി 'Yes, I am' എന്നാണ്.1",
+      "question": "Correct the short answer: 'Are you coming tomorrow?' -> 'Yes, I coming.'",
       "options": [
         "A) Yes, I do.",
         "B) Yes, I am.",
@@ -4424,35 +4059,32 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "\"Is she cooking?\" - What is the Malayalam meaning?",
-      "questionMl": "ഇതൊരു Yes/No ചോദ്യമാണ് (ചെയ്യുകയാണോ?).1",
+      "question": "Choose the correct short negative answer to 'Is she cooking tonight?'",
       "options": [
-        "A) അവൾ എന്താണ് പാചകം ചെയ്യുന്നത്?",
-        "B) അവൾ പാചകം ചെയ്യാറുണ്ടോ?",
-        "C) അവൾ പാചകം ചെയ്യുകയാണോ?",
-        "D) അവൾ എപ്പോഴാണ് പാചകം ചെയ്യുന്നത്?"
+        "A) No, she don't.",
+        "B) No, she not.",
+        "C) No, she isn't.",
+        "D) No, she aren't."
       ],
       "correctIndex": 2
     },
     {
       "id": 8,
-      "question": "Choose the correct WH-question for: \"നിങ്ങൾ എന്താണ് ചെയ്യുന്നത്?\"",
-      "questionMl": "'എന്ത്' എന്നതിന് 'What' ഉപയോഗിക്കുന്നു.1",
+      "question": "Form a correct WH-question in Present Continuous:",
       "options": [
-        "A) Where are you doing?",
-        "B) Why are you doing?",
-        "C) When are you doing?",
+        "A) What you are doing?",
+        "B) What do you doing?",
+        "C) What is you doing?",
         "D) What are you doing?"
       ],
       "correctIndex": 3
     },
     {
       "id": 9,
-      "question": "Fill in the blank: \"______ is calling you?\" (ആരാണ് നിങ്ങളെ വിളിക്കുന്നത്?)",
-      "questionMl": "വ്യക്തിയെക്കുറിച്ച് ചോദിക്കാൻ 'Who' ഉപയോഗിക്കുന്നു.1",
+      "question": "Fill in the blank to ask about the person calling: '_____ is calling you?'",
       "options": [
         "A) Who",
-        "B) What",
+        "B) Whom",
         "C) Whose",
         "D) Which"
       ],
@@ -4460,68 +4092,62 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "\"Where is he working?\" translates to:",
-      "questionMl": "'Where' എന്നാൽ എവിടെ.1",
+      "question": "Fill in the blank to ask about location: '_____ is he working these days?'",
       "options": [
-        "A) അവൻ എപ്പോഴാണ് ജോലി ചെയ്യുന്നത്?",
-        "B) അവൻ എവിടെയാണ് ജോലി ചെയ്യുന്നത്?",
-        "C) അവൻ എങ്ങനെയാണ് ജോലി ചെയ്യുന്നത്?",
-        "D) അവൻ എന്ത് ജോലിയാണ് ചെയ്യുന്നത്?"
+        "A) Who",
+        "B) Where",
+        "C) Whom",
+        "D) Whose"
       ],
       "correctIndex": 1
     },
     {
       "id": 11,
-      "question": "Fill in the blank: \"______ book are you reading?\" (നിങ്ങൾ ഏത് പുസ്തകമാണ് വായിക്കുന്നത്?)",
-      "questionMl": "'ഏത്' എന്ന് ചോദിക്കാൻ 'Which' എന്ന് ഉപയോഗിക്കാം.1",
+      "question": "Fill in the blank to ask about a specific choice: '_____ book are you reading right now?'",
       "options": [
-        "A) Whose",
+        "A) Who",
         "B) Whom",
         "C) Which",
-        "D) What"
+        "D) Where"
       ],
       "correctIndex": 2
     },
     {
       "id": 12,
-      "question": "\"Whose laptop are you using?\" - What does \"Whose\" mean?",
-      "questionMl": "Whose എന്നാൽ ആരുടെ.1",
+      "question": "Complete the ownership question: '_____ laptop are you using?'",
       "options": [
-        "A) ഏത്",
-        "B) ആരെയാണ്",
-        "C) എന്തുകൊണ്ട്",
-        "D) ആരുടെ"
+        "A) Who",
+        "B) Whom",
+        "C) Where",
+        "D) Whose"
       ],
       "correctIndex": 3
     },
     {
       "id": 13,
-      "question": "Present Continuous Tense can be used for \"Future Arrangements\". Which sentence shows a future plan?",
-      "questionMl": "'tomorrow' (നാളെ) എന്ന് വ്യക്തമാക്കിയ തിട്ടപ്പെടുത്തിയ ഭാവി കാര്യം.1",
+      "question": "Which sentence uses the Present Continuous Tense for a planned future arrangement?",
       "options": [
         "A) I am meeting my manager tomorrow.",
         "B) I am sleeping now.",
-        "C) He isn’t working today.",
+        "C) He isn't working right now.",
         "D) Why are you laughing?"
       ],
       "correctIndex": 0
     },
     {
       "id": 14,
-      "question": "Translate to English: \"ഞങ്ങൾ അടുത്ത ആഴ്ച യാത്ര പോകുകയാണ്.\"",
-      "questionMl": "പ്ലാൻ ചെയ്ത ഭാവി കാര്യത്തിന് പ്രസന്റ് കണ്ടിന്യൂവസ് ഉപയോഗിച്ച രൂപം.1",
+      "question": "Choose the correct sentence describing a planned trip next week:",
       "options": [
-        "A) We travel next week.",
+        "A) We travelling next week.",
         "B) We are travelling next week.",
-        "C) We aren’t travelling next week.",
-        "D) We will travel next week."
+        "C) We is travelling next week.",
+        "D) We are travel next week."
       ],
       "correctIndex": 1
     },
     {
       "id": 15,
-      "question": "Complete the sentence: \"She is ______ a new company next month.\"",
-      "questionMl": "ഭാവി പ്ലാൻ ആയതിനാൽ 'is + joining' വരുന്നു.1",
+      "question": "Complete the future arrangement: 'She is _____ a new company next month.'",
       "options": [
         "A) join",
         "B) joins",
@@ -4532,56 +4158,51 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "What is the mistake in: \"We aren’t go tomorrow.\"",
-      "questionMl": "'go' എന്നതിന് പകരം 'going' എന്ന് വേണം.1",
+      "question": "Correct the mistake: 'We aren't go tomorrow.'",
       "options": [
         "A) We not going tomorrow.",
-        "B) We don’t going tomorrow.",
-        "C) We isn’t going tomorrow.",
-        "D) We aren’t going tomorrow."
+        "B) We don't going tomorrow.",
+        "C) We isn't going tomorrow.",
+        "D) We aren't going tomorrow."
       ],
       "correctIndex": 3
     },
     {
       "id": 17,
-      "question": "\"They are visiting us tonight.\" - When is the action planned to happen?",
-      "questionMl": "'tonight' എന്നത് ഭാവി പ്ലാൻ ആണ്.1",
+      "question": "In the sentence 'They are visiting us tonight', when is the visit planned?",
       "options": [
-        "A) Tonight (ഇന്ന് രാത്രി)",
-        "B) Right now",
-        "C) Next month",
-        "D) Every day"
+        "A) Later tonight (future arrangement)",
+        "B) Yesterday evening",
+        "C) Every morning",
+        "D) Last year"
       ],
       "correctIndex": 0
     },
     {
       "id": 18,
-      "question": "Select the correct vocabulary for \"അഭിമുഖം\":",
-      "questionMl": "Interview എന്നാൽ അഭിമുഖം.1",
+      "question": "Which word means 'a formal meeting where an employer asks questions to choose someone for a job'?",
       "options": [
-        "A) Appointment",
+        "A) Vacation",
         "B) Interview",
-        "C) Schedule",
-        "D) Preparation"
+        "C) Arrival",
+        "D) Dinner"
       ],
       "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "What does the power usage \"See you tomorrow.\" mean?",
-      "questionMl": "പിരിയുമ്പോൾ പറയാവുന്ന ഒരു പ്രയോഗം.1",
+      "question": "Choose the natural closing phrase when you already have a plan to meet someone the next day:",
       "options": [
-        "A) ഇപ്പോൾ വരാം.",
-        "B) അത് നന്നായിരിക്കുന്നു.",
-        "C) നാളെ കാണാം.",
-        "D) വഴിയിലാണ്."
+        "A) See you yesterday.",
+        "B) Hold on never.",
+        "C) See you tomorrow.",
+        "D) Why tomorrow?"
       ],
       "correctIndex": 2
     },
     {
       "id": 20,
-      "question": "Fill in the blank: \"Whom ______ she talking to?\"",
-      "questionMl": "'She' ഏകവചനം ആയതുകൊണ്ട് 'is' വരുന്നു.1",
+      "question": "Fill in the blank: 'Whom _____ she talking to on the phone?'",
       "options": [
         "A) are",
         "B) am",
@@ -4592,56 +4213,51 @@ const QUIZ_BANK = {
     },
     {
       "id": 21,
-      "question": "\"Why is she crying?\" - What is the Malayalam meaning?",
-      "questionMl": "Crying എന്നാൽ കരയുന്നു.1",
+      "question": "Fix the error in 'She not studying now.'",
       "options": [
-        "A) അവൾ എന്തുകൊണ്ടാണ് കരയുന്നത്?",
-        "B) അവൾ എന്തുകൊണ്ടാണ് ചിരിക്കുന്നത്?",
-        "C) അവൾ എവിടേക്കാണ് പോകുന്നത്?",
-        "D) അവൾ എപ്പോഴാണ് വരുന്നത്?"
+        "A) She isn't studying now.",
+        "B) She don't studying now.",
+        "C) She aren't studying now.",
+        "D) She not is studying now."
       ],
       "correctIndex": 0
     },
     {
       "id": 22,
-      "question": "What is the vocabulary word for \"ക്രമപ്പട്ടിക\" or \"നിശ്ചയിച്ച സമയം\"?",
-      "questionMl": "Schedule എന്നാൽ ക്രമപ്പട്ടിക.1",
+      "question": "Which word means 'a planned timetable of meetings, classes, or tasks'?",
       "options": [
-        "A) Project",
+        "A) Accident",
         "B) Schedule",
-        "C) Arrival",
-        "D) Meeting"
+        "C) Memory",
+        "D) Noise"
       ],
       "correctIndex": 1
     },
     {
       "id": 23,
-      "question": "Translate: \"എനിക്ക് സുഖമില്ല.\"",
-      "questionMl": "ശരീരത്തിന് അസ്വസ്ഥത തോന്നുമ്പോൾ പറയുന്ന പാറ്റേൺ.1",
+      "question": "Complete the negative Present Continuous sentence: 'I am not _____ well today.'",
       "options": [
-        "A) I am not working.",
-        "B) I am not sleeping.",
-        "C) I am not feeling well.",
-        "D) I am not coming."
+        "A) feel",
+        "B) felt",
+        "C) feeling",
+        "D) feels"
       ],
       "correctIndex": 2
     },
     {
       "id": 24,
-      "question": "\"Are you busy now?\" - What is the correct translation?",
-      "questionMl": "Busy എന്നാൽ തിരക്ക്.1",
+      "question": "Complete the question: '_____ they arriving at the station tonight?'",
       "options": [
-        "A) നിങ്ങൾ ഇപ്പോൾ എവിടെയാണ്?",
-        "B) നിങ്ങൾ നാളെ വരുമോ?",
-        "C) നിങ്ങൾക്ക് സുഖമാണോ?",
-        "D) നിങ്ങൾ ഇപ്പോൾ തിരക്കിലാണോ?"
+        "A) Do",
+        "B) Does",
+        "C) Is",
+        "D) Are"
       ],
       "correctIndex": 3
     },
     {
       "id": 25,
-      "question": "Fill in the blank for a future plan: \"We are having a meeting ______ 10 AM.\"",
-      "questionMl": "കൃത്യമായ സമയത്തിന് മുൻപ് 'at' ഉപയോഗിക്കണം.1",
+      "question": "Fill in the blank for a planned meeting: 'We are having a meeting _____ 10 AM tomorrow.'",
       "options": [
         "A) at",
         "B) on",
@@ -4652,61 +4268,56 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "Choose the correct spelling for the vocabulary \"യാത്ര ചെയ്യൽ\":",
-      "questionMl": "Module പ്രകാരം 'travelling' എന്ന സ്പെല്ലിംഗ്.1",
+      "question": "Fix the missing helping verb in 'When they arriving?'",
       "options": [
-        "A) traveling",
-        "B) travelling",
-        "C) travelly",
-        "D) travaling"
+        "A) When they are arriving?",
+        "B) When are they arriving?",
+        "C) When do they arriving?",
+        "D) When is they arriving?"
       ],
       "correctIndex": 1
     },
     {
       "id": 27,
-      "question": "\"I’m looking forward to it.\" means:",
-      "questionMl": "ഒരു നല്ല കാര്യത്തിനായി ആകാംഷയോടെ കാത്തിരിക്കുമ്പോൾ ഉപയോഗിക്കുന്ന പ്രയോഗം.1",
+      "question": "Which short response gives a negative answer to 'Are you working tonight?'",
       "options": [
-        "A) ഞാൻ അത് നോക്കുകയാണ്.",
-        "B) എനിക്ക് അത് വേണ്ട.",
-        "C) ഞാൻ അതിനായി കാത്തിരിക്കുകയാണ് (വളരെ പ്രതീക്ഷയോടെ).",
-        "D) ഞാൻ അത് പിന്നീട് ചെയ്യാം."
+        "A) No, I don't.",
+        "B) No, I not.",
+        "C) No, I'm not.",
+        "D) No, I won't."
       ],
       "correctIndex": 2
     },
     {
       "id": 28,
-      "question": "Complete the dialogue: \"Are you free tonight?\" -> \"No, ______ my relatives.\"",
-      "questionMl": "ഇന്ന് രാത്രിയിലെ പ്ലാൻ ആയതുകൊണ്ട് Present Continuous രൂപം.1",
+      "question": "Complete the dialogue: 'Are you free tonight?' -> 'No, _____ my relatives.'",
       "options": [
         "A) I meet",
-        "B) I don’t meet",
+        "B) I don't meet",
         "C) I will meeting",
-        "D) I’m meeting"
+        "D) I'm meeting"
       ],
       "correctIndex": 3
     },
     {
       "id": 29,
-      "question": "\"How are you travelling?\" - What is being asked?",
-      "questionMl": "യാത്ര ചെയ്യുന്ന രീതിയെക്കുറിച്ചാണ് (How) ചോദിക്കുന്നത്.1",
+      "question": "Complete the WH-question: 'Why _____ she leaving the office early today?'",
       "options": [
-        "A) നിങ്ങൾ എങ്ങനെയാണ് യാത്ര ചെയ്യുന്നത്?",
-        "B) നിങ്ങൾ എപ്പോഴാണ് യാത്ര ചെയ്യുന്നത്?",
-        "C) നിങ്ങൾ ആരുടെ കൂടെയാണ് യാത്ര ചെയ്യുന്നത്?",
-        "D) നിങ്ങൾ എവിടേക്കാണ് യാത്ര ചെയ്യുന്നത്?"
+        "A) is",
+        "B) are",
+        "C) does",
+        "D) do"
       ],
       "correctIndex": 0
     },
     {
       "id": 30,
-      "question": "Find the sentence that uses Present Continuous for a future plan:",
-      "questionMl": "'tomorrow' എന്ന വാക്ക് നാളത്തെ പ്ലാനിനെ കാണിക്കുന്നു",
+      "question": "Identify the sentence that uses Present Continuous for a future plan:",
       "options": [
-        "A) She isn’t watching TV.",
+        "A) She isn't watching TV right now.",
         "B) I am attending an interview tomorrow.",
         "C) Who is waiting outside?",
-        "D) They aren’t studying now."
+        "D) They aren't studying at the moment."
       ],
       "correctIndex": 1
     }
@@ -4714,8 +4325,7 @@ const QUIZ_BANK = {
   "14": [
     {
       "id": 1,
-      "question": "I __________ to school yesterday.",
-      "questionMl": "ഞാൻ ഇന്നലെ സ്കൂളിൽ പോയി.",
+      "question": "I _____ to school yesterday.",
       "options": [
         "A) go",
         "B) gone",
@@ -4726,8 +4336,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "She __________ English last night.",
-      "questionMl": "അവൾ ഇന്നലെ രാത്രി ഇംഗ്ലീഷ് പഠിച്ചു.",
+      "question": "She _____ English last night.",
       "options": [
         "A) study",
         "B) studying",
@@ -4738,8 +4347,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 3,
-      "question": "We __________ our grandparents last weekend.",
-      "questionMl": "ഞങ്ങൾ കഴിഞ്ഞ വാരാന്ത്യത്തിൽ മുത്തശ്ശനെയും മുത്തശ്ശിയെയും സന്ദർശിച്ചു.",
+      "question": "We _____ our grandparents last weekend.",
       "options": [
         "A) visited",
         "B) visit",
@@ -4750,8 +4358,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "They __________ football yesterday afternoon.",
-      "questionMl": "അവർ ഇന്നലെ വൈകുന്നേരം ഫുട്ബോൾ കളിച്ചു.",
+      "question": "They _____ football yesterday afternoon.",
       "options": [
         "A) play",
         "B) played",
@@ -4762,8 +4369,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "He __________ a wonderful movie last night.",
-      "questionMl": "അവൻ കഴിഞ്ഞ രാത്രി ഒരു സിനിമ കണ്ടു.",
+      "question": "He _____ a wonderful movie last night.",
       "options": [
         "A) watch",
         "B) watching",
@@ -4774,8 +4380,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "I __________ to Kochi last week.",
-      "questionMl": "ഞാൻ കഴിഞ്ഞ ആഴ്ച കൊച്ചിയിലേക്ക് പോയി.",
+      "question": "I _____ to Kochi last week.",
       "options": [
         "A) go",
         "B) gone",
@@ -4786,8 +4391,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "She __________ breakfast very early this morning.",
-      "questionMl": "അവൾ ഇന്ന് രാവിലെ പ്രഭാതഭക്ഷണം വളരെ നേരത്തെ കഴിച്ചു.",
+      "question": "She _____ breakfast very early this morning.",
       "options": [
         "A) ate",
         "B) eat",
@@ -4798,8 +4402,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "He __________ hot tea after the meeting.",
-      "questionMl": "മീറ്റിംഗിന് ശേഷം അവൻ ചൂടുചായ കുടിച്ചു.",
+      "question": "He _____ hot tea after the meeting.",
       "options": [
         "A) drink",
         "B) drank",
@@ -4810,8 +4413,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "We __________ home late last night.",
-      "questionMl": "ഞങ്ങൾ കഴിഞ്ഞ രാത്രി വൈകിയാണ് വീട്ടിലെത്തിയത്.",
+      "question": "We _____ home late last night.",
       "options": [
         "A) come",
         "B) coming",
@@ -4822,8 +4424,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "They __________ a detailed letter to the manager.",
-      "questionMl": "അവർ മാനേജർക്ക് ഒരു വിശദമായ കത്ത് എഴുതി.",
+      "question": "They _____ a detailed letter to the manager yesterday.",
       "options": [
         "A) write",
         "B) written",
@@ -4834,8 +4435,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "I __________ my old school teacher yesterday.",
-      "questionMl": "ഞാൻ ഇന്നലെ എന്റെ പഴയ സ്കൂൾ അധ്യാപകനെ കണ്ടു.",
+      "question": "I _____ my old school teacher yesterday.",
       "options": [
         "A) saw",
         "B) see",
@@ -4846,8 +4446,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "She __________ a new smartphone last month.",
-      "questionMl": "അവൾ കഴിഞ്ഞ മാസം ഒരു പുതിയ സ്മാർട്ട്ഫോൺ വാങ്ങി.",
+      "question": "She _____ a new smartphone last month.",
       "options": [
         "A) buy",
         "B) bought",
@@ -4858,8 +4457,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "He __________ to his manager a few minutes ago.",
-      "questionMl": "അവൻ കുറച്ച് മിനിറ്റുകൾക്ക് മുമ്പ് തന്റെ മാനേജറോട് സംസാരിച്ചു.",
+      "question": "He _____ to his manager a few minutes ago.",
       "options": [
         "A) speak",
         "B) spoken",
@@ -4870,8 +4468,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 14,
-      "question": "We __________ a great time at the party.",
-      "questionMl": "ഞങ്ങൾക്ക് പാർട്ടിയിൽ നല്ലൊരു സമയം ലഭിച്ചു.",
+      "question": "We _____ a great time at the party last night.",
       "options": [
         "A) have",
         "B) has",
@@ -4882,8 +4479,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "She __________ her homework before dinner.",
-      "questionMl": "അവൾ അത്താഴത്തിന് മുമ്പ് തന്റെ ഹോംവർക്ക് പൂർത്തിയാക്കി.",
+      "question": "She _____ her homework before dinner yesterday.",
       "options": [
         "A) finished",
         "B) finish",
@@ -4894,8 +4490,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "He __________ a new bike two days ago.",
-      "questionMl": "അവൻ രണ്ട് ദിവസം മുമ്പ് ഒരു പുതിയ ബൈക്ക് വാങ്ങി.",
+      "question": "He _____ a new bike two days ago.",
       "options": [
         "A) buy",
         "B) bought",
@@ -4906,8 +4501,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "I __________ my childhood friend yesterday.",
-      "questionMl": "ഞാൻ ഇന്നലെ എന്റെ കുട്ടിക്കാലത്തെ സുഹൃത്തിനെ കണ്ടു.",
+      "question": "I _____ my childhood friend yesterday.",
       "options": [
         "A) meet",
         "B) meeting",
@@ -4918,8 +4512,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "We __________ to Kozhikode by car.",
-      "questionMl": "ഞങ്ങൾ കാറിൽ കോഴിക്കോട്ടേക്ക് യാത്ര ചെയ്തു.",
+      "question": "We _____ to Kozhikode by car last Sunday.",
       "options": [
         "A) travel",
         "B) travelling",
@@ -4930,8 +4523,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 19,
-      "question": "They thoroughly __________ the vacation trip.",
-      "questionMl": "അവർ അവധിക്കാല യാത്ര പൂർണ്ണമായും ആസ്വദിച്ചു.",
+      "question": "They thoroughly _____ the vacation trip last month.",
       "options": [
         "A) enjoyed",
         "B) enjoy",
@@ -4942,8 +4534,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 20,
-      "question": "I __________ early last night because I was tired.",
-      "questionMl": "ഞാൻ തളർന്നിരുന്നതുകൊണ്ട് കഴിഞ്ഞ രാത്രി നേരത്തെ ഉറങ്ങി.",
+      "question": "I _____ early last night because I was tired.",
       "options": [
         "A) sleep",
         "B) slept",
@@ -4954,8 +4545,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 21,
-      "question": "The train __________ at the station an hour ago.",
-      "questionMl": "ട്രെയിൻ ഒരു മണിക്കൂർ മുമ്പ് സ്റ്റേഷനിൽ എത്തി.",
+      "question": "The train _____ at the station an hour ago.",
       "options": [
         "A) arrive",
         "B) arriving",
@@ -4966,8 +4556,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 22,
-      "question": "The office meeting __________ at exactly 10 AM.",
-      "questionMl": "ഓഫീസ് മീറ്റിംഗ് കൃത്യം 10 മണിക്ക് ആരംഭിച്ചു.",
+      "question": "The office meeting _____ at 10 AM yesterday.",
       "options": [
         "A) start",
         "B) starting",
@@ -4978,20 +4567,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 23,
-      "question": "We __________ the beautiful moments from our childhood.",
-      "questionMl": "ഞങ്ങൾ ഞങ്ങളുടെ കുട്ടിക്കാലത്തെ മനോഹരമായ നിമിഷങ്ങൾ ഓർത്തു.",
+      "question": "We _____ the happy moments from our childhood.",
       "options": [
         "A) remembered",
-        "B) remember",
-        "C) remembering",
-        "D) remembers"
+        "B) remembering",
+        "C) remembers",
+        "D) was remember"
       ],
       "correctIndex": 0
     },
     {
       "id": 24,
-      "question": "They __________ the office early yesterday.",
-      "questionMl": "അവർ ഇന്നലെ നേരത്തെ ഓഫീസ് വിട്ടുപോയി.",
+      "question": "They _____ the office early yesterday.",
       "options": [
         "A) leave",
         "B) left",
@@ -5002,8 +4589,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 25,
-      "question": "Select the correct past form of the irregular verb 'eat':",
-      "questionMl": "'eat' എന്ന ക്രമരഹിത ക്രിയയുടെ ശരിയായ ഭൂതകാല രൂപം തിരഞ്ഞെടുക്കുക:",
+      "question": "Select the correct past form (V2) of the irregular verb 'eat':",
       "options": [
         "A) eated",
         "B) eaten",
@@ -5014,8 +4600,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "Identify the correct sentence:",
-      "questionMl": "ശരിയായ വാക്യം തിരിച്ചറിയുക:",
+      "question": "Identify the grammatically correct Simple Past sentence:",
       "options": [
         "A) I goed to school yesterday.",
         "B) I was go to school yesterday.",
@@ -5026,8 +4611,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "Identify the mistake: \"She eated breakfast early.\"",
-      "questionMl": "തെറ്റ് തിരിച്ചറിയുക: \"She eated breakfast early.\"",
+      "question": "Identify the incorrect word in: 'She eated breakfast early.'",
       "options": [
         "A) eated",
         "B) early",
@@ -5038,8 +4622,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "Complete the sentence: \"It __________ a wonderful experience.\"",
-      "questionMl": "വാക്യം പൂർത്തിയാക്കുക: \"അതൊരു അത്ഭുതകരമായ അനുഭവമായിരുന്നു.\"",
+      "question": "Complete the past reflection: 'Our trip last weekend _____ a wonderful experience.'",
       "options": [
         "A) is",
         "B) was",
@@ -5050,11 +4633,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "\"Two days __________\" is a common past time expression.",
-      "questionMl": "\"രണ്ട് ദിവസം മുമ്പ്\" എന്നത് സാധാരണയായി ഉപയോഗിക്കുന്ന ഒരു ഭൂതകാല പ്രയോഗമാണ്.",
+      "question": "Which word completes the past time phrase: 'Two days _____'?",
       "options": [
         "A) last",
-        "B) before",
+        "B) soon",
         "C) ago",
         "D) next"
       ],
@@ -5062,8 +4644,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 30,
-      "question": "He __________ the project on time last week.",
-      "questionMl": "അവൻ കഴിഞ്ഞ ആഴ്ച കൃത്യസമയത്ത് പ്രോജക്റ്റ് പൂർത്തിയാക്കി.",
+      "question": "He _____ the project on time last week.",
       "options": [
         "A) finish",
         "B) finishing",
@@ -5076,8 +4657,7 @@ const QUIZ_BANK = {
   "15": [
     {
       "id": 1,
-      "question": "I __________ to school yesterday.",
-      "questionMl": "ഞാൻ ഇന്നലെ സ്കൂളിൽ പോയില്ല.",
+      "question": "Complete the negative past sentence: 'I _____ to school yesterday because I had a fever.'",
       "options": [
         "A) didn't go",
         "B) didn't went",
@@ -5088,8 +4668,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "She __________ English last night.",
-      "questionMl": "അവൾ ഇന്നലെ രാത്രി ഇംഗ്ലീഷ് പഠിച്ചില്ല.",
+      "question": "Complete the negative past sentence: 'She _____ English last night because she was tired.'",
       "options": [
         "A) didn't studied",
         "B) didn't study",
@@ -5100,8 +4679,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 3,
-      "question": "He __________ to class last Monday.",
-      "questionMl": "അവൻ കഴിഞ്ഞ തിങ്കളാഴ്ച ക്ലാസിൽ വന്നില്ല.",
+      "question": "He _____ to class last Monday.",
       "options": [
         "A) didn't came",
         "B) doesn't come",
@@ -5112,8 +4690,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "We __________ the movie last weekend.",
-      "questionMl": "ഞങ്ങൾ കഴിഞ്ഞ വാരാന്ത്യത്തിൽ സിനിമ കണ്ടില്ല.",
+      "question": "We _____ the movie last weekend.",
       "options": [
         "A) didn't watched",
         "B) don't watch",
@@ -5124,8 +4701,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "They __________ football yesterday evening.",
-      "questionMl": "അവർ ഇന്നലെ വൈകുന്നേരം ഫുട്ബോൾ കളിച്ചില്ല.",
+      "question": "They _____ football yesterday evening.",
       "options": [
         "A) didn't play",
         "B) didn't played",
@@ -5136,8 +4712,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "I __________ well last night.",
-      "questionMl": "ഞാൻ കഴിഞ്ഞ രാത്രി നന്നായി ഉറങ്ങിയില്ല.",
+      "question": "I _____ well last night because of the noise.",
       "options": [
         "A) didn't slept",
         "B) didn't sleep",
@@ -5148,8 +4723,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "__________ you go to work yesterday?",
-      "questionMl": "നിങ്ങൾ ഇന്നലെ ജോലിക്ക് പോയോ?",
+      "question": "_____ you go to work yesterday?",
       "options": [
         "A) Do",
         "B) Does",
@@ -5160,8 +4734,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "__________ she call you last night?",
-      "questionMl": "അവൾ ഇന്നലെ രാത്രി നിങ്ങളെ വിളിച്ചോ?",
+      "question": "_____ she call you last night?",
       "options": [
         "A) Do",
         "B) Does",
@@ -5172,8 +4745,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "__________ he finish the project yesterday?",
-      "questionMl": "അവൻ ഇന്നലെ പ്രോജക്റ്റ് പൂർത്തിയാക്കിയോ?",
+      "question": "_____ he finish the project yesterday?",
       "options": [
         "A) Did",
         "B) Has",
@@ -5184,8 +4756,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "__________ they arrive on time for the meeting?",
-      "questionMl": "അവർ മീറ്റിംഗിന് കൃത്യസമയത്ത് എത്തിയോ?",
+      "question": "_____ they arrive on time for the meeting yesterday?",
       "options": [
         "A) Do",
         "B) Did",
@@ -5196,8 +4767,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "__________ your parents visit you last week?",
-      "questionMl": "നിങ്ങളുടെ മാതാപിതാക്കൾ കഴിഞ്ഞ ആഴ്ച നിങ്ങളെ സന്ദർശിച്ചോ?",
+      "question": "_____ your parents visit you last week?",
       "options": [
         "A) Do",
         "B) Does",
@@ -5208,8 +4778,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "\"Did you enjoy the trip?\" — \"Yes, I __________.\"",
-      "questionMl": "\"നിങ്ങൾ യാത്ര ആസ്വദിച്ചോ?\" — \"അതെ.\"",
+      "question": "Complete the short answer: 'Did you enjoy the trip?' -> 'Yes, I _____.'",
       "options": [
         "A) enjoy",
         "B) enjoyed",
@@ -5220,8 +4789,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "\"Did he come to office?\" — \"No, he __________.\"",
-      "questionMl": "\"അവൻ ഓഫീസിൽ വന്നോ?\" — \"ഇല്ല.\"",
+      "question": "Complete the short answer: 'Did he come to the office yesterday?' -> 'No, he _____.'",
       "options": [
         "A) didn't",
         "B) doesn't",
@@ -5232,8 +4800,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 14,
-      "question": "__________ did you do yesterday?",
-      "questionMl": "ഇന്നലെ നിങ്ങൾ എന്ത് ചെയ്തു?",
+      "question": "_____ did you do yesterday afternoon?",
       "options": [
         "A) Where",
         "B) What",
@@ -5244,8 +4811,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "__________ did she buy from the shop?",
-      "questionMl": "അവൾ കടയിൽ നിന്ന് എന്താണ് വാങ്ങിയത്?",
+      "question": "_____ did she buy from the shop?",
       "options": [
         "A) Where",
         "B) Why",
@@ -5256,8 +4822,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "__________ did you go for the holidays?",
-      "questionMl": "നിങ്ങൾ അവധിക്കാലത്ത് എവിടെയാണ് പോയത്?",
+      "question": "_____ did you go for the holidays?",
       "options": [
         "A) What",
         "B) Who",
@@ -5268,8 +4833,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "__________ did they stay in Kochi?",
-      "questionMl": "അവർ കൊച്ചിയിൽ എവിടെയാണ് താമസിച്ചത്?",
+      "question": "_____ did they stay during their trip to Kochi?",
       "options": [
         "A) Where",
         "B) What",
@@ -5280,11 +4844,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "__________ did you arrive at the airport?",
-      "questionMl": "നിങ്ങൾ എപ്പോഴാണ് എയർപോർട്ടിൽ എത്തിയത്?",
+      "question": "_____ time did you arrive at the airport yesterday?",
       "options": [
-        "A) What",
-        "B) When",
+        "A) Where",
+        "B) What",
         "C) Who",
         "D) Whose"
       ],
@@ -5292,20 +4855,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 19,
-      "question": "__________ did he leave the company?",
-      "questionMl": "അവൻ എപ്പോഴാണ് കമ്പനി വിട്ടുപോയത്?",
+      "question": "_____ did he leave the company last month?",
       "options": [
         "A) What",
         "B) Which",
-        "C) When",
+        "C) Why",
         "D) Whom"
       ],
       "correctIndex": 2
     },
     {
       "id": 20,
-      "question": "__________ did you call me last night?",
-      "questionMl": "നിങ്ങൾ ഇന്നലെ രാത്രി എന്നെ എന്തിനാണ് വിളിച്ചത്?",
+      "question": "_____ did you call me so late last night?",
       "options": [
         "A) What",
         "B) Which",
@@ -5316,8 +4877,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 21,
-      "question": "__________ did she resign from her job?",
-      "questionMl": "അവൾ എന്തുകൊണ്ടാണ് ജോലി രാജിവെച്ചത്?",
+      "question": "_____ did she resign from her job?",
       "options": [
         "A) Why",
         "B) What",
@@ -5328,8 +4888,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 22,
-      "question": "__________ helped you to finish the work yesterday?",
-      "questionMl": "ഇന്നലെ ജോലി പൂർത്തിയാക്കാൻ നിങ്ങളെ ആരാണ് സഹായിച്ചത്?",
+      "question": "_____ helped you to finish the work yesterday?",
       "options": [
         "A) What",
         "B) Who",
@@ -5340,8 +4899,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 23,
-      "question": "__________ did you meet at the market yesterday?",
-      "questionMl": "ഇന്നലെ നിങ്ങൾ ആരെയാണ് മാർക്കറ്റിൽ വെച്ച് കണ്ടത്?",
+      "question": "_____ did you invite to your birthday celebration?",
       "options": [
         "A) What",
         "B) Which",
@@ -5352,20 +4910,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "__________ movie did you watch last night?",
-      "questionMl": "നിങ്ങൾ കഴിഞ്ഞ രാത്രി ഏത് സിനിമയാണ് കണ്ടത്?",
+      "question": "_____ movie did you watch last night?",
       "options": [
-        "A) What",
-        "B) Who",
-        "C) Whom",
+        "A) Who",
+        "B) Whom",
+        "C) Where",
         "D) Which"
       ],
       "correctIndex": 3
     },
     {
       "id": 25,
-      "question": "__________ phone did you borrow yesterday?",
-      "questionMl": "നിങ്ങൾ ഇന്നലെ ആരുടെ ഫോണാണ് കടം വാങ്ങിയത്?",
+      "question": "_____ phone did you borrow yesterday?",
       "options": [
         "A) Whose",
         "B) Who",
@@ -5376,8 +4932,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "__________ did you travel to Delhi?",
-      "questionMl": "നിങ്ങൾ എങ്ങനെയാണ് ഡൽഹിയിലേക്ക് യാത്ര ചെയ്തത്?",
+      "question": "_____ did you travel to Delhi—by train or by flight?",
       "options": [
         "A) What",
         "B) How",
@@ -5388,8 +4943,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "Identify the correct question form:",
-      "questionMl": "ശരിയായ ചോദ്യരൂപം തിരിച്ചറിയുക:",
+      "question": "Identify the grammatically correct Simple Past question:",
       "options": [
         "A) Did you went there?",
         "B) Where did you went?",
@@ -5400,8 +4954,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "Identify the mistake: \"She didn’t went to office.\"",
-      "questionMl": "തെറ്റ് തിരിച്ചറിയുക: \"She didn’t went to office.\"",
+      "question": "Identify the incorrect word in: 'She didn't went to the office.'",
       "options": [
         "A) to",
         "B) office",
@@ -5412,8 +4965,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "Identify the mistake: \"He didn’t finished the project.\"",
-      "questionMl": "തെറ്റ് തിരിച്ചറിയുക: \"He didn’t finished the project.\"",
+      "question": "Identify the incorrect word in: 'He didn't finished the project.'",
       "options": [
         "A) finished",
         "B) project",
@@ -5424,8 +4976,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 30,
-      "question": "I __________ understand the lesson yesterday.",
-      "questionMl": "എനിക്ക് ഇന്നലെ പാഠം മനസ്സിലായില്ല.",
+      "question": "Complete the negative past statement: 'I _____ understand that rule yesterday.'",
       "options": [
         "A) don't",
         "B) didn't",
@@ -5438,8 +4989,7 @@ const QUIZ_BANK = {
   "16": [
     {
       "id": 1,
-      "question": "Which connector is best used to begin telling a story chronologically?",
-      "questionMl": "ഒരു കഥ കാലാനുക്രമത്തിൽ പറയാൻ തുടങ്ങുമ്പോൾ ആദ്യം ഉപയോഗിക്കാൻ ഏറ്റവും അനുയോജ്യമായ വാക്ക് ഏതാണ്?",
+      "question": "Which linking word is best to start a sequence of events in a story?",
       "options": [
         "A) Finally",
         "B) Suddenly",
@@ -5450,8 +5000,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "Fill in the blank: \"_____, the electricity went out and the entire room became dark.\"",
-      "questionMl": "പെട്ടെന്നുണ്ടായ സംഭവത്തെ സൂചിപ്പിക്കാൻ ശരിയായ വാക്ക് തിരഞ്ഞെടുക്കുക: \"_____, electricity പോയി, മുറി മുഴുവൻ ഇരുട്ടിലായി.\"",
+      "question": "Fill in the blank to show an unexpected event: '_____, the electricity went out and the room became dark.'",
       "options": [
         "A) First",
         "B) Usually",
@@ -5462,20 +5011,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 3,
-      "question": "Complete the story: \"We searched for the lost keys everywhere. _____, my brother found them under the sofa.\"",
-      "questionMl": "കഥ പൂർത്തിയാക്കുക: \"ഞങ്ങൾ താക്കോൽ എല്ലായിടത്തും തിരഞ്ഞു. ഒടുവിൽ എന്റെ സഹോദരൻ അത് സോഫയുടെ അടിയിൽ കണ്ടെത്തി.\"",
+      "question": "Complete the ending of the story: 'We searched for the lost keys everywhere. _____, my brother found them under the sofa.'",
       "options": [
         "A) Finally",
         "B) First",
-        "C) Suddenly",
+        "C) Always",
         "D) Yesterday"
       ],
       "correctIndex": 0
     },
     {
       "id": 4,
-      "question": "Which sequence word shows what happened immediately after the first event?",
-      "questionMl": "ആദ്യത്തെ സംഭവത്തിന് തൊട്ടുപിന്നാലെ എന്ത് സംഭവിച്ചു എന്ന് കാണിക്കാൻ ഉപയോഗിക്കുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which sequence word shows what happened right after the first step?",
       "options": [
         "A) Finally",
         "B) Then",
@@ -5486,8 +5033,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "Fill in the blank with the correct past tense: \"Last Sunday, we _____ an adventurous road trip to Wayanad.\"",
-      "questionMl": "ശരിയായ ഭൂതകാല ക്രിയ ഉപയോഗിക്കുക: \"കഴിഞ്ഞ ഞായറാഴ്ച ഞങ്ങൾ വയനാട്ടിലേക്ക് ഒരു യാത്ര പോയി.\"",
+      "question": "Fill in the blank with the correct past verb: 'Last Sunday, we _____ an adventurous road trip to Wayanad.'",
       "options": [
         "A) take",
         "B) taken",
@@ -5498,8 +5044,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "Complete the sentence: \"The bus broke down on the highway, but _____, a mechanic was nearby.\"",
-      "questionMl": "ഭാഗ്യകരമായ ഒരു വഴിത്തിരിവ് കാണിക്കാൻ ശരിയായ വാക്ക് ഏതാണ്: \"ഹൈവേയിൽ ബസ് കേടായി, പക്ഷേ ഭാഗ്യവശാൽ ഒരു മെക്കാനിക്ക് അടുത്തുണ്ടായിരുന്നു.\"",
+      "question": "Complete the story sentence: 'The bus broke down on the highway, but _____, a mechanic was nearby.'",
       "options": [
         "A) unfortunately",
         "B) slowly",
@@ -5510,20 +5055,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "What does the sequence phrase \"After that\" indicate in storytelling?",
-      "questionMl": "കഥ പറയുമ്പോൾ \"After that\" എന്ന പ്രയോഗം എന്തിനെയാണ് സൂചിപ്പിക്കുന്നത്?",
+      "question": "What does the sequence phrase 'After that' show in a story?",
       "options": [
-        "A) The next subsequent event",
-        "B) The opening event",
-        "C) The end of the story",
-        "D) A sudden accident"
+        "A) The next event following the previous one",
+        "B) A habit every Sunday",
+        "C) A future plan",
+        "D) A daily schedule"
       ],
       "correctIndex": 0
     },
     {
       "id": 8,
-      "question": "Choose the correct sentence describing a childhood memory:",
-      "questionMl": "കുട്ടിക്കാലത്തെ ഒരു ഓർമ്മയെ ശരിയായി വിവരിക്കുന്ന വാക്യം ഏതാണ്?",
+      "question": "Choose the grammatically correct sentence describing a childhood memory:",
       "options": [
         "A) When I am a child, I visit my grandparents.",
         "B) When I was a child, I visited my grandparents every summer.",
@@ -5534,8 +5077,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "Fill in the blank: \"First, I heard a strange noise outside. _____, I opened the front door to check.\"",
-      "questionMl": "കഥയിലെ തുടർച്ച കാണിക്കാൻ വിടവ് പൂരിപ്പിക്കുക: \"ആദ്യം ഞാൻ പുറത്ത് വിചിത്രമായ ഒരു ശബ്ദം കേട്ടു. പിന്നീട് ഞാൻ മുൻവാതിൽ തുറന്നു നോക്കി.\"",
+      "question": "Fill in the blank: 'First, I heard a strange noise outside. _____, I opened the front door to check.'",
       "options": [
         "A) Finally",
         "B) At last",
@@ -5546,10 +5088,9 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "Which sentence correctly uses simple past to describe an unexpected event?",
-      "questionMl": "അപ്രതീക്ഷിതമായ ഒരു സംഭവത്തെ ലളിതമായ ഭൂതകാലത്തിൽ ശരിയായി പറയുന്ന വാക്യം ഏതാണ്?",
+      "question": "Which sentence correctly uses Simple Past to tell about an unexpected event?",
       "options": [
-        "A) A cat suddenly jumps in front of my car.",
+        "A) A cat suddenly jumps in front of my car yesterday.",
         "B) A cat suddenly jumping in front of my car.",
         "C) A cat suddenly has jump in front of my car.",
         "D) A cat suddenly jumped in front of my car."
@@ -5558,44 +5099,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "Complete the dialogue: \"How did your weekend trip go?\" - \"_____ we missed the train, but we caught the next one.\"",
-      "questionMl": "സംഭാഷണം പൂർത്തിയാക്കുക: \"ആദ്യം ഞങ്ങൾക്ക് ട്രെയിൻ മിസ്സായി, പക്ഷേ ഞങ്ങൾ അടുത്ത ട്രെയിൻ പിടിച്ചു.\"",
+      "question": "Complete the story: '_____ we missed the train, but luckily we caught the next one ten minutes later.'",
       "options": [
         "A) At first",
         "B) Finally",
         "C) Always",
-        "D) After"
+        "D) Never"
       ],
       "correctIndex": 0
     },
     {
       "id": 12,
-      "question": "Which word means an amusing or humorous event that happened to you?",
-      "questionMl": "രസകരമായ അല്ലെങ്കിൽ ചിരിയുണർത്തുന്ന ഒരു അനുഭവത്തെ സൂചിപ്പിക്കുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which word means 'a person you do not know' in 'A _____ helped me find my lost bag'?",
       "options": [
-        "A) Tragedy",
-        "B) Funny incident",
-        "C) Scheduled meeting",
-        "D) Career milestone"
+        "A) colleague",
+        "B) stranger",
+        "C) cousin",
+        "D) classmate"
       ],
       "correctIndex": 1
     },
     {
       "id": 13,
-      "question": "Fill in the blank: \"We walked for three hours in the forest. _____, we reached the beautiful waterfall.\"",
-      "questionMl": "ഒടുവിൽ ലക്ഷ്യസ്ഥാനത്ത് എത്തിച്ചേർന്നതിനെ സൂചിപ്പിക്കുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Fill in the blank: 'We walked for three hours in the forest. _____, we reached the waterfall safely.'",
       "options": [
         "A) Suddenly",
         "B) First",
-        "C) Eventually",
+        "C) Finally",
         "D) Tomorrow"
       ],
       "correctIndex": 2
     },
     {
       "id": 14,
-      "question": "Complete the story sentence: \"While playing cricket in the rain, my friend _____ and dropped the ball.\"",
-      "questionMl": "മഴയത്ത് കളിക്കുന്നതിനിടയിൽ സുഹൃത്ത് തെന്നിവീണതിനെ ഭൂതകാലത്തിൽ പറയുക:",
+      "question": "Complete the story sentence: 'While running in the rain, my friend _____ and dropped the umbrella.'",
       "options": [
         "A) slips",
         "B) slipping",
@@ -5606,8 +5143,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "What is the past tense of the irregular verb 'lose' when talking about a lost wallet?",
-      "questionMl": "നഷ്ടപ്പെട്ടു എന്ന് പറയാൻ 'lose' എന്ന ക്രിയയുടെ ശരിയായ ഭൂതകാല രൂപം ഏതാണ്?",
+      "question": "What is the past tense (V2) of the irregular verb 'lose'?",
       "options": [
         "A) lost",
         "B) losed",
@@ -5618,8 +5154,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "Complete the sentence: \"Luckily, an honest person _____ my wallet and returned it.\"",
-      "questionMl": "ഭാഗ്യവശാൽ ഒരാൾ എന്റെ വാലറ്റ് കണ്ടെത്തുകയും അത് തിരികെ നൽകുകയും ചെയ്തു:",
+      "question": "Complete the sentence: 'Luckily, a kind shopkeeper _____ my wallet and returned it.'",
       "options": [
         "A) find",
         "B) found",
@@ -5630,32 +5165,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "Which expression is commonly used to bring a short story to an end?",
-      "questionMl": "കഥ അവസാനിപ്പിക്കുമ്പോൾ സാധാരണയായി ഉപയോഗിക്കുന്ന പ്രയോഗം ഏതാണ്?",
+      "question": "Which expression is commonly used to bring a short story to a close?",
       "options": [
-        "A) To begin with",
-        "B) In the beginning",
-        "C) In the end",
+        "A) Once upon a time",
+        "B) First of all",
+        "C) Finally",
         "D) Suddenly"
       ],
       "correctIndex": 2
     },
     {
       "id": 18,
-      "question": "Fill in the blank: \"We packed our bags, loaded the car, and _____ set off on our holiday.\"",
-      "questionMl": "യാത്ര പുറപ്പെട്ടതിനെ സൂചിപ്പിക്കാൻ ശരിയായ വാക്ക്: \"ഞങ്ങൾ ബാഗുകൾ പാക്ക് ചെയ്തു, ഒടുവിൽ യാത്ര തിരിച്ചു.\"",
+      "question": "Fill in the blank: 'We packed our bags, locked the door, and _____ left for the airport.'",
       "options": [
-        "A) suddenly",
-        "B) usually",
-        "C) rarely",
+        "A) usually",
+        "B) rarely",
+        "C) tomorrow",
         "D) finally"
       ],
       "correctIndex": 3
     },
     {
       "id": 19,
-      "question": "Which question is best to ask a friend to hear their travel story?",
-      "questionMl": "സുഹൃത്തിന്റെ യാത്രാനുഭവത്തെക്കുറിച്ച് ചോദിക്കാൻ ഏറ്റവും അനുയോജ്യമായ ചോദ്യം ഏതാണ്?",
+      "question": "Which question invites a friend to share a past travel story?",
       "options": [
         "A) What did you do on your holiday trip?",
         "B) What do you do tomorrow?",
@@ -5666,10 +5198,9 @@ const QUIZ_BANK = {
     },
     {
       "id": 20,
-      "question": "Complete the story: \"The lights flickered, the wind howled, and _____ a loud thunder shook the windows.\"",
-      "questionMl": "അപ്രതീക്ഷിതമായി വലിയ ഇടിമിന്നലുണ്ടായതിനെ സൂചിപ്പിക്കാൻ ശരിയായ വാക്ക് ഏതാണ്?",
+      "question": "Complete the story: 'The room was quiet, and _____ the lights went off.'",
       "options": [
-        "A) slowly",
+        "A) always",
         "B) suddenly",
         "C) first",
         "D) politely"
@@ -5678,8 +5209,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 21,
-      "question": "Choose the correct past tense sentence describing a reunion:",
-      "questionMl": "സ്കൂൾ അധ്യാപകനെ കണ്ടുമുട്ടിയതിനെ സൂചിപ്പിക്കുന്ന ശരിയായ ഭൂതകാല വാക്യം ഏതാണ്?",
+      "question": "Choose the correct Simple Past sentence describing a reunion:",
       "options": [
         "A) We meet our school teacher yesterday.",
         "B) We are meet our school teacher last week.",
@@ -5690,109 +5220,100 @@ const QUIZ_BANK = {
     },
     {
       "id": 22,
-      "question": "Fill in the blank: \"First we bought the tickets, _____ we went inside the cinema hall.\"",
-      "questionMl": "ആദ്യം ഞങ്ങൾ ടിക്കറ്റ് വാങ്ങി, പിന്നീട് സിനിമ ഹാളിനുള്ളിലേക്ക് കയറി:",
+      "question": "Fill in the blank: 'First we bought the tickets, and _____ we went inside the cinema hall.'",
       "options": [
         "A) sudden",
         "B) at first",
-        "C) before",
+        "C) never",
         "D) then"
       ],
       "correctIndex": 3
     },
     {
       "id": 23,
-      "question": "How do you describe a funny school memory in the past tense?",
-      "questionMl": "സ്കൂൾ കാലത്തെ ഒരു രസകരമായ അനുഭവം പങ്കുവെക്കുന്ന ശരിയായ വാക്യം ഏതാണ്?",
+      "question": "Which sentence describes a funny past incident in correct Simple Past tense?",
       "options": [
         "A) One day during lunch break, my friend mistakenly drank salt water.",
         "B) One day my friend will drink salt water.",
-        "C) One day my friend is drinking salt water tomorrow.",
+        "C) One day my friend is drinking salt water yesterday.",
         "D) One day during lunch break, my friend mistakenly drink salt water."
       ],
       "correctIndex": 0
     },
     {
       "id": 24,
-      "question": "Complete the sentence: \"The dog barked loudly, and _____ the thief jumped over the wall and escaped.\"",
-      "questionMl": "പട്ടി കുരച്ച ഉടൻ തന്നെ കള്ളൻ മതിൽ ചാടി രക്ഷപ്പെട്ടു:",
+      "question": "Fix the tense mistake: 'Suddenly I see a dog on the road yesterday.'",
       "options": [
-        "A) yesterday",
-        "B) immediately",
-        "C) never",
-        "D) always"
+        "A) Suddenly I seeing a dog on the road yesterday.",
+        "B) Suddenly I saw a dog on the road yesterday.",
+        "C) Suddenly I seen a dog on the road yesterday.",
+        "D) Suddenly I sees a dog on the road yesterday."
       ],
       "correctIndex": 1
     },
     {
       "id": 25,
-      "question": "What is the best response when someone tells an exciting story?",
-      "questionMl": "ഒരാൾ രസകരമായ ഒരു കഥ പറഞ്ഞു കേൾപ്പിക്കുമ്പോൾ നൽകാൻ അനുയോജ്യമായ മറുപടി ഏതാണ്?",
+      "question": "What is a natural reaction when someone finishes telling you an exciting story?",
       "options": [
         "A) What is your name?",
         "B) I am going home tomorrow.",
-        "C) That sounds like an amazing experience!",
+        "C) It sounds unforgettable!",
         "D) Please do this work now."
       ],
       "correctIndex": 2
     },
     {
       "id": 26,
-      "question": "Identify the grammatical error in this storytelling sentence: \"First he woke up, then he washes his face.\"",
-      "questionMl": "ഈ വാക്യത്തിലെ വ്യാകരണപരമായ തെറ്റ് കണ്ടെത്തുക: \"First he woke up, then he washes his face.\"",
+      "question": "Identify the grammatical error in 'First he woke up, then he washes his face.'",
       "options": [
-        "A) 'woke up' is wrong",
-        "B) 'then' is wrong",
-        "C) 'he' is wrong",
+        "A) 'woke up' should be 'wake up'",
+        "B) 'then' should be removed",
+        "C) 'he' should be 'they'",
         "D) 'washes' should be 'washed'"
       ],
       "correctIndex": 3
     },
     {
       "id": 27,
-      "question": "Complete the sentence: \"_____ we arrived at the airport, we realized we forgot our passports at home.\"",
-      "questionMl": "എയർപോർട്ടിൽ എത്തിയപ്പോഴാണ് പാസ്‌പോർട്ട് വീട്ടിൽ മറന്നുവെച്ച കാര്യം ഓർത്തത്:",
+      "question": "Complete the story opening: '_____ day, I went to the market and met an old friend.'",
       "options": [
-        "A) When",
-        "B) First",
+        "A) One",
+        "B) Finally",
         "C) Suddenly",
-        "D) Finally"
+        "D) Luckily"
       ],
       "correctIndex": 0
     },
     {
       "id": 28,
-      "question": "Choose the correct connector: \"We missed our flight; _____, the airline booked us on the evening flight without extra charge.\"",
-      "questionMl": "ഞങ്ങൾക്ക് ഫ്ലൈറ്റ് മിസ്സായി; ഭാഗ്യവശാൽ എയർലൈൻ അടുത്ത ഫ്ലൈറ്റിൽ അധിക ചാർജില്ലാതെ ടിക്കറ്റ് നൽകി:",
+      "question": "Choose the right connector for bad luck in a story: 'We reached the station early, but _____, the train was cancelled.'",
       "options": [
-        "A) suddenly",
-        "B) fortunately",
-        "C) first",
-        "D) yesterday"
+        "A) luckily",
+        "B) unfortunately",
+        "C) finally",
+        "D) happily"
       ],
       "correctIndex": 1
     },
     {
       "id": 29,
-      "question": "Complete the narrative: \"The examination was very tough, but _____ all my classmates passed with good marks.\"",
-      "questionMl": "പരീക്ഷ വളരെ കഠിനമായിരുന്നു, എങ്കിലും അവസാനം എല്ലാ കൂട്ടുകാരും നല്ല മാർക്കോടെ വിജയിച്ചു:",
+      "question": "Fix the mistake: 'After that I am happy yesterday.'",
       "options": [
-        "A) first",
-        "B) suddenly",
-        "C) in the end",
-        "D) right now"
+        "A) After that I were happy yesterday.",
+        "B) After that I being happy yesterday.",
+        "C) After that I was happy yesterday.",
+        "D) After that I is happy yesterday."
       ],
       "correctIndex": 2
     },
     {
       "id": 30,
-      "question": "Which sentence correctly uses past sequence markers?",
-      "questionMl": "സംഭവങ്ങളുടെ ക്രമം ശരിയായി വ്യക്തമാക്കുന്ന വാക്യം ഏതാണ്?",
+      "question": "Which sentence tells a short sequence correctly in the past tense?",
       "options": [
         "A) First I call customer care, and after that they resolve.",
         "B) First I calling customer care, and then they resolving.",
         "C) First I have called, and after that they resolve.",
-        "D) First I called the customer care, and after that they resolved my issue."
+        "D) First I called customer care, and after that they resolved my issue."
       ],
       "correctIndex": 3
     }
@@ -5800,20 +5321,18 @@ const QUIZ_BANK = {
   "17": [
     {
       "id": 1,
-      "question": "What is the basic grammatical structure of the Past Continuous Tense?",
-      "questionMl": "പാസ്റ്റ് കണ്ടിന്യൂവസ് ടെൻസിന്റെ (Past Continuous Tense) അടിസ്ഥാന വാക്യ ഘടന എന്താണ്?",
+      "question": "What is the grammatical structure of the Past Continuous Tense?",
       "options": [
-        "A) Subject + was/were + verb-ing",
-        "B) Subject + is/are + verb-ing",
-        "C) Subject + will be + verb-ing",
-        "D) Subject + has been + verb-ing"
+        "A) Subject + was/were + Verb-ing",
+        "B) Subject + is/are + Verb-ing",
+        "C) Subject + will be + Verb-ing",
+        "D) Subject + has been + Verb-ing"
       ],
       "correctIndex": 0
     },
     {
       "id": 2,
-      "question": "Which helping verb is used with singular subjects (I, He, She, It) in Past Continuous?",
-      "questionMl": "ഏകവചന സബ്ജക്റ്റുകൾക്കൊപ്പം (I, He, She, It) പാസ്റ്റ് കണ്ടിന്യൂവസിൽ ഉപയോഗിക്കുന്ന സഹായക്രിയ ഏതാണ്?",
+      "question": "Which helping verb pairs with singular subjects (I, He, She, It) in the Past Continuous Tense?",
       "options": [
         "A) were",
         "B) was",
@@ -5824,8 +5343,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 3,
-      "question": "Which helping verb is used with plural subjects (We, You, They) in Past Continuous?",
-      "questionMl": "ബഹുവചന സബ്ജക്റ്റുകൾക്കൊപ്പം (We, You, They) പാസ്റ്റ് കണ്ടിന്യൂവസിൽ ഉപയോഗിക്കുന്ന സഹായക്രിയ ഏതാണ്?",
+      "question": "Which helping verb pairs with plural subjects (We, You, They) in the Past Continuous Tense?",
       "options": [
         "A) was",
         "B) are",
@@ -5836,8 +5354,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "Fill in the blank: \"I _____ dinner when the doorbell rang.\"",
-      "questionMl": "കോളിംഗ് ബെൽ അടിച്ചപ്പോൾ ഞാൻ ഭക്ഷണം പാകം ചെയ്യുകയായിരുന്നു:",
+      "question": "Fill in the blank: 'I _____ dinner when the doorbell rang.'",
       "options": [
         "A) were cooking",
         "B) am cooking",
@@ -5848,20 +5365,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "Complete the sentence: \"While they _____ along the road, it started raining heavily.\"",
-      "questionMl": "അവർ റോഡിലൂടെ നടക്കുമ്പോൾ കനത്ത മഴ പെയ്യാൻ തുടങ്ങി:",
+      "question": "Complete the sentence: 'While they _____ along the road, it started raining heavily.'",
       "options": [
         "A) were walking",
         "B) was walking",
         "C) are walking",
-        "D) walked"
+        "D) were walk"
       ],
       "correctIndex": 0
     },
     {
       "id": 6,
-      "question": "Fill in the blank: \"What _____ you doing at 8 PM yesterday evening?\"",
-      "questionMl": "\"ഇന്നലെ വൈകുന്നേരം 8 മണിക്ക് നിങ്ങൾ എന്തെടുക്കുകയായിരുന്നു?\" എന്ന് ചോദിക്കാൻ:",
+      "question": "Fill in the blank: 'What _____ you doing at 8 PM yesterday evening?'",
       "options": [
         "A) was",
         "B) were",
@@ -5872,20 +5387,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "Complete the sentence: \"The students _____ quietly when the principal entered the classroom.\"",
-      "questionMl": "പ്രിൻസിപ്പൽ ക്ലാസ്സിലേക്ക് വന്നപ്പോൾ കുട്ടികൾ പഠിക്കുകയായിരുന്നു:",
+      "question": "Complete the sentence: 'The students _____ quietly when the principal entered the classroom.'",
       "options": [
         "A) was studying",
         "B) is studying",
         "C) were studying",
-        "D) studied"
+        "D) were study"
       ],
       "correctIndex": 2
     },
     {
       "id": 8,
-      "question": "Which conjunction is typically followed by a continuous ongoing action in the past?",
-      "questionMl": "മുൻപ് നടന്നുകൊണ്ടിരുന്ന ഒരു പ്രവർത്തിക്ക് മുമ്പായി സാധാരണയായി ഉപയോഗിക്കുന്ന കൺജങ്ഷൻ ഏതാണ്?",
+      "question": "Which linking word typically introduces an ongoing action happening at the same time in the past?",
       "options": [
         "A) Soon",
         "B) Yesterday",
@@ -5896,8 +5409,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "Fill in the blank: \"She _____ television when the power went out.\"",
-      "questionMl": "വൈദ്യുതി നിലച്ചപ്പോൾ അവൾ ടിവി കാണുകയായിരുന്നു:",
+      "question": "Fill in the blank: 'She _____ television when the power went out.'",
       "options": [
         "A) was watching",
         "B) were watching",
@@ -5908,8 +5420,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "Complete the question: \"_____ he sleeping when you called him yesterday?\"",
-      "questionMl": "\"ഇന്നലെ നീ വിളിച്ചപ്പോൾ അവൻ ഉറങ്ങുകയായിരുന്നോ?\" എന്ന് ചോദിക്കാൻ:",
+      "question": "Complete the question: '_____ he sleeping when you called him yesterday?'",
       "options": [
         "A) Were",
         "B) Was",
@@ -5920,8 +5431,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "Choose the correct negative sentence in Past Continuous:",
-      "questionMl": "പാസ്റ്റ് കണ്ടിന്യൂവസിലെ ശരിയായ നിഷേധാത്മക (negative) വാക്യം ഏതാണ്?",
+      "question": "Choose the correct negative Past Continuous sentence:",
       "options": [
         "A) I were not listening to music at that time.",
         "B) I did not listening to music at that time.",
@@ -5932,8 +5442,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "Fill in the blank: \"While my mother was cooking, my father _____ the newspaper.\"",
-      "questionMl": "ഒരേ സമയം രണ്ട് കാര്യങ്ങൾ നടന്നുകൊണ്ടിരുന്നതിനെ സൂചിപ്പിക്കാൻ: \"അമ്മ പാചകം ചെയ്യുമ്പോൾ അച്ഛൻ പത്രം വായിക്കുകയായിരുന്നു.\"",
+      "question": "Fill in the blank: 'While my mother was cooking, my father _____ the newspaper.'",
       "options": [
         "A) were reading",
         "B) readed",
@@ -5944,32 +5453,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "Complete the sentence: \"We _____ for the bus when the accident happened.\"",
-      "questionMl": "അപകടം നടക്കുമ്പോൾ ഞങ്ങൾ ബസിനായി കാത്തുനിൽക്കുകയായിരുന്നു:",
+      "question": "Complete the sentence: 'We _____ for the bus when the accident happened.'",
       "options": [
         "A) were waiting",
         "B) was waiting",
-        "C) waited",
-        "D) are waiting"
+        "C) are waiting",
+        "D) were wait"
       ],
       "correctIndex": 0
     },
     {
       "id": 14,
-      "question": "Fill in the blank: \"The phone rang while I _____ a shower.\"",
-      "questionMl": "ഞാൻ കുളിച്ചുകൊണ്ടിരിക്കുമ്പോഴാണ് ഫോൺ റിംഗ് ചെയ്തത്:",
+      "question": "Fill in the blank: 'The phone rang while I _____ a shower.'",
       "options": [
         "A) were taking",
         "B) was taking",
-        "C) took",
+        "C) was take",
         "D) am taking"
       ],
       "correctIndex": 1
     },
     {
       "id": 15,
-      "question": "Choose the grammatically correct question:",
-      "questionMl": "നിങ്ങൾ അവളെ കണ്ടപ്പോൾ അവൾ എന്തെടുക്കുകയായിരുന്നു എന്ന് ചോദിക്കുന്ന ശരിയായ വാക്യം ഏതാണ്?",
+      "question": "Choose the grammatically correct Past Continuous question:",
       "options": [
         "A) What were she doing when you saw her?",
         "B) What did she doing when you saw her?",
@@ -5980,11 +5486,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "Complete the sentence: \"My laptop battery died while I _____ the office report.\"",
-      "questionMl": "ഓഫീസിലെ റിപ്പോർട്ട് എഴുതിക്കൊണ്ടിരിക്കുമ്പോഴാണ് ലാപ്ടോപ്പിന്റെ ബാറ്ററി തീർന്നത്:",
+      "question": "Complete the sentence: 'My laptop battery died while I _____ the office report.'",
       "options": [
         "A) were writing",
-        "B) wrote",
+        "B) was write",
         "C) is writing",
         "D) was writing"
       ],
@@ -5992,32 +5497,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "Fill in the blank: \"They _____ football in the ground when it suddenly began to storm.\"",
-      "questionMl": "പെട്ടെന്ന് കൊടുങ്കാറ്റ് ഉണ്ടായപ്പോൾ അവർ ഗ്രൗണ്ടിൽ ഫുട്ബോൾ കളിക്കുകയായിരുന്നു:",
+      "question": "Fill in the blank: 'They _____ football on the ground when it suddenly began to rain.'",
       "options": [
         "A) were playing",
         "B) was playing",
-        "C) played",
-        "D) are playing"
+        "C) are playing",
+        "D) were play"
       ],
       "correctIndex": 0
     },
     {
       "id": 18,
       "question": "Which sentence correctly describes an interrupted past action?",
-      "questionMl": "ഒരു പ്രവർത്തിക്കിടയിൽ മറ്റൊരു തടസ്സം ഉണ്ടായതിനെ ശരിയായി വിവരിക്കുന്ന വാക്യം ഏതാണ്?",
       "options": [
-        "A) I drove to the supermarket when my tire was puncturing.",
-        "B) I was driving to the supermarket when my tire punctured.",
-        "C) I driving to the supermarket when my tire puncture.",
-        "D) I was drive to the supermarket when my tire punctured."
+        "A) I drove to the supermarket when my tyre was puncturing.",
+        "B) I was driving to the supermarket when my tyre punctured.",
+        "C) I driving to the supermarket when my tyre puncture.",
+        "D) I was drive to the supermarket when my tyre punctured."
       ],
       "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "Fill in the blank: \"Why _____ you laughing during the serious team meeting yesterday?\"",
-      "questionMl": "ഇന്നലത്തെ മീറ്റിംഗിൽ നിങ്ങൾ എന്തിനാണ് ചിരിച്ചുകൊണ്ടിരുന്നത് എന്ന് ചോദിക്കാൻ:",
+      "question": "Fill in the blank: 'Why _____ you laughing during the team meeting yesterday?'",
       "options": [
         "A) was",
         "B) did",
@@ -6028,11 +5530,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 20,
-      "question": "Complete the sentence: \"The baby _____ peacefully until the loud thunderstorm woke him up.\"",
-      "questionMl": "ഇടിമിന്നൽ ഉണർത്തുന്നത് വരെ കുഞ്ഞ് ശാന്തമായി ഉറങ്ങുകയായിരുന്നു:",
+      "question": "Complete the sentence: 'The baby _____ peacefully until the loud thunder woke him up.'",
       "options": [
         "A) were sleeping",
-        "B) slept",
+        "B) was sleep",
         "C) is sleeping",
         "D) was sleeping"
       ],
@@ -6040,35 +5541,32 @@ const QUIZ_BANK = {
     },
     {
       "id": 21,
-      "question": "Choose the correct option: \"At 10 AM yesterday, the manager _____ an important presentation.\"",
-      "questionMl": "ഇന്നലെ രാവിലെ 10 മണിക്ക് മാനേജർ ഒരു പ്രധാന പ്രസന്റേഷൻ നൽകിക്കൊണ്ടിരിക്കുകയായിരുന്നു:",
+      "question": "Choose the correct option: 'At 10 AM yesterday, the manager _____ an important presentation.'",
       "options": [
         "A) was delivering",
         "B) were delivering",
-        "C) delivered",
+        "C) was deliver",
         "D) is delivering"
       ],
       "correctIndex": 0
     },
     {
       "id": 22,
-      "question": "Fill in the blank: \"While we _____ in the traffic jam, we listened to the radio.\"",
-      "questionMl": "ഞങ്ങൾ ട്രാഫിക്കിൽ കുടുങ്ങിക്കിടക്കുമ്പോൾ റേഡിയോ കേട്ടു:",
+      "question": "Fill in the blank: 'While we _____ in the traffic jam, my friend called me.'",
       "options": [
         "A) was sitting",
         "B) were sitting",
-        "C) sat",
+        "C) were sit",
         "D) are sitting"
       ],
       "correctIndex": 1
     },
     {
       "id": 23,
-      "question": "Complete the sentence: \"He burnt his finger while he _____ water for tea.\"",
-      "questionMl": "ചായയ്ക്ക് വെള്ളം തിളപ്പിച്ചുകൊണ്ടിരുന്നപ്പോൾ അവൻ കൈ പൊള്ളിച്ചു:",
+      "question": "Complete the sentence: 'He burnt his finger while he _____ water for tea.'",
       "options": [
         "A) were boiling",
-        "B) boiled",
+        "B) was boil",
         "C) was boiling",
         "D) is boiling"
       ],
@@ -6076,44 +5574,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "Identify the grammatical error: \"They was traveling on the train when they lost their luggage.\"",
-      "questionMl": "ഈ വാക്യത്തിലെ വ്യാകരണപരമായ തെറ്റ് കണ്ടെത്തുക: \"They was traveling on the train when they lost their luggage.\"",
+      "question": "Identify the grammatical error in: 'They was travelling on the train when they lost their luggage.'",
       "options": [
-        "A) 'traveling' should be 'travel'",
+        "A) 'travelling' should be 'travel'",
         "B) 'lost' should be 'lose'",
-        "C) 'on' should be 'in'",
+        "C) 'on' should be 'at'",
         "D) 'was' should be 'were'"
       ],
       "correctIndex": 3
     },
     {
       "id": 25,
-      "question": "Complete the conversation: \"What were you doing when I called you?\" - \"I _____ my bike.\"",
-      "questionMl": "സംഭാഷണം പൂർത്തിയാക്കുക: \"ഞാൻ വിളിച്ചപ്പോൾ നീ എന്തെടുക്കുകയായിരുന്നു?\" - \"ഞാൻ ബൈക്ക് നന്നാക്കുകയായിരുന്നു.\"",
+      "question": "Complete the conversation: 'What were you doing when I called you?' -> 'I _____ my bike.'",
       "options": [
         "A) was repairing",
         "B) were repairing",
-        "C) repaired",
+        "C) was repair",
         "D) am repairing"
       ],
       "correctIndex": 0
     },
     {
       "id": 26,
-      "question": "Fill in the blank: \"The teacher noticed that two students _____ notes during the lecture.\"",
-      "questionMl": "ക്ലാസ് നടക്കുന്നതിനിടയിൽ രണ്ട് കുട്ടികൾ കുറിപ്പുകൾ കൈമാറുന്നത് അധ്യാപിക ശ്രദ്ധിച്ചു:",
+      "question": "Fill in the blank: 'While the teacher was speaking, two students _____ notes quietly.'",
       "options": [
         "A) was passing",
         "B) were passing",
-        "C) passed",
+        "C) were pass",
         "D) are passing"
       ],
       "correctIndex": 1
     },
     {
       "id": 27,
-      "question": "Choose the correct sentence with 'when':",
-      "questionMl": "അതിഥികൾ എത്തുമ്പോൾ ഞങ്ങൾ ഉച്ചഭക്ഷണം കഴിക്കുകയായിരുന്നു എന്ന് പറയുന്ന ശരിയായ വാക്യം ഏതാണ്?",
+      "question": "Choose the correct interrupted-action sentence with 'when':",
       "options": [
         "A) We had lunch when the guests were arriving.",
         "B) We are having lunch when the guests arrived.",
@@ -6124,32 +5618,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "Fill in the blank: \"She slipped and dropped her phone while she _____ across the wet floor.\"",
-      "questionMl": "നനഞ്ഞ തറയിലൂടെ ഓടുമ്പോൾ അവൾ തെന്നിവീഴുകയും ഫോൺ താഴെ വീഴുകയും ചെയ്തു:",
+      "question": "Fill in the blank: 'She slipped and dropped her phone while she _____ across the wet floor.'",
       "options": [
         "A) were running",
-        "B) ran",
-        "C) runs",
+        "B) was run",
+        "C) is running",
         "D) was running"
       ],
       "correctIndex": 3
     },
     {
       "id": 29,
-      "question": "Complete the sentence: \"The security guard _____ at the gate when the delivery van arrived.\"",
-      "questionMl": "ഡെലിവറി വാൻ എത്തുമ്പോൾ സെക്യൂരിറ്റി ഗാർഡ് ഗേറ്റിൽ നിൽക്കുകയായിരുന്നു:",
+      "question": "Complete the sentence: 'The security guard _____ at the gate when the delivery van arrived.'",
       "options": [
         "A) was standing",
         "B) were standing",
-        "C) stood",
+        "C) was stand",
         "D) is standing"
       ],
       "correctIndex": 0
     },
     {
       "id": 30,
-      "question": "Which sentence correctly uses Past Continuous to talk about a past evening at home?",
-      "questionMl": "ഇന്നലെ രാത്രി സഹോദരി ഹോംവർക്ക് ചെയ്യുകയും ഞാൻ നോവൽ വായിക്കുകയും ചെയ്തുകൊണ്ടിരിക്കുകയായിരുന്നു എന്ന് ശരിയായി പറയുന്ന വാക്യം ഏതാണ്?",
+      "question": "Which sentence correctly uses Past Continuous for two simultaneous past actions?",
       "options": [
         "A) Last night, my sister was do her homework while I was read a novel.",
         "B) Last night, my sister was doing her homework while I was reading a novel.",
@@ -6162,8 +5653,7 @@ const QUIZ_BANK = {
   "18": [
     {
       "id": 1,
-      "question": "I __________ my graduation successfully.",
-      "questionMl": "ഞാൻ എന്റെ ബിരുദം പൂർത്തിയാക്കിയിട്ടുണ്ട്.",
+      "question": "I _____ my graduation successfully.",
       "options": [
         "A) completion",
         "B) has completed",
@@ -6174,20 +5664,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "I __________ as a dedicated teacher in a school before.",
-      "questionMl": "ഞാൻ ഒരു അധ്യാപകനായി ജോലി ചെയ്തിട്ടുണ്ട്.",
+      "question": "I _____ as a teacher in several schools during my career.",
       "options": [
-        "A) worked yesterday",
-        "B) has worked",
-        "C) working",
+        "A) has worked",
+        "B) working",
+        "C) works",
         "D) have worked"
       ],
       "correctIndex": 3
     },
     {
       "id": 3,
-      "question": "She __________ her intensive nursing course this term.",
-      "questionMl": "അവൾ നഴ്സിംഗ് കോഴ്സ് പൂർത്തിയാക്കിയിട്ടുണ്ട്.",
+      "question": "She _____ her intensive nursing course.",
       "options": [
         "A) has completed",
         "B) have completed",
@@ -6198,44 +5686,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "He __________ in Dubai for several years in the past.",
-      "questionMl": "അവൻ ദുബായിൽ ജോലി ചെയ്തിട്ടുണ്ട്.",
+      "question": "He _____ in Dubai since 2020.",
       "options": [
         "A) have worked",
         "B) has worked",
         "C) working",
-        "D) works"
+        "D) have working"
       ],
       "correctIndex": 1
     },
     {
       "id": 5,
-      "question": "My brother __________ Arabic from a well-known institute.",
-      "questionMl": "എന്റെ സഹോദരൻ അറബിക് പഠിച്ചിട്ടുണ്ട്.",
+      "question": "My brother _____ Arabic at a well-known institute.",
       "options": [
         "A) have learned",
         "B) learning",
         "C) has learned",
-        "D) learn"
+        "D) have learn"
       ],
       "correctIndex": 2
     },
     {
       "id": 6,
-      "question": "My father __________ a new business in our hometown.",
-      "questionMl": "എന്റെ അച്ഛൻ ഒരു ബിസിനസ് തുടങ്ങിയിട്ടുണ്ട്.",
+      "question": "My father _____ a new business in our hometown.",
       "options": [
         "A) have started",
         "B) starting",
-        "C) starts",
+        "C) have start",
         "D) has started"
       ],
       "correctIndex": 3
     },
     {
       "id": 7,
-      "question": "Have you __________ worked abroad in your career?",
-      "questionMl": "നിങ്ങൾ എപ്പോഴെങ്കിലും വിദേശത്ത് ജോലി ചെയ്തിട്ടുണ്ടോ?",
+      "question": "Have you _____ worked abroad in your career?",
       "options": [
         "A) ever",
         "B) never",
@@ -6246,8 +5730,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "I have __________ travelled by flight in my life journey.",
-      "questionMl": "ഞാൻ ഒരിക്കലും വിമാനത്തിൽ യാത്ര ചെയ്തിട്ടില്ല.",
+      "question": "I have _____ travelled by flight in my life so far.",
       "options": [
         "A) ever",
         "B) never",
@@ -6258,8 +5741,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "So far, I have __________ many new practical skills.",
-      "questionMl": "ഇതുവരെ ഞാൻ നിരവധി പുതിയ കഴിവുകൾ പഠിച്ചിട്ടുണ്ട്.",
+      "question": "So far, I have _____ many new practical skills.",
       "options": [
         "A) learn",
         "B) learning",
@@ -6270,8 +5752,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "I have __________ completed my comprehensive diploma.",
-      "questionMl": "ഞാൻ ഇതിനകം എന്റെ ഡിപ്ലോമ പൂർത്തിയാക്കിയിട്ടുണ്ട്.",
+      "question": "I have _____ completed my comprehensive diploma.",
       "options": [
         "A) yet",
         "B) since",
@@ -6282,8 +5763,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "I have __________ started learning English with a coach.",
-      "questionMl": "ഞാൻ അടുത്തിടെ ഇംഗ്ലീഷ് പഠിക്കാൻ തുടങ്ങിയിട്ടുണ്ട്.",
+      "question": "I have _____ started learning English with a coach.",
       "options": [
         "A) recently",
         "B) yet",
@@ -6294,8 +5774,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "Correct the mistake: \"I have went to Dubai.\"",
-      "questionMl": "ഈ തെറ്റ് തിരുത്തുക: \"I have went to Dubai.\"",
+      "question": "Correct the mistake: 'I have went to Dubai.'",
       "options": [
         "A) I have go to Dubai.",
         "B) I have gone to Dubai.",
@@ -6306,8 +5785,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "Correct the error sentence: \"She have completed the course.\"",
-      "questionMl": "തെറ്റായ ഈ വാചകം ശരിയാക്കുക: \"She have completed the course.\"",
+      "question": "Correct this error: 'She have completed the course.'",
       "options": [
         "A) She completing the course.",
         "B) She has complete the course.",
@@ -6318,8 +5796,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 14,
-      "question": "Fix the following error pattern: \"I have saw that movie.\"",
-      "questionMl": "ഈ തെറ്റ് തിരുത്തുക: \"I have saw that movie.\"",
+      "question": "Fix the verb mistake: 'I have saw that movie.'",
       "options": [
         "A) I have see that movie.",
         "B) I sawed that movie.",
@@ -6330,20 +5807,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "Fix this verb mistake: \"He has wrote a book.\"",
-      "questionMl": "ഈ ക്രിയാപരമായ തെറ്റ് തിരുത്തുക: \"He has wrote a book.\"",
+      "question": "Fix this verb mistake: 'He has wrote a book.'",
       "options": [
         "A) He has written a book.",
         "B) He has write a book.",
         "C) He has writing a book.",
-        "D) He wrote a book already."
+        "D) He has writed a book."
       ],
       "correctIndex": 0
     },
     {
       "id": 16,
-      "question": "Correct this specific time error: \"I have completed my degree yesterday.\"",
-      "questionMl": "ഈ തെറ്റ് തിരുത്തുക: \"I have completed my degree yesterday.\" (കൃത്യമായ സമയം ഉള്ളതിനാൽ സിമ്പിൾ പാസ്റ്റ് വേണം).",
+      "question": "Correct this time-expression mistake: 'I have completed my degree yesterday.'",
       "options": [
         "A) I have complete my degree yesterday.",
         "B) I completed my degree yesterday.",
@@ -6354,8 +5829,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "What is the V3 (Past Participle) form of the verb 'go'?",
-      "questionMl": "'go' എന്ന ക്രിയയുടെ ശരിയായ V3 രൂപം ഏതാണ്?",
+      "question": "What is the past participle (V3) form of 'go'?",
       "options": [
         "A) went",
         "B) going",
@@ -6366,8 +5840,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "What is the V3 form of the verb 'see'?",
-      "questionMl": "'see' എന്ന ക്രിയയുടെ ശരിയായ V3 രൂപം ഏതാണ്?",
+      "question": "What is the past participle (V3) form of 'see'?",
       "options": [
         "A) saw",
         "B) seeing",
@@ -6378,44 +5851,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 19,
-      "question": "\"I'm proud of my journey\" translates to:",
-      "questionMl": "\"I'm proud of my journey\" എന്നതിന്റെ ശരിയായ മലയാളം അർത്ഥം എന്താണ്?",
+      "question": "Complete the confident reflection: 'I am _____ of my personal and career journey.'",
       "options": [
-        "A) എനിക്ക് എന്റെ യാത്രയിൽ അഭിമാനമുണ്ട്.",
-        "B) ഞാൻ വഴി തെറ്റിപ്പോയി.",
-        "C) ഞാൻ ഒന്നും പഠിച്ചിട്ടില്ല.",
-        "D) എന്റെ പഠനം കഴിഞ്ഞു."
+        "A) proud",
+        "B) career",
+        "C) certificate",
+        "D) experience"
       ],
       "correctIndex": 0
     },
     {
       "id": 20,
-      "question": "Which word matches with the meaning \"നേട്ടം\"?",
-      "questionMl": "\"നേട്ടം\" എന്ന അർത്ഥം വരുന്ന പവർ വൊക്കാബുലറി വാക്ക് ഏതാണ്?",
+      "question": "Which word means 'something great you have accomplished through effort'?",
       "options": [
-        "A) Education",
+        "A) Mistake",
         "B) Achievement",
-        "C) Career",
-        "D) Confidence"
+        "C) Complaint",
+        "D) Delay"
       ],
       "correctIndex": 1
     },
     {
       "id": 21,
-      "question": "What does the word \"Confidence\" mean in Malayalam?",
-      "questionMl": "\"Confidence\" എന്ന വാക്കിന്റെ മലയാളം അർത്ഥം എന്താണ്?",
+      "question": "Which word means 'trust in your own abilities to succeed or speak well'?",
       "options": [
-        "A) വിദ്യഭ്യാസം",
-        "B) സർട്ടിഫിക്കറ്റ്",
-        "C) ആത്മവിശ്വാസം",
-        "D) നേതൃത്വം"
+        "A) Hesitation",
+        "B) Training",
+        "C) Confidence",
+        "D) Promotion"
       ],
       "correctIndex": 2
     },
     {
       "id": 22,
-      "question": "Complete the Useful Sentence Pattern: \"I have never __________ up.\"",
-      "questionMl": "\"ഞാൻ ഒരിക്കലും പിന്മാറിയിട്ടില്ല.\"",
+      "question": "Complete the sentence: 'I have never _____ up on my goals.'",
       "options": [
         "A) give",
         "B) gave",
@@ -6426,32 +5895,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 23,
-      "question": "\"I have always wanted to become a businessman.\" What does \"always\" mean?",
-      "questionMl": "\"I have always wanted to become a businessman.\" എന്നതിൽ \"always\" എന്ന വാക്കിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "Complete the life-goal statement: 'I have _____ wanted to start my own business.'",
       "options": [
-        "A) എപ്പോഴും",
-        "B) ഒരിക്കലും ഇല്ല",
-        "C) അടുത്തിടെ",
-        "D) ഇതുവരെ"
+        "A) always",
+        "B) yesterday",
+        "C) last week",
+        "D) ago"
       ],
       "correctIndex": 0
     },
     {
       "id": 24,
-      "question": "Select the correct structure used with 'He / She / It':",
-      "questionMl": "'He / She / It' എന്നിവയ്ക്കൊപ്പം ഉപയോഗിക്കുന്ന ശരിയായ ഘടന ഏതാണ്?",
+      "question": "Select the correct Present Perfect formula for 'He / She / It':",
       "options": [
         "A) Subject + have + V3",
         "B) Subject + has + V3",
         "C) Subject + am + V3",
-        "D) Subject + V1"
+        "D) Subject + had + V1"
       ],
       "correctIndex": 1
     },
     {
       "id": 25,
-      "question": "Complete the dialogue pattern: \"What have you learned from your career?\" — \"I have __________ communication.\"",
-      "questionMl": "\"നിങ്ങളുടെ കരിയറിൽ നിന്ന് നിങ്ങൾ എന്താണ് പഠിച്ചത്?\" — \"ഞാൻ ആശയവിനിമയം പഠിച്ചിട്ടുണ്ട്.\"",
+      "question": "Complete the interview answer: 'What have you learned from your career?' -> 'I have _____ communication and teamwork.'",
       "options": [
         "A) learn",
         "B) learning",
@@ -6462,32 +5928,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "\"So far\" is a power usage that means:",
-      "questionMl": "\"So far\" എന്ന പവർ യൂസേജിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "Complete the sentence using the journey phrase meaning 'until now': '_____, I have completed three training certificates.'",
       "options": [
-        "A) ഒരിയ്ക്കൽ",
-        "B) നാളെ",
-        "C) വളരെ ദൂരെ",
-        "D) ഇതുവരെ"
+        "A) Tomorrow",
+        "B) Yesterday",
+        "C) Next year",
+        "D) So far"
       ],
       "correctIndex": 3
     },
     {
       "id": 27,
-      "question": "\"I have gained valuable experience.\" What does \"valuable\" mean?",
-      "questionMl": "\"I have gained valuable experience.\" എന്നതിൽ \"valuable\" എന്ന വാക്കിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "Fill in the blank: 'I have gained _____ work experience during the last two years.'",
       "options": [
-        "A) വിലയേറിയ / മൂല്യവത്തായ",
-        "B) വിലയില്ലാത്ത",
-        "C) പുതിയ",
-        "D) പഴയ"
+        "A) valuable",
+        "B) promote",
+        "C) achieve",
+        "D) succeed"
       ],
       "correctIndex": 0
     },
     {
       "id": 28,
-      "question": "Complete the sentence: \"I have _____ worked in a foreign country, but I want to travel soon.\"",
-      "questionMl": "ഞാൻ ഇതുവരെ വിദേശത്ത് ജോലി ചെയ്തിട്ടില്ല എന്ന് പറയാൻ:",
+      "question": "Complete the sentence: 'I have _____ worked in a foreign country, but I hope to travel soon.'",
       "options": [
         "A) ever",
         "B) never",
@@ -6498,11 +5961,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "How do you state your career experience so far in an interview?",
-      "questionMl": "ഇതുവരെയുള്ള തൊഴിൽ പരിചയത്തെക്കുറിച്ച് അഭിമുഖത്തിൽ പറയാൻ:",
+      "question": "How do you state your career experience in an interview using Present Perfect?",
       "options": [
         "A) So far, I gained five years experience in sales.",
-        "B) So far, I am gaining five years of experience.",
+        "B) So far, I am gaining five years of experience yesterday.",
         "C) So far, I have gained five years of experience in sales.",
         "D) So far, I have gain five years experience."
       ],
@@ -6510,8 +5972,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 30,
-      "question": "Fill in the blank: \"Have you _____ visited the historic monuments in Delhi?\"",
-      "questionMl": "നിങ്ങൾ എപ്പോഴെങ്കിലും ഡൽഹിയിലെ ചരിത്രസ്മാരകങ്ങൾ സന്ദർശിച്ചിട്ടുണ്ടോ എന്ന് ചോദിക്കാൻ:",
+      "question": "Fill in the blank: 'Have you _____ visited a foreign country?'",
       "options": [
         "A) never",
         "B) yet",
@@ -6524,8 +5985,7 @@ const QUIZ_BANK = {
   "19": [
     {
       "id": 1,
-      "question": "Have you finished your work __________?",
-      "questionMl": "നിങ്ങൾ നിങ്ങളുടെ ജോലി ഇതുവരെ പൂർത്തിയാക്കിയോ?",
+      "question": "Have you finished your work _____?",
       "options": [
         "A) yet",
         "B) already",
@@ -6536,8 +5996,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "She has __________ left the office.",
-      "questionMl": "അവൾ ഇതിനകം ഓഫീസിൽ നിന്ന് പോയിട്ടുണ്ട്.",
+      "question": "She has _____ left the office.",
       "options": [
         "A) yet",
         "B) already",
@@ -6548,8 +6007,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 3,
-      "question": "I __________ haven't completed the project.",
-      "questionMl": "ഞാൻ ഇപ്പോഴും പ്രോജക്റ്റ് പൂർത്തിയാക്കിയിട്ടില്ല.",
+      "question": "I _____ haven't completed the project.",
       "options": [
         "A) already",
         "B) yet",
@@ -6560,8 +6018,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "We have __________ reached home.",
-      "questionMl": "ഞങ്ങൾ ഇപ്പോൾത്തന്നെ വീട്ടിലെത്തി.",
+      "question": "We have _____ reached home a moment ago.",
       "options": [
         "A) yet",
         "B) still",
@@ -6572,8 +6029,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "They haven't replied __________.",
-      "questionMl": "അവർ ഇതുവരെ മറുപടി നൽകിയിട്ടില്ല.",
+      "question": "They haven't replied _____.",
       "options": [
         "A) yet",
         "B) already",
@@ -6584,20 +6040,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "I have __________ joined this company.",
-      "questionMl": "ഞാൻ അടുത്തിടെ ഈ കമ്പനിയിൽ ചേർന്നിട്ടുണ്ട്.",
+      "question": "I have _____ joined this company.",
       "options": [
         "A) yet",
         "B) recently",
         "C) still",
-        "D) already yesterday"
+        "D) yesterday"
       ],
       "correctIndex": 1
     },
     {
       "id": 7,
-      "question": "My manager has just __________ the report.",
-      "questionMl": "എന്റെ മാനേജർ ഇപ്പോൾത്തന്നെ റിപ്പോർട്ട് അംഗീകരിച്ചിട്ടുണ്ട്.",
+      "question": "My manager has just _____ the report.",
       "options": [
         "A) approve",
         "B) approving",
@@ -6608,8 +6062,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "We have already __________ the tickets.",
-      "questionMl": "ഞങ്ങൾ ഇതിനകം ടിക്കറ്റുകൾ ബുക്ക് ചെയ്തിട്ടുണ്ട്.",
+      "question": "We have already _____ the tickets.",
       "options": [
         "A) book",
         "B) booking",
@@ -6620,8 +6073,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "She __________ hasn't called me.",
-      "questionMl": "അവൾ ഇപ്പോഴും എന്നെ വിളിച്ചിട്ടില്ല.",
+      "question": "She _____ hasn't called me back.",
       "options": [
         "A) still",
         "B) yet",
@@ -6632,35 +6084,32 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "What is the correct structure for the Present Perfect Tense?",
-      "questionMl": "പ്രസന്റ് പെർഫെക്റ്റ് ടെൻസിന്റെ ശരിയായ ഘടന ഏതാണ്?",
+      "question": "What is the formula for the Present Perfect Tense?",
       "options": [
         "A) Subject + will + V1",
         "B) Subject + have/has + V3",
-        "C) Subject + will be + V+ing",
+        "C) Subject + will be + V-ing",
         "D) Subject + V2"
       ],
       "correctIndex": 1
     },
     {
       "id": 11,
-      "question": "Identify the correct sentence:",
-      "questionMl": "ശരിയായ വാക്യം തിരിച്ചറിയുക:",
+      "question": "Identify the grammatically correct Present Perfect sentence:",
       "options": [
         "A) I have just went home.",
         "B) I have already finished yesterday.",
         "C) I have just gone home.",
-        "D) Did you finish yet?"
+        "D) She has already finish."
       ],
       "correctIndex": 2
     },
     {
       "id": 12,
-      "question": "Correct the mistake: \"She has already finish.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"She has already finish.\"",
+      "question": "Correct the mistake: 'She has already finish.'",
       "options": [
         "A) She has already finishing.",
-        "B) She already finished yesterday.",
+        "B) She has already finished yesterday.",
         "C) She is already finish.",
         "D) She has already finished."
       ],
@@ -6668,11 +6117,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "Choose the correct negative form:",
-      "questionMl": "ശരിയായ നെഗറ്റീവ് രൂപം തിരഞ്ഞെടുക്കുക:",
+      "question": "Choose the standard Present Perfect negative sentence with 'yet':",
       "options": [
         "A) I haven't completed it yet.",
-        "B) I didn't complete it yet.",
+        "B) I have not complete it yet.",
         "C) I not completed it yet.",
         "D) I don't completed it yet."
       ],
@@ -6680,20 +6128,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 14,
-      "question": "\"Yet\" is used mainly in:",
-      "questionMl": "\"Yet\" പ്രധാനമായും ഉപയോഗിക്കുന്നത് എവിടെയാണ്?",
+      "question": "Where is 'yet' mainly used in Present Perfect sentences?",
       "options": [
-        "A) Positive sentences",
+        "A) Positive completed statements",
         "B) Questions and negative sentences",
         "C) Future predictions",
-        "D) Instant decisions"
+        "D) Everyday commands"
       ],
       "correctIndex": 1
     },
     {
       "id": 15,
-      "question": "I have already __________ the email.",
-      "questionMl": "ഞാൻ ഇതിനകം ഇമെയിൽ അയച്ചിട്ടുണ്ട്.",
+      "question": "I have already _____ the email.",
       "options": [
         "A) send",
         "B) sending",
@@ -6704,8 +6150,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "Have you booked your ticket __________?",
-      "questionMl": "നിങ്ങൾ ടിക്കറ്റ് ഇതുവരെ ബുക്ക് ചെയ്തോ?",
+      "question": "Have you booked your flight ticket _____?",
       "options": [
         "A) just",
         "B) still",
@@ -6716,8 +6161,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "He has recently __________ English.",
-      "questionMl": "അവൻ അടുത്തിടെ ഇംഗ്ലീഷ് പഠിച്ചിട്ടുണ്ട്.",
+      "question": "He has recently _____ English.",
       "options": [
         "A) learned",
         "B) learn",
@@ -6728,68 +6172,62 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "\"ഇതിനകം\" matches with which English word?",
-      "questionMl": "\"ഇതിനകം\" എന്ന അർത്ഥം വരുന്ന ഇംഗ്ലീഷ് വാക്ക് ഏതാണ്?",
+      "question": "Which adverb fits a completed positive action before the expected time: 'Don't worry, I have _____ paid the bill.'?",
       "options": [
-        "A) Yet",
-        "B) Already",
-        "C) Still",
-        "D) Just"
+        "A) yet",
+        "B) already",
+        "C) still",
+        "D) ever"
       ],
       "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "\"അടുത്തിടെ\" matches with which vocabulary word?",
-      "questionMl": "\"അടുത്തിടെ\" എന്ന അർത്ഥം വരുന്ന വൊക്കാബുലറി വാക്ക് ഏതാണ്?",
+      "question": "Which adverb describes an event that happened in the near past: 'We have _____ updated the website.'?",
       "options": [
-        "A) Just",
-        "B) Still",
-        "C) Recently",
-        "D) Yet"
+        "A) yet",
+        "B) still",
+        "C) recently",
+        "D) tomorrow"
       ],
       "correctIndex": 2
     },
     {
       "id": 20,
-      "question": "\"ഇപ്പോഴും\" matches with which word?",
-      "questionMl": "\"ഇപ്പോഴും\" എന്ന അർത്ഥം വരുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which adverb emphasises an ongoing delay before 'hasn't' or 'haven't'?",
       "options": [
-        "A) Already",
-        "B) Yet",
-        "C) Just",
-        "D) Still"
+        "A) already",
+        "B) just",
+        "C) yesterday",
+        "D) still"
       ],
       "correctIndex": 3
     },
     {
       "id": 21,
-      "question": "\"ഇപ്പോൾത്തന്നെ\" matches with which word?",
-      "questionMl": "\"ഇപ്പോൾത്തന്നെ\" എന്ന അർത്ഥം വരുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which adverb shows an action happened only a few seconds or minutes ago: 'She has _____ arrived.'?",
       "options": [
-        "A) Just",
-        "B) Yet",
-        "C) Still",
-        "D) Recently"
+        "A) just",
+        "B) yet",
+        "C) still",
+        "D) ago"
       ],
       "correctIndex": 0
     },
     {
       "id": 22,
-      "question": "Find the mistake: \"Have you finished today's work yesterday?\"",
-      "questionMl": "തെറ്റ് കണ്ടെത്തുക: \"Have you finished today's work yesterday?\"",
+      "question": "Why is 'Have you finished today's work yesterday?' incorrect?",
       "options": [
-        "A) finished",
-        "B) yesterday (Present Perfect cannot be used with specific past times)",
-        "C) today's",
-        "D) work"
+        "A) 'finished' should be 'finish'",
+        "B) Present Perfect ('Have you...') cannot be paired with 'yesterday'",
+        "C) 'Have' should be 'Has'",
+        "D) 'work' should be plural"
       ],
       "correctIndex": 1
     },
     {
       "id": 23,
-      "question": "Complete the sentence: \"We have recently __________ this course.\"",
-      "questionMl": "ഞങ്ങൾ അടുത്തിടെ ഈ കോഴ്സ് തുടങ്ങിയിട്ടുണ്ട്.",
+      "question": "Complete the sentence: 'We have recently _____ this new project.'",
       "options": [
         "A) start",
         "B) starting",
@@ -6800,8 +6238,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "I haven't __________ him yet.",
-      "questionMl": "ഞാൻ ഇതുവരെ അവനെ വിളിച്ചിട്ടില്ല.",
+      "question": "I haven't _____ him yet.",
       "options": [
         "A) call",
         "B) calling",
@@ -6812,44 +6249,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 25,
-      "question": "\"Not yet\" translates to:",
-      "questionMl": "\"Not yet\" എന്നതിന്റെ മലയാളം അർത്ഥം എന്താണ്?",
+      "question": "What is the natural short reply when someone asks 'Have you finished the report?' and you are still working on it?",
       "options": [
-        "A) ഇതുവരെ ഇല്ല",
-        "B) ഇതിനകം കഴിഞ്ഞു",
-        "C) ഇപ്പോൾത്തന്നെ",
-        "D) എപ്പോഴും"
+        "A) Not yet.",
+        "B) Already yet.",
+        "C) Yes, still.",
+        "D) Just never."
       ],
       "correctIndex": 0
     },
     {
       "id": 26,
-      "question": "\"That's done\" means:",
-      "questionMl": "\"That's done\" എന്നതിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "If someone asks 'Did you send the email?' and you finished it right away, what natural expression means it is completed?",
       "options": [
-        "A) അത് ചെയ്യണം",
-        "B) അത് കഴിഞ്ഞു",
-        "C) അത് ചെയ്യുന്നില്ല",
-        "D) അത് ചെയ്യാം"
+        "A) Not yet.",
+        "B) Yes, that's done.",
+        "C) Still waiting.",
+        "D) I will yesterday."
       ],
       "correctIndex": 1
     },
     {
       "id": 27,
-      "question": "\"I'm waiting for the reply\" translates to:",
-      "questionMl": "\"I'm waiting for the reply\" എന്നതിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "Complete the work status update: 'I sent the message an hour ago, and now I'm _____ for the reply.'",
       "options": [
-        "A) ഞാൻ മറുപടി അയച്ചിട്ടുണ്ട്",
-        "B) ഞാൻ മറുപടി തന്നു",
-        "C) ഞാൻ മറുപടിക്കായി കാത്തിരിക്കുകയാണ്",
-        "D) എനിക്ക് മറുപടി ആവശ്യമില്ല"
+        "A) wait",
+        "B) waited",
+        "C) waiting",
+        "D) waits"
       ],
       "correctIndex": 2
     },
     {
       "id": 28,
-      "question": "Choose the correct past participle (V3) form for 'submit':",
-      "questionMl": "'submit' എന്ന ക്രിയയുടെ ശരിയായ V3 രൂപം തിരഞ്ഞെടുക്കുക:",
+      "question": "Choose the correct past participle (V3) form of 'submit':",
       "options": [
         "A) submit",
         "B) submitting",
@@ -6860,8 +6293,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "Complete the sentence: \"She has _____ joined our team as a senior project manager.\"",
-      "questionMl": "അവൾ അടുത്തിടെയാണ് ഞങ്ങളുടെ ടീമിൽ സീനിയർ പ്രൊജക്റ്റ് മാനേജരായി ചേർന്നത്:",
+      "question": "Complete the sentence: 'She has _____ joined our team as a senior project manager.'",
       "options": [
         "A) recently",
         "B) yet",
@@ -6872,8 +6304,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 30,
-      "question": "Fill in the blank: \"Have you received the client's confirmation email _____?\"",
-      "questionMl": "ക്ലയന്റിന്റെ സ്ഥിരീകരണ ഇമെയിൽ ഇതുവരെ ലഭിച്ചോ എന്ന് ചോദിക്കാൻ:",
+      "question": "Fill in the blank: 'Have you received the client's confirmation email _____?'",
       "options": [
         "A) already",
         "B) yet",
@@ -6886,8 +6317,7 @@ const QUIZ_BANK = {
   "20": [
     {
       "id": 1,
-      "question": "She __________ become a doctor.",
-      "questionMl": "അവൾ ഒരു ഡോക്ടർ ആകാൻ പോകുകയാണ്.",
+      "question": "She _____ become a doctor.",
       "options": [
         "A) am going to",
         "B) are going to",
@@ -6898,8 +6328,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "We __________ open a new office.",
-      "questionMl": "ഞങ്ങൾ ഒരു പുതിയ ഓഫീസ് തുറക്കാൻ പോകുകയാണ്.",
+      "question": "We _____ open a new office next month.",
       "options": [
         "A) am going to",
         "B) is going to",
@@ -6910,8 +6339,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 3,
-      "question": "He is going to __________ a new bike.",
-      "questionMl": "അവൻ ഒരു പുതിയ ബൈക്ക് വാങ്ങാൻ പോകുകയാണ്.",
+      "question": "He is going to _____ a new bike.",
       "options": [
         "A) buy",
         "B) bought",
@@ -6922,8 +6350,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "I am going to __________ my friend tomorrow.",
-      "questionMl": "ഞാൻ നാളെ എന്റെ സുഹൃത്തിനെ കാണാൻ പോകുകയാണ്.",
+      "question": "I am going to _____ my friend tomorrow.",
       "options": [
         "A) met",
         "B) meet",
@@ -6934,8 +6361,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "They are going to __________ a new house next year.",
-      "questionMl": "അവർ അടുത്ത വർഷം ഒരു പുതിയ വീട് നിർമ്മിക്കാൻ പോകുകയാണ്.",
+      "question": "They are going to _____ a new house next year.",
       "options": [
         "A) built",
         "B) building",
@@ -6946,32 +6372,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "\"നാളെ\" matches with which future time expression?",
-      "questionMl": "\"നാളെ\" എന്ന അർത്ഥം വരുന്ന ഭാവികാല പ്രയോഗം ഏതാണ്?",
+      "question": "Which future time expression means 'on the day right after today'?",
       "options": [
-        "A) Next week",
-        "B) Soon",
-        "C) Future",
+        "A) Next year",
+        "B) Yesterday",
+        "C) Last week",
         "D) Tomorrow"
       ],
       "correctIndex": 3
     },
     {
       "id": 7,
-      "question": "\"അടുത്ത മാസം\" translates to:",
-      "questionMl": "\"അടുത്ത മാസം\" എന്നതിന്റെ ഇംഗ്ലീഷ് രൂപം ഏതാണ്?",
+      "question": "Complete the mid-term plan: 'We are going to launch our new branch _____.'",
       "options": [
-        "A) Next month",
-        "B) Next week",
-        "C) Next year",
-        "D) Soon"
+        "A) next month",
+        "B) yesterday",
+        "C) two days ago",
+        "D) last night"
       ],
       "correctIndex": 0
     },
     {
       "id": 8,
-      "question": "I am going to __________ my English.",
-      "questionMl": "ഞാൻ എന്റെ ഇംഗ്ലീഷ് മെച്ചപ്പെടുത്താൻ പോകുകയാണ്.",
+      "question": "I am going to _____ my English speaking skills.",
       "options": [
         "A) improved",
         "B) improve",
@@ -6982,8 +6405,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "We are going to __________ a new project.",
-      "questionMl": "ഞങ്ങൾ ഒരു പുതിയ പ്രോജക്റ്റ് ആരംഭിക്കാൻ പോകുകയാണ്.",
+      "question": "We are going to _____ a new project soon.",
       "options": [
         "A) launched",
         "B) launching",
@@ -6994,8 +6416,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "She is going to __________ abroad.",
-      "questionMl": "അവൾ വിദേശത്ത് പഠിക്കാൻ പോകുകയാണ്.",
+      "question": "She is going to _____ abroad next year.",
       "options": [
         "A) studied",
         "B) studying",
@@ -7006,8 +6427,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "They are going to __________ tomorrow.",
-      "questionMl": "അവർ നാളെ ആഘോഷിക്കാൻ പോകുകയാണ്.",
+      "question": "They are going to _____ their anniversary tomorrow.",
       "options": [
         "A) celebrate",
         "B) celebrated",
@@ -7018,8 +6438,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "Identify the correct structure for 'You / We / They':",
-      "questionMl": "'You / We / They' എന്നിവയ്ക്കൊപ്പം ഉപയോഗിക്കുന്ന ശരിയായ ഘടന ഏതാണ്?",
+      "question": "Identify the correct 'be going to' formula for 'You / We / They':",
       "options": [
         "A) Subject + am going to + V1",
         "B) Subject + are going to + V1",
@@ -7030,32 +6449,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "Identify the mistake: \"I going to start a business.\"",
-      "questionMl": "തെറ്റ് തിരിച്ചറിയുക: \"I going to start a business.\"",
+      "question": "What is missing in 'I going to start a business'?",
       "options": [
-        "A) start",
-        "B) business",
-        "C) going (missing 'am')",
-        "D) I"
+        "A) 'start' should be 'started'",
+        "B) 'business' should be plural",
+        "C) The helping verb 'am' is missing before 'going to'",
+        "D) 'I' should be 'My'"
       ],
       "correctIndex": 2
     },
     {
       "id": 14,
-      "question": "Identify the mistake: \"She are going to study.\"",
-      "questionMl": "തെറ്റ് തിരിച്ചറിയുക: \"She are going to study.\"",
+      "question": "Identify the mistake in 'She are going to study.'",
       "options": [
-        "A) study",
-        "B) going",
-        "C) She",
-        "D) are (should be 'is')"
+        "A) 'study' should be 'studying'",
+        "B) 'going' should be 'go'",
+        "C) 'She' should be 'They'",
+        "D) 'are' should be 'is'"
       ],
       "correctIndex": 3
     },
     {
       "id": 15,
-      "question": "Correct the sentence: \"We is going to travel.\"",
-      "questionMl": "വാക്യം ശരിയാക്കുക: \"We is going to travel.\"",
+      "question": "Correct the sentence: 'We is going to travel.'",
       "options": [
         "A) We are going to travel.",
         "B) We am going to travel.",
@@ -7066,8 +6482,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "Correct the sentence: \"I am going to starts a business.\"",
-      "questionMl": "വാക്യം ശരിയാക്കുക: \"I am going to starts a business.\"",
+      "question": "Correct the sentence: 'I am going to starts a business.'",
       "options": [
         "A) I am going to started a business.",
         "B) I am going to start a business.",
@@ -7078,92 +6493,84 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "\"My plan is to...\" translates to:",
-      "questionMl": "\"My plan is to...\" എന്നതിന്റെ മലയാളം അർത്ഥം എന്താണ്?",
+      "question": "Complete the future plan opener: 'My _____ is to start my own company next year.'",
       "options": [
-        "A) എന്റെ ലക്ഷ്യം...",
-        "B) ഞാൻ പ്രതീക്ഷിക്കുന്നു...",
-        "C) എന്റെ പദ്ധതി...",
-        "D) എനിക്ക് കാത്തിരിക്കാനാവില്ല..."
+        "A) meeting",
+        "B) travel",
+        "C) plan",
+        "D) improve"
       ],
       "correctIndex": 2
     },
     {
       "id": 18,
-      "question": "\"My goal is...\" translates to:",
-      "questionMl": "\"My goal is...\" എന്നതിന്റെ മലയാളം അർത്ഥം എന്താണ്?",
+      "question": "Choose the correct sentence to state a long-term ambition:",
       "options": [
-        "A) എന്റെ പദ്ധതി...",
-        "B) എന്റെ സ്വപ്നം...",
-        "C) എന്റെ ജോലി...",
-        "D) എന്റെ ലക്ഷ്യം..."
+        "A) My goal are to speak English fluently.",
+        "B) My goal is to speaking English fluently.",
+        "C) My goal be speak English fluently.",
+        "D) My goal is to speak English fluently."
       ],
       "correctIndex": 3
     },
     {
       "id": 19,
-      "question": "\"I can't wait to...\" shows:",
-      "questionMl": "\"I can't wait to...\" എന്ന പ്രയോഗം എന്തിനെ കാണിക്കുന്നു?",
+      "question": "Complete the excited future expression: 'I _____ wait to visit Bangalore next month!'",
       "options": [
-        "A) വലിയ ആകാക്ഷ/കാത്തിരിക്കാൻ വയ്യ",
-        "B) പേടി",
-        "C) വിഷമം",
-        "D) വിമുഖത"
+        "A) can't",
+        "B) am not",
+        "C) don't",
+        "D) didn't"
       ],
       "correctIndex": 0
     },
     {
       "id": 20,
-      "question": "What is the Malayalam meaning of \"Career\"?",
-      "questionMl": "\"Career\" എന്ന വാക്കിന്റെ മലയാളം അർത്ഥം എന്താണ്?",
+      "question": "Which word means 'a person's long-term professional work or occupation path'?",
       "options": [
-        "A) വിനോദം",
-        "B) തൊഴിൽ/കരിയർ",
-        "C) യാത്ര",
-        "D) വിജയം"
+        "A) Vacation",
+        "B) Career",
+        "C) Mistake",
+        "D) Hobby"
       ],
       "correctIndex": 1
     },
     {
       "id": 21,
-      "question": "\"Dream\" matches with which meaning?",
-      "questionMl": "\"Dream\" എന്ന വാക്കിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "Which word means 'a big personal wish or ambition you hope to achieve in the future'?",
       "options": [
-        "A) ലക്ഷ്യം",
-        "B) പദ്ധതി",
-        "C) സ്വപ്നം",
-        "D) വിജയം"
+        "A) Deadline",
+        "B) Schedule",
+        "C) Dream",
+        "D) Receipt"
       ],
       "correctIndex": 2
     },
     {
       "id": 22,
-      "question": "\"Success\" means:",
-      "questionMl": "\"Success\" എന്ന വാക്കിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "Which word means 'achieving your goals or positive results'?",
       "options": [
-        "A) പരാജയം",
-        "B) അവസരം",
-        "C) വിദ്യാഭ്യാസം",
-        "D) വിജയം"
+        "A) Failure",
+        "B) Delay",
+        "C) Problem",
+        "D) Success"
       ],
       "correctIndex": 3
     },
     {
       "id": 23,
-      "question": "We are going to meet our __________.",
-      "questionMl": "ഞങ്ങൾ ഞങ്ങളുടെ ക്ലയന്റുകളെ കാണാൻ പോകുകയാണ്.",
+      "question": "Complete the future plan: 'She is going to _____ an international conference next month.'",
       "options": [
-        "A) clients",
-        "B) career",
-        "C) success",
-        "D) future"
+        "A) attend",
+        "B) attended",
+        "C) attending",
+        "D) attends"
       ],
       "correctIndex": 0
     },
     {
       "id": 24,
-      "question": "He is going to __________ for a new job.",
-      "questionMl": "അവൻ ഒരു പുതിയ ജോലിക്ക് അപേക്ഷിക്കാൻ പോകുകയാണ്.",
+      "question": "He is going to _____ for a new job.",
       "options": [
         "A) applied",
         "B) apply",
@@ -7174,8 +6581,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 25,
-      "question": "I am going to __________ more money.",
-      "questionMl": "ഞാൻ കൂടുതൽ പണം സംരക്ഷിക്കാൻ പോകുകയാണ്.",
+      "question": "I am going to _____ more money this year.",
       "options": [
         "A) saved",
         "B) saving",
@@ -7186,32 +6592,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "\"Soon\" means:",
-      "questionMl": "\"Soon\" എന്ന വാക്കിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "Which time word means 'in a short time from now'?",
       "options": [
-        "A) നാളെ",
-        "B) ഭാവിയിൽ",
-        "C) കഴിഞ്ഞ വർഷം",
-        "D) ഉടൻ"
+        "A) Yesterday",
+        "B) Ago",
+        "C) Last year",
+        "D) Soon"
       ],
       "correctIndex": 3
     },
     {
       "id": 27,
-      "question": "\"In the future\" means:",
-      "questionMl": "\"In the future\" എന്ന പ്രയോഗത്തിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "Fix the error in 'He going to buy a car.'",
       "options": [
-        "A) ഭാവിയിൽ",
-        "B) ഇന്നലെ",
-        "C) ഉടൻ",
-        "D) ഇപ്പോൾ"
+        "A) He is going to buy a car.",
+        "B) He are going to buy a car.",
+        "C) He going to buys a car.",
+        "D) He am going to buy a car."
       ],
       "correctIndex": 0
     },
     {
       "id": 28,
-      "question": "Fill in the blank: \"I am _____ start preparing for my civil services examination next month.\"",
-      "questionMl": "അടുത്ത മാസം മുതൽ സിവിൽ സർവീസ് പരീക്ഷയ്ക്ക് തയ്യാറെടുക്കാൻ തുടങ്ങാൻ പോവുകയാണ്:",
+      "question": "Fill in the blank: 'I am _____ start preparing for my examination next month.'",
       "options": [
         "A) go to",
         "B) going to",
@@ -7222,20 +6625,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "How do you talk about your family's upcoming holiday plan?",
-      "questionMl": "അടുത്ത വാരാന്ത്യത്തിൽ മൂന്നാറിലെ മുത്തശ്ശനെയും മുത്തശ്ശിയെയും സന്ദർശിക്കാൻ പോകുന്നു എന്ന് പറയാൻ:",
+      "question": "How do you describe a planned family trip next weekend?",
       "options": [
         "A) We is going to visit our grandparents next weekend.",
         "B) We are go to visit our grandparents.",
-        "C) We are going to visit our grandparents in Munnar next weekend.",
+        "C) We are going to visit our grandparents next weekend.",
         "D) We going to visit our grandparents."
       ],
       "correctIndex": 2
     },
     {
       "id": 30,
-      "question": "Complete the question: \"What are you _____ do after completing your degree course?\"",
-      "questionMl": "ഡിഗ്രി പഠനം കഴിഞ്ഞാൽ നിങ്ങൾ എന്ത് ചെയ്യാനാണ് ഉദ്ദേശിക്കുന്നത് എന്ന് ചോദിക്കാൻ:",
+      "question": "Complete the question: 'What are you _____ do after completing this course?'",
       "options": [
         "A) go to",
         "B) will",
@@ -7248,8 +6649,7 @@ const QUIZ_BANK = {
   "21": [
     {
       "id": 1,
-      "question": "Don't worry. Everything __________ be okay.",
-      "questionMl": "വിഷമിക്കണ്ട. എല്ലാം ശരിയാകും.",
+      "question": "Don't worry. Everything _____ be okay.",
       "options": [
         "A) will",
         "B) is",
@@ -7260,32 +6660,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "I __________ call you tonight.",
-      "questionMl": "ഞാൻ ഇന്ന് രാത്രി നിന്നെ വിളിക്കും.",
+      "question": "Complete the promise: 'I _____ you tonight as soon as I reach home.'",
       "options": [
-        "A) will to",
-        "B) will",
-        "C) am will",
+        "A) will to call",
+        "B) will call",
+        "C) am will call",
         "D) will calling"
       ],
       "correctIndex": 1
     },
     {
       "id": 3,
-      "question": "She __________ pass the exam.",
-      "questionMl": "അവൾ പരീക്ഷ വിജയിക്കും.",
+      "question": "Complete the prediction: 'She has studied very hard, so she _____ the exam.'",
       "options": [
-        "A) will to",
-        "B) will studies",
-        "C) will",
-        "D) am will"
+        "A) will to pass",
+        "B) will passed",
+        "C) will pass",
+        "D) am will pass"
       ],
       "correctIndex": 2
     },
     {
       "id": 4,
-      "question": "We __________ finish the project on time.",
-      "questionMl": "ഞങ്ങൾ പ്രോജക്റ്റ് സമയത്ത് പൂർത്തിയാക്കും.",
+      "question": "We _____ finish the project on time.",
       "options": [
         "A) will to",
         "B) will went",
@@ -7296,20 +6693,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "I __________ always support you.",
-      "questionMl": "ഞാൻ എപ്പോഴും നിന്നെ പിന്തുണയ്ക്കും.",
+      "question": "Complete the offer to help: 'Please don't carry that heavy box alone; I _____ you.'",
       "options": [
-        "A) will",
-        "B) will to",
-        "C) am going",
-        "D) will goes"
+        "A) will help",
+        "B) will to help",
+        "C) am going help",
+        "D) will helping"
       ],
       "correctIndex": 0
     },
     {
       "id": 6,
-      "question": "I __________ forget you.",
-      "questionMl": "ഞാൻ നിന്നെ മറക്കില്ല.",
+      "question": "I _____ forget your kindness.",
       "options": [
         "A) will not to",
         "B) won't",
@@ -7320,8 +6715,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "I think it __________ rain today.",
-      "questionMl": "ഇന്ന് മഴ പെയ്യുമെന്ന് ഞാൻ കരുതുന്നു.",
+      "question": "I think it _____ rain today.",
       "options": [
         "A) is going",
         "B) to",
@@ -7332,8 +6726,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "I'm thirsty. I__________ buy some water.",
-      "questionMl": "എനിക്ക് ദാഹമുണ്ട്. ഞാൻ വെള്ളം വാങ്ങാം.",
+      "question": "Complete the instant decision: 'I'm thirsty. I_____ buy some water.'",
       "options": [
         "A) will to",
         "B) am going",
@@ -7344,56 +6737,51 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "I __________ answer the phone.",
-      "questionMl": "ഞാൻ ഫോൺ എടുക്കാം.",
+      "question": "Choose the instant decision when the doorbell rings: 'Wait here, I _____ open the door.'",
       "options": [
-        "A) will",
+        "A) 'll",
         "B) will to",
         "C) am will",
-        "D) will helping"
+        "D) will opening"
       ],
       "correctIndex": 0
     },
     {
       "id": 10,
-      "question": "Identify the correct structure for 'will':",
-      "questionMl": "'will' ഉപയോഗിക്കുന്ന ശരിയായ വാക്യ ഘടന ഏതാണ്?",
+      "question": "Identify the correct formula for future predictions and promises with 'will':",
       "options": [
         "A) Subject + will + V2",
-        "B) Subject + will + V1",
-        "C) Subject + will + V+ing",
+        "B) Subject + will + V1 (base verb)",
+        "C) Subject + will + Verb-ing",
         "D) Subject + will to + V1"
       ],
       "correctIndex": 1
     },
     {
       "id": 11,
-      "question": "Identify the mistake: \"I will goes tomorrow.\"",
-      "questionMl": "തെറ്റ് തിരിച്ചറിയുക: \"I will goes tomorrow.\"",
+      "question": "Identify the mistake in: 'I will goes tomorrow.'",
       "options": [
-        "A) tomorrow",
-        "B) will",
-        "C) goes (should be 'go')",
-        "D) I"
+        "A) 'I' should be 'He'",
+        "B) 'will' should be removed",
+        "C) 'goes' should be the base verb 'go'",
+        "D) 'tomorrow' should be 'yesterday'"
       ],
       "correctIndex": 2
     },
     {
       "id": 12,
-      "question": "Identify the mistake: \"She will studies hard.\"",
-      "questionMl": "തെറ്റ് തിരിച്ചറിയുക: \"She will studies hard.\"",
+      "question": "Identify the mistake in: 'She will studies hard.'",
       "options": [
-        "A) hard",
-        "B) will",
-        "C) She",
-        "D) studies (should be 'study')"
+        "A) 'hard' should be 'hardly'",
+        "B) 'will' should be 'wills'",
+        "C) 'She' should be 'They'",
+        "D) 'studies' should be the base verb 'study'"
       ],
       "correctIndex": 3
     },
     {
       "id": 13,
-      "question": "Correct the sentence: \"He will to call you.\"",
-      "questionMl": "വാക്യം ശരിയാക്കുക: \"He will to call you.\"",
+      "question": "Correct the sentence: 'He will to call you.'",
       "options": [
         "A) He will call you.",
         "B) He will calling you.",
@@ -7404,8 +6792,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 14,
-      "question": "Correct the sentence: \"We will went there.\"",
-      "questionMl": "വാക്യം ശരിയാക്കുക: \"We will went there.\"",
+      "question": "Correct the sentence: 'We will went there.'",
       "options": [
         "A) We will going there.",
         "B) We will go there.",
@@ -7416,116 +6803,106 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "\"Trust me\" translates to:",
-      "questionMl": "\"Trust me\" എന്നതിന്റെ മലയാളം അർത്ഥം എന്താണ്?",
+      "question": "Which reassuring phrase asks someone to have confidence in your promise?",
       "options": [
-        "A) വിഷമിക്കണ്ട",
-        "B) ഞാൻ നോക്കിക്കൊള്ളാം",
-        "C) എന്നെ വിശ്വസിക്കൂ",
-        "D) നീ കാണും"
+        "A) Forget me.",
+        "B) Never mind.",
+        "C) Trust me.",
+        "D) Go away."
       ],
       "correctIndex": 2
     },
     {
       "id": 16,
-      "question": "\"You'll see\" translates to:",
-      "questionMl": "\"You'll see\" എന്നതിന്റെ മലയാളം അർത്ഥം എന്താണ്?",
+      "question": "Fix the error in 'I will helping you with the presentation.'",
       "options": [
-        "A) നീ നോക്കൂ",
-        "B) നീ പോകൂ",
-        "C) നീ ചെയ്യൂ",
-        "D) നീ കാണും"
+        "A) I will helps you with the presentation.",
+        "B) I will to help you with the presentation.",
+        "C) I will helped you with the presentation.",
+        "D) I will help you with the presentation."
       ],
       "correctIndex": 3
     },
     {
       "id": 17,
-      "question": "\"I'll take care of it\" means:",
-      "questionMl": "\"I'll take care of it\" എന്ന പ്രയോഗത്തിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "Which phrase means 'I will handle this responsibility for you'?",
       "options": [
-        "A) ഞാൻ അത് നോക്കിക്കൊള്ളാം",
-        "B) ഞാൻ അത് മറക്കും",
-        "C) അത് വിട്ടേക്കൂ",
-        "D) എനിക്ക് അറിയില്ല"
+        "A) I'll take care of it.",
+        "B) I will forgot it.",
+        "C) Leave me alone.",
+        "D) I won't do it."
       ],
       "correctIndex": 0
     },
     {
       "id": 18,
-      "question": "\"Leave it to me\" means:",
-      "questionMl": "\"Leave it to me\" എന്ന പ്രയോഗത്തിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "When someone worries about a difficult task and you want to handle it for them, what can you say?",
       "options": [
-        "A) അത് അവിടെ വെക്കൂ",
-        "B) അത് എന്നെ ഏൽപ്പിക്കൂ",
-        "C) അത് ചെയ്യണ്ട",
-        "D) ഞാൻ പോകുന്നു"
+        "A) Do it yourself.",
+        "B) Leave it to me.",
+        "C) I don't know.",
+        "D) Wait yesterday."
       ],
       "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "What is the Malayalam meaning of \"Promise\"?",
-      "questionMl": "\"Promise\" എന്ന വാക്കിന്റെ മലയാളം അർത്ഥം എന്താണ്?",
+      "question": "Which word means 'a firm assurance that you will definitely do something'?",
       "options": [
-        "A) ലക്ഷ്യം",
-        "B) പ്രവചനം",
-        "C) വാഗ്ദാനം",
-        "D) വിജയം"
+        "A) Mistake",
+        "B) Delay",
+        "C) Promise",
+        "D) Question"
       ],
       "correctIndex": 2
     },
     {
       "id": 20,
-      "question": "\"Predict\" means:",
-      "questionMl": "\"Predict\" എന്ന വാക്കിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "Which verb means 'to say what you think will happen in the future'?",
       "options": [
-        "A) പിന്തുണയ്ക്കുക",
-        "B) വിശ്വസിക്കുക",
-        "C) തീരുമാനിക്കുക",
-        "D) പ്രവചിക്കുക"
+        "A) Forget",
+        "B) Refuse",
+        "C) Cancel",
+        "D) Predict"
       ],
       "correctIndex": 3
     },
     {
       "id": 21,
-      "question": "\"Believe\" means:",
-      "questionMl": "\"Believe\" എന്ന വാക്കിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "Which verb completes the encouraging prediction: 'I _____ you will get the job!'?",
       "options": [
-        "A) വിശ്വസിക്കുക",
-        "B) മറക്കുക",
-        "C) സഹായിക്കുക",
-        "D) വിജയിക്കുക"
+        "A) believe",
+        "B) believes",
+        "C) believing",
+        "D) to believe"
       ],
       "correctIndex": 0
     },
     {
       "id": 22,
-      "question": "\"I won't give up\" translates to:",
-      "questionMl": "\"I won't give up\" എന്ന വാചകത്തിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "Complete the determined statement: 'English takes practice, so I _____ give up.'",
       "options": [
-        "A) ഞാൻ സഹായിക്കില്ല",
-        "B) ഞാൻ പിന്മാറില്ല",
-        "C) ഞാൻ വരാം",
-        "D) ഞാൻ വിളിക്കാം"
+        "A) am not",
+        "B) won't",
+        "C) doesn't",
+        "D) didn't to"
       ],
       "correctIndex": 1
     },
     {
       "id": 23,
-      "question": "\"They will support us\" translates to:",
-      "questionMl": "\"They will support us\" എന്നതിന്റെ മലയാളം അർത്ഥം എന്താണ്?",
+      "question": "Complete the supportive future sentence: 'Our team _____ support us during the presentation.'",
       "options": [
-        "A) അവർ നമ്മളെ വിളിക്കും",
-        "B) അവർ നമ്മളെ മറക്കും",
-        "C) അവർ നമ്മളെ പിന്തുണക്കും",
-        "D) അവർ നമ്മളെ സഹായിക്കില്ല"
+        "A) will to",
+        "B) wills",
+        "C) will",
+        "D) will supporting"
       ],
       "correctIndex": 2
     },
     {
       "id": 24,
-      "question": "I think you will __________.",
-      "questionMl": "നീ വിജയിക്കുമെന്ന് ഞാൻ കരുതുന്നു.",
+      "question": "Complete the prediction: 'I think you will _____.'",
       "options": [
         "A) success",
         "B) succeeding",
@@ -7536,20 +6913,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 25,
-      "question": "Which of the following is an instant decision?",
-      "questionMl": "പെട്ടെന്നുള്ള തീരുമാനം കാണിക്കുന്ന വാക്യം ഏതാണ്?",
+      "question": "Which sentence shows an instant decision made at the moment of speaking?",
       "options": [
         "A) I'm thirsty. I'll buy some water.",
-        "B) I am going to build a house next year.",
-        "C) I have lived here for five years.",
-        "D) I went to school yesterday."
+        "B) I have lived here for five years.",
+        "C) I went to school yesterday.",
+        "D) I was studying at 8 PM."
       ],
       "correctIndex": 0
     },
     {
       "id": 26,
-      "question": "He will __________ a doctor.",
-      "questionMl": "അവൻ ഒരു ഡോക്ടർ ആകും.",
+      "question": "He will _____ a doctor one day.",
       "options": [
         "A) became",
         "B) become",
@@ -7560,35 +6935,32 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "\"Everything will be fine\" means:",
-      "questionMl": "\"Everything will be fine\" എന്നതിന്റെ അർത്ഥം എന്താണ്?",
+      "question": "Complete the reassuring response: 'I'm worried about tomorrow's interview.' -> 'Don't worry. _____.'",
       "options": [
-        "A) എല്ലാം മോശമാകും",
-        "B) ഒന്നും ശരിയാകില്ല",
-        "C) എല്ലാം ശരിയാകും",
-        "D) ഞാൻ നോക്കാം"
+        "A) You failed yesterday.",
+        "B) Everything went bad.",
+        "C) Everything will be fine.",
+        "D) I won't help."
       ],
       "correctIndex": 2
     },
     {
       "id": 28,
-      "question": "How do you make a sincere promise to a friend who asked for help?",
-      "questionMl": "സുഹൃത്തിന് ഉറപ്പായ ഒരു വാക്ക് നൽകാൻ അനുയോജ്യമായ വാക്യം ഏതാണ്?",
+      "question": "How do you make a sincere promise to help a friend tomorrow?",
       "options": [
         "A) I promise I will helping you tomorrow.",
         "B) I promise I am will help you.",
         "C) I promise I will to help you.",
-        "D) I promise I will definitely help you with your project tomorrow."
+        "D) I promise I will help you with your project tomorrow."
       ],
       "correctIndex": 3
     },
     {
       "id": 29,
-      "question": "Fill in the blank with the correct negative future form: \"Don't worry, I _____ tell your secret to anyone.\"",
-      "questionMl": "വിഷമിക്കേണ്ട, ഞാൻ ഈ രഹസ്യം ആരോടും പറയില്ല എന്ന് ഉറപ്പ് നൽകാൻ:",
+      "question": "Fill in the blank: 'Don't worry, I _____ tell your secret to anyone.'",
       "options": [
         "A) won't",
-        "B) will",
+        "B) will to",
         "C) am not",
         "D) don't will"
       ],
@@ -7596,8 +6968,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 30,
-      "question": "Complete the prediction: \"Looking at the dark clouds in the sky, I think it _____ rain heavily this evening.\"",
-      "questionMl": "ആകാശത്തെ കാർമേഘങ്ങൾ കണ്ടിട്ട് ഇന്ന് വൈകുന്നേരം കനത്ത മഴ പെയ്യുമെന്ന് തോന്നുന്നു:",
+      "question": "Complete the weather prediction: 'Looking at those dark clouds, I think it _____ rain this evening.'",
       "options": [
         "A) is will",
         "B) will",
@@ -7610,11 +6981,10 @@ const QUIZ_BANK = {
   "22": [
     {
       "id": 1,
-      "question": "Choose the correct Future Continuous sentence:",
-      "questionMl": "ശരിയായ ഫ്യൂച്ചർ കണ്ടിന്യൂവസ് വാചകം തിരഞ്ഞെടുക്കുക:",
+      "question": "Choose the grammatically correct Future Continuous sentence:",
       "options": [
         "A) At this time tomorrow, I will study for my exam.",
-        "B) At this time tomorrow, I am studying for my exam.",
+        "B) At this time tomorrow, I will studying for my exam.",
         "C) At this time tomorrow, I will be studying for my exam.",
         "D) At this time tomorrow, I studied for my exam."
       ],
@@ -7622,20 +6992,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "What is the correct negative structure of the Future Continuous Tense?",
-      "questionMl": "ഫ്യൂച്ചർ കണ്ടിന്യൂവസ് ടെൻസിന്റെ ശരിയായ നെഗറ്റീവ് ഘടന ഏതാണ്?",
+      "question": "What is the negative structure of the Future Continuous Tense?",
       "options": [
-        "A) Subject + will be not + Verb+ing",
-        "B) Subject + not will be + Verb+ing",
-        "C) Subject + will be no + Verb+ing",
-        "D) Subject + will not (won't) + be + Verb+ing"
+        "A) Subject + will be not + Verb-ing",
+        "B) Subject + not will be + Verb-ing",
+        "C) Subject + will be no + Verb-ing",
+        "D) Subject + will not (won't) + be + Verb-ing"
       ],
       "correctIndex": 3
     },
     {
       "id": 3,
-      "question": "Complete the sentence: \"She _____ (not / attend) the meeting tomorrow afternoon.\"",
-      "questionMl": "വാചകം പൂർത്തിയാക്കുക: \"അവൾ നാളെ ഉച്ചയ്ക്ക് മീറ്റിംഗിൽ പങ്കെടുക്കുകയായിരിക്കില്ല.\"",
+      "question": "Complete the negative Future Continuous sentence: 'She _____ the meeting tomorrow afternoon.'",
       "options": [
         "A) won't be attending",
         "B) won't attending",
@@ -7646,8 +7014,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "Choose the correct question form: \"_____ you be traveling to Dubai next week?\"",
-      "questionMl": "ശരിയായ ചോദ്യരൂപം തിരഞ്ഞെടുക്കുക: \"നിങ്ങൾ അടുത്ത ആഴ്ച ദുബായിലേക്ക് യാത്ര ചെയ്യുകയായിരിക്കുമോ?\"",
+      "question": "Choose the correct helper to start the question: '_____ you be travelling to Dubai next week?'",
       "options": [
         "A) Do",
         "B) Will",
@@ -7658,20 +7025,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "Identify the INCORRECT sentence:",
-      "questionMl": "തെറ്റായ വാചകം കണ്ടെത്തുക:",
+      "question": "Identify the INCORRECT Future Continuous sentence:",
       "options": [
         "A) He will be working tomorrow morning.",
-        "B) They will be playing football.",
+        "B) They will be playing football tomorrow evening.",
         "C) I will studying tomorrow.",
-        "D) We will be going there."
+        "D) We will be going there next week."
       ],
       "correctIndex": 2
     },
     {
       "id": 6,
-      "question": "Correct the sentence: \"She will be study.\"",
-      "questionMl": "തെറ്റായ വാചകം തിരുത്തുക: \"She will be study.\"",
+      "question": "Correct the sentence: 'She will be study.'",
       "options": [
         "A) She will studying.",
         "B) She will be studies.",
@@ -7682,11 +7047,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "Fill in the blank: \"At this time tomorrow, we _____ to Delhi.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"നാളെ ഈ സമയത്ത് ഞങ്ങൾ ഡൽഹിയിലേക്ക് യാത്ര ചെയ്യുകയായിരിക്കും.\"",
+      "question": "Fill in the blank: 'At this time tomorrow, we _____ to Delhi.'",
       "options": [
         "A) will be flying",
-        "B) will fly",
+        "B) will fly be",
         "C) will flying",
         "D) are fly"
       ],
@@ -7694,8 +7058,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "Complete the WH-question: \"What _____ you be doing tomorrow morning?\"",
-      "questionMl": "WH-ചോദ്യം പൂർത്തിയാക്കുക: \"നാളെ രാവിലെ നിങ്ങൾ എന്ത് ചെയ്യുകയായിരിക്കും?\"",
+      "question": "Complete the WH-question: 'What _____ you be doing tomorrow morning?'",
       "options": [
         "A) do",
         "B) will",
@@ -7706,8 +7069,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "Choose the correct response to: \"Will you be studying tonight?\"",
-      "questionMl": "ഈ ചോദ്യത്തിന് ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക: \"നിങ്ങൾ ഇന്ന് രാത്രി പഠിക്കുകയായിരിക്കുമോ?\"",
+      "question": "Choose the correct short reply to 'Will you be studying tonight?'",
       "options": [
         "A) Yes, I am.",
         "B) Yes, I do.",
@@ -7718,8 +7080,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "Fill in the blank: \"Which project _____ she be working on?\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"അവൾ ഏത് പ്രോജക്റ്റിലാണ് ജോലി ചെയ്യുകയായിരിക്കുക?\"",
+      "question": "Fill in the blank: 'Which project _____ she be working on next week?'",
       "options": [
         "A) does",
         "B) is",
@@ -7730,32 +7091,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "Which English sentence matches: \"ഞങ്ങൾ അടുത്ത ആഴ്ച യാത്ര ചെയ്യുകയായിരിക്കും.\"?",
-      "questionMl": "\"ഞങ്ങൾ അടുത്ത ആഴ്ച യാത്ര ചെയ്യുകയായിരിക്കും\" എന്നതിന് അനുയോജ്യമായ ഇംഗ്ലീഷ് വാചകം ഏതാണ്?",
+      "question": "Choose the correct Future Continuous sentence for next week's journey:",
       "options": [
         "A) We will be travelling next week.",
-        "B) We travel next week.",
-        "C) We were travelling next week.",
-        "D) We have travelled next week."
+        "B) We will travelling next week.",
+        "C) We will be travel next week.",
+        "D) We are be travelling next week."
       ],
       "correctIndex": 0
     },
     {
       "id": 12,
-      "question": "Which power phrase is commonly used with the Future Continuous Tense?",
-      "questionMl": "ഫ്യൂച്ചർ കണ്ടിന്യൂവസ് ടെൻസിനൊപ്പം സാധാരണയായി ഉപയോഗിക്കുന്ന പവർ ഫ്രെയ്സ് ഏതാണ്?",
+      "question": "Complete the Future Continuous time opener: '_____ tomorrow, I'll be presenting our report.'",
       "options": [
-        "A) Since yesterday...",
-        "B) At this time tomorrow...",
-        "C) For two hours...",
-        "D) Last night..."
+        "A) Since yesterday",
+        "B) At this time",
+        "C) Two days ago",
+        "D) Last night"
       ],
       "correctIndex": 1
     },
     {
       "id": 13,
-      "question": "Complete the sentence: \"My father _____ to work at 8 AM tomorrow.\"",
-      "questionMl": "വാചകം പൂർത്തിയാക്കുക: \"എന്റെ അച്ഛൻ നാളെ രാവിലെ 8 മണിക്ക് ജോലിയിലേക്ക് ഡ്രൈവ് ചെയ്യുകയായിരിക്കും.\"",
+      "question": "Complete the sentence: 'My father _____ to work at 8 AM tomorrow.'",
       "options": [
         "A) will drive be",
         "B) will driving",
@@ -7766,8 +7124,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 14,
-      "question": "Choose the correct negative sentence:",
-      "questionMl": "ശരിയായ നെഗറ്റീവ് വാചകം തിരഞ്ഞെടുക്കുക:",
+      "question": "Choose the grammatically correct negative Future Continuous sentence:",
       "options": [
         "A) I won't working tomorrow.",
         "B) I will be not working tomorrow.",
@@ -7778,8 +7135,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "Fill in the blank: \"_____ car will you be driving?\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"നിങ്ങൾ ആരുടെ കാറാണ് ഓടിക്കുകയായിരിക്കുക?\"",
+      "question": "Fill in the blank to ask about ownership: '_____ car will you be driving tomorrow?'",
       "options": [
         "A) Whose",
         "B) Who",
@@ -7790,8 +7146,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "Fill in the blank: \"Where _____ they be staying during the vacation?\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"അവധിക്ക് അവർ എവിടെയാണ് താമസിക്കുകയായിരിക്കുക?\"",
+      "question": "Fill in the blank: 'Where _____ they be staying during the vacation?'",
       "options": [
         "A) are",
         "B) will",
@@ -7802,44 +7157,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "What is the correct structure for Yes/No questions in the Future Continuous Tense?",
-      "questionMl": "ഫ്യൂച്ചർ കണ്ടിന്യൂവസ് ടെൻസിലെ Yes/No ചോദ്യങ്ങളുടെ ശരിയായ ഘടന ഏതാണ്?",
+      "question": "What is the correct Yes/No question structure in the Future Continuous Tense?",
       "options": [
-        "A) Will + Subject + Verb+ing?",
-        "B) Be + Subject + will + Verb+ing?",
-        "C) Will + Subject + be + Verb+ing?",
-        "D) Subject + will + be + Verb+ing?"
+        "A) Will + Subject + Verb-ing?",
+        "B) Be + Subject + will + Verb-ing?",
+        "C) Will + Subject + be + Verb-ing?",
+        "D) Subject + will + be + Verb-ing?"
       ],
       "correctIndex": 2
     },
     {
       "id": 18,
-      "question": "Choose the correct option: \"This time next week, we _____ our success.\"",
-      "questionMl": "ശരിയായ ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക: \"അടുത്ത ആഴ്ച ഈ സമയത്ത് ഞങ്ങൾ ഞങ്ങളുടെ വിജയം ആഘോഷിക്കുകയായിരിക്കും.\"",
+      "question": "Choose the correct option: 'This time next week, we _____ our success.'",
       "options": [
         "A) will celebrating",
-        "B) celebrated",
-        "C) celebrate",
+        "B) will be celebrate",
+        "C) celebrating",
         "D) will be celebrating"
       ],
       "correctIndex": 3
     },
     {
       "id": 19,
-      "question": "Fill in the blank: \"Who _____ teaching tomorrow?\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"നാളെ ആരാണ് പഠിപ്പിക്കുകയായിരിക്കുക?\"",
+      "question": "Fill in the blank: 'Who _____ teaching the morning class tomorrow?'",
       "options": [
         "A) will be",
         "B) will",
         "C) is be",
-        "D) shall"
+        "D) was be"
       ],
       "correctIndex": 0
     },
     {
       "id": 20,
-      "question": "Complete the sentence: \"The students _____ English at this time tomorrow.\"",
-      "questionMl": "വാചകം പൂർത്തിയാക്കുക: \"വിദ്യാർത്ഥികൾ നാളെ ഈ സമയത്ത് ഇംഗ്ലീഷ് പഠിച്ചുകൊണ്ടിരിക്കുകയായിരിക്കും.\"",
+      "question": "Complete the sentence: 'The students _____ English at this time tomorrow.'",
       "options": [
         "A) will learn be",
         "B) will be learning",
@@ -7850,8 +7201,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 21,
-      "question": "Which vocabulary word means \"a plan of activities and times\"?",
-      "questionMl": "\"പ്രവർത്തനങ്ങളുടെയും സമയങ്ങളുടെയും പ്ലാൻ/ക്രമം\" എന്നതിനെ കുറിക്കുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which word means 'a planned timetable of meetings and activities'?",
       "options": [
         "A) Journey",
         "B) Vacation",
@@ -7862,32 +7212,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 22,
-      "question": "Choose the correct option: \"I won't be using my phone _____ class.\"",
-      "questionMl": "ശരിയായ ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക: \"ക്ലാസ് സമയത്ത് ഞാൻ ഫോൺ ഉപയോഗിക്കുകയായിരിക്കില്ല.\"",
+      "question": "Choose the correct preposition: 'I won't be using my phone _____ class tomorrow.'",
       "options": [
         "A) for",
         "B) since",
-        "C) until",
+        "C) ago",
         "D) during"
       ],
       "correctIndex": 3
     },
     {
       "id": 23,
-      "question": "Correct the error: \"They will be travel.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"They will be travel.\"",
+      "question": "Correct the error: 'They will be travel.'",
       "options": [
         "A) They will be travelling.",
         "B) They will travelling.",
-        "C) They travel.",
-        "D) They will be travelled."
+        "C) They will be travelled.",
+        "D) They are will travel."
       ],
       "correctIndex": 0
     },
     {
       "id": 24,
-      "question": "Complete the question: \"How _____ you be preparing for the presentation?\"",
-      "questionMl": "ചോദ്യം പൂർത്തിയാക്കുക: \"പ്രസന്റേഷനായി നിങ്ങൾ എങ്ങനെയാണ് തയ്യാറെടുക്കുകയായിരിക്കുക?\"",
+      "question": "Complete the question: 'How _____ you be preparing for the presentation tomorrow?'",
       "options": [
         "A) are",
         "B) will",
@@ -7898,8 +7245,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 25,
-      "question": "Fill in the blank: \"Whom _____ she be calling later?\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"അവൾ പിന്നീട് ആരെയാണ് വിളിക്കുകയായിരിക്കുക?\"",
+      "question": "Fill in the blank: 'Whom _____ she be calling later this evening?'",
       "options": [
         "A) is",
         "B) does",
@@ -7910,20 +7256,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "Which sentence describes a planned ongoing future action?",
-      "questionMl": "ഭാവിയിൽ നടക്കുന്ന ongoing പ്രവർത്തനത്തെ വിവരിക്കുന്ന വാചകം ഏതാണ്?",
+      "question": "Which sentence describes an action that will be in progress at a specific time tomorrow?",
       "options": [
         "A) I studied yesterday.",
         "B) I am a teacher.",
         "C) I have finished my homework.",
-        "D) I will be writing my exam tomorrow morning."
+        "D) I will be writing my exam at 10 AM tomorrow."
       ],
       "correctIndex": 3
     },
     {
       "id": 27,
-      "question": "Choose the correct short negative answer to: \"Will she be attending the meeting?\"",
-      "questionMl": "\"Will she be attending the meeting?\" എന്ന ചോദ്യത്തിന് ശരിയായ ചുരുങ്ങിയ നെഗറ്റീവ് ഉത്തരം ഏതാണ്?",
+      "question": "Choose the correct short negative reply to 'Will she be attending the meeting?'",
       "options": [
         "A) No, she won't.",
         "B) No, she doesn't.",
@@ -7934,8 +7278,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "Complete the sentence: \"My brother _____ joining us tomorrow.\"",
-      "questionMl": "വാചകം പൂർത്തിയാക്കുക: \"എന്റെ സഹോദരൻ നാളെ ഞങ്ങളോടൊപ്പം ചേരുകയായിരിക്കില്ല.\"",
+      "question": "Complete the negative sentence: 'My brother _____ joining us tomorrow.'",
       "options": [
         "A) won't",
         "B) won't be",
@@ -7946,20 +7289,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "Choose the correct translation for: \"നാളെ ഈ സമയത്ത് ഞാൻ പ്രസന്റേഷൻ തയ്യാറാക്കുകയായിരിക്കും.\"",
-      "questionMl": "\"നാളെ ഈ സമയത്ത് ഞാൻ പ്രസന്റേഷൻ തയ്യാറാക്കുകയായിരിക്കും\" എന്നതിന്റെ ശരിയായ പരിഭാഷ ഏതാണ്?",
+      "question": "Choose the grammatically correct sentence: 'At this time tomorrow, I _____ my slides for the conference.'",
       "options": [
-        "A) I prepared my presentation tomorrow at this time.",
-        "B) I prepare my presentation tomorrow.",
-        "C) I will be preparing my presentation at this time tomorrow.",
-        "D) I have prepared my presentation at this time tomorrow."
+        "A) will preparing",
+        "B) will be prepare",
+        "C) will be preparing",
+        "D) am be preparing"
       ],
       "correctIndex": 2
     },
     {
       "id": 30,
-      "question": "Fill in the blank: \"Why _____ you be working late tonight?\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"നിങ്ങൾ എന്തുകൊണ്ടാണ് ഇന്ന് രാത്രി വൈകി ജോലി ചെയ്യുകയായിരിക്കുക?\"",
+      "question": "Fill in the blank: 'Why _____ you be working late tomorrow night?'",
       "options": [
         "A) are",
         "B) do",
@@ -7972,32 +7313,29 @@ const QUIZ_BANK = {
   "23": [
     {
       "id": 1,
-      "question": "What is the correct structure for the Present Perfect Continuous Tense?",
-      "questionMl": "പ്രസന്റ് പെർഫെക്റ്റ് കണ്ടിന്യൂവസ് ടെൻസിന്റെ ശരിയായ ഘടന ഏതാണ്?",
+      "question": "What is the grammatical structure of the Present Perfect Continuous Tense?",
       "options": [
-        "A) Subject + have/has been + Verb+ing",
-        "B) Subject + has/have + Verb+ing",
-        "C) Subject + had been + Verb",
-        "D) Subject + is/are + Verb+ing"
+        "A) Subject + have/has been + Verb-ing",
+        "B) Subject + has/have + Verb-ing",
+        "C) Subject + had been + V1",
+        "D) Subject + is/are + Verb-ing"
       ],
       "correctIndex": 0
     },
     {
       "id": 2,
-      "question": "Choose the correct option: \"I _____ English for six months.\"",
-      "questionMl": "ശരിയായ ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക: \"ഞാൻ ആറുമാസമായി ഇംഗ്ലീഷ് പഠിച്ചുകൊണ്ടിരിക്കുകയാണ്.\"",
+      "question": "Choose the correct Present Perfect Continuous form: 'I _____ English for six months.'",
       "options": [
         "A) has been learning",
         "B) have been learning",
-        "C) am learning",
-        "D) was learning"
+        "C) have learning",
+        "D) has learning"
       ],
       "correctIndex": 1
     },
     {
       "id": 3,
-      "question": "Fill in the blank: \"She has been working here _____ 2023.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"അവൾ 2023 മുതൽ ഇവിടെ ജോലി ചെയ്യുകയാണ്.\"",
+      "question": "Fill in the blank: 'She has been working here _____ 2023.'",
       "options": [
         "A) for",
         "B) from",
@@ -8008,8 +7346,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "Fill in the blank: \"We have been waiting _____ an hour.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"ഞങ്ങൾ ഒരു മണിക്കൂറായി കാത്തിരിക്കുകയാണ്.\"",
+      "question": "Fill in the blank: 'We have been waiting _____ an hour.'",
       "options": [
         "A) since",
         "B) from",
@@ -8020,32 +7357,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "When do we use \"for\"?",
-      "questionMl": "\"for\" എപ്പോഴാണ് ഉപയോഗിക്കുന്നത്?",
+      "question": "When do we use 'for' in the Present Perfect Continuous Tense?",
       "options": [
-        "A) To show a duration of time",
-        "B) To show a starting point in time",
+        "A) To show a duration or length of time",
+        "B) To show an exact starting point",
         "C) To show a future event",
-        "D) To show a completed past action"
+        "D) To show a one-time past event"
       ],
       "correctIndex": 0
     },
     {
       "id": 6,
-      "question": "When do we use \"since\"?",
-      "questionMl": "\"since\" എപ്പോഴാണ് ഉപയോഗിക്കുന്നത്?",
+      "question": "When do we use 'since' in the Present Perfect Continuous Tense?",
       "options": [
         "A) To show a duration of time",
-        "B) To show a starting point in time",
-        "C) To show frequency",
-        "D) To show a general rule"
+        "B) To show the starting point in time when an action began",
+        "C) To show daily frequency",
+        "D) To ask about prices"
       ],
       "correctIndex": 1
     },
     {
       "id": 7,
-      "question": "Which time phrase requires \"since\"?",
-      "questionMl": "ഏത് സമയ സൂചകത്തിനാണ് \"since\" ആവശ്യമുള്ളത്?",
+      "question": "Which time phrase requires 'since' rather than 'for'?",
       "options": [
         "A) two hours",
         "B) three days",
@@ -8056,8 +7390,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "Which time phrase requires \"for\"?",
-      "questionMl": "ഏത് സമയ സൂചകത്തിനാണ് \"for\" ആവശ്യമുള്ളത്?",
+      "question": "Which time phrase requires 'for' rather than 'since'?",
       "options": [
         "A) 8 AM",
         "B) January",
@@ -8068,8 +7401,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "Choose the correct negative form: \"She _____ coming to class regularly.\"",
-      "questionMl": "ശരിയായ നെഗറ്റീവ് രൂപം തിരഞ്ഞെടുക്കുക: \"അവൾ സ്ഥിരമായി ക്ലാസിൽ വരുന്നില്ല.\"",
+      "question": "Choose the correct negative form: 'She _____ coming to class regularly.'",
       "options": [
         "A) hasn't been",
         "B) haven't been",
@@ -8080,8 +7412,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "Complete the question: \"_____ you been learning English for long?\"",
-      "questionMl": "ചോദ്യം പൂർത്തിയാക്കുക: \"നിങ്ങൾ വളരെക്കാലമായി ഇംഗ്ലീഷ് പഠിക്കുകയാണോ?\"",
+      "question": "Complete the question: '_____ you been learning English for long?'",
       "options": [
         "A) Has",
         "B) Have",
@@ -8092,8 +7423,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "Choose the correct short answer: \"Has she been working here since January?\" → \"Yes, ____.\"",
-      "questionMl": "ശരിയായ ചുരുങ്ങിയ ഉത്തരം തിരഞ്ഞെടുക്കുക: \"അവൾ ജനുവരി മുതൽ ഇവിടെ ജോലി ചെയ്യുകയാണോ?\"",
+      "question": "Choose the correct short answer: 'Has she been working here since January?' -> 'Yes, _____.'",
       "options": [
         "A) she is",
         "B) she does",
@@ -8104,10 +7434,9 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "Identify the INCORRECT sentence:",
-      "questionMl": "തെറ്റായ വാചകം കണ്ടെത്തുക:",
+      "question": "Identify the INCORRECT Present Perfect Continuous sentence:",
       "options": [
-        "A) I have been learning English.",
+        "A) I have been learning English for six months.",
         "B) She has been working here since Monday.",
         "C) We have been waiting for an hour.",
         "D) I have been studying since two years."
@@ -8116,20 +7445,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "Correct the sentence: \"He has been living for 2022.\"",
-      "questionMl": "വാചകം തിരുത്തുക: \"He has been living for 2022.\"",
+      "question": "Correct the sentence: 'He has been living for 2022.'",
       "options": [
         "A) He has been living since 2022.",
         "B) He lives for 2022.",
         "C) He has living since 2022.",
-        "D) He is living for 2022."
+        "D) He has been live since 2022."
       ],
       "correctIndex": 0
     },
     {
       "id": 14,
-      "question": "Complete the question: \"What _____ you been doing since morning?\"",
-      "questionMl": "ചോദ്യം പൂർത്തിയാക്കുക: \"രാവിലെ മുതൽ നിങ്ങൾ എന്താണ് ചെയ്യുന്നത്?\"",
+      "question": "Complete the question: 'What _____ you been doing since morning?'",
       "options": [
         "A) has",
         "B) have",
@@ -8140,8 +7467,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "Fill in the blank: \"Since when _____ she been working here?\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"എപ്പോൾ മുതലാണ് അവൾ ഇവിടെ ജോലി ചെയ്യുന്നത്?\"",
+      "question": "Fill in the blank: 'Since when _____ she been working here?'",
       "options": [
         "A) have",
         "B) is",
@@ -8152,8 +7478,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "Fill in the blank: \"Which project _____ he been handling?\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"അവൻ ഏത് പ്രോജക്റ്റാണ് കൈകാര്യം ചെയ്യുന്നത്?\"",
+      "question": "Fill in the blank: 'Which project _____ he been handling?'",
       "options": [
         "A) have",
         "B) is",
@@ -8164,8 +7489,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "Choose the correct sentence:",
-      "questionMl": "ശരിയായ വാചകം തിരഞ്ഞെടുക്കുക:",
+      "question": "Choose the grammatically correct Present Perfect Continuous sentence:",
       "options": [
         "A) I have been learning English for six months.",
         "B) I have been learn English for six months.",
@@ -8176,8 +7500,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "Fill in the blank: \"He _____ reading this book since Monday.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"അവൻ തിങ്കളാഴ്ച മുതൽ ഈ പുസ്തകം വായിച്ചുകൊണ്ടിരിക്കുകയാണ്.\"",
+      "question": "Fill in the blank: 'He _____ reading this book since Monday.'",
       "options": [
         "A) have been",
         "B) has been",
@@ -8188,8 +7511,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 19,
-      "question": "Choose the correct option: \"My English has been _____ day by day.\"",
-      "questionMl": "ശരിയായ ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക: \"എന്റെ ഇംഗ്ലീഷ് ഓരോ ദിവസവും മെച്ചപ്പെട്ടുകൊണ്ടിരിക്കുകയാണ്.\"",
+      "question": "Choose the correct verb form: 'My English has been _____ day by day.'",
       "options": [
         "A) improve",
         "B) improved",
@@ -8200,32 +7522,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 20,
-      "question": "Fill in the blank: \"_____ laptop has she been using?\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"അവൾ ആരുടെ ലാപ്ടോപ്പാണ് ഉപയോഗിക്കുന്നത്?\"",
+      "question": "Fill in the blank: '_____ laptop has she been using this week?'",
       "options": [
         "A) Who",
         "B) Whom",
-        "C) Which",
+        "C) Where",
         "D) Whose"
       ],
       "correctIndex": 3
     },
     {
       "id": 21,
-      "question": "Select the correct translation for: \"ഞങ്ങൾ കഴിഞ്ഞ മാസം മുതൽ പരീക്ഷയ്ക്ക് തയ്യാറെടുക്കുകയാണ്.\"",
-      "questionMl": "\"ഞങ്ങൾ കഴിഞ്ഞ മാസം മുതൽ പരീക്ഷയ്ക്ക് തയ്യാറെടുക്കുകയാണ്\" എന്നതിന്റെ ശരിയായ ഇംഗ്ലീഷ് വാചകം ഏതാണ്?",
+      "question": "Complete the sentence: 'We _____ for the exam since last month.'",
       "options": [
-        "A) We have been preparing for the exam since last month.",
-        "B) We prepared for the exam last month.",
-        "C) We are preparing for the exam for last month.",
-        "D) We will be preparing for the exam since last month."
+        "A) have been preparing",
+        "B) has been preparing",
+        "C) have prepare",
+        "D) are prepare"
       ],
       "correctIndex": 0
     },
     {
       "id": 22,
-      "question": "Fill in the blank: \"They _____ living in Kochi for five years.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"അവർ അഞ്ച് വർഷമായി കൊച്ചിയിൽ താമസിക്കുകയാണ്.\"",
+      "question": "Fill in the blank: 'They _____ living in Kochi for five years.'",
       "options": [
         "A) has been",
         "B) have been",
@@ -8236,8 +7555,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 23,
-      "question": "Choose the correct negative sentence: \"I _____ sleeping well recently.\"",
-      "questionMl": "ശരിയായ നെഗറ്റീവ് വാചകം തിരഞ്ഞെടുക്കുക: \"ഞാൻ അടുത്തിടെ നന്നായി ഉറങ്ങുന്നില്ല.\"",
+      "question": "Choose the correct negative form: 'I _____ sleeping well recently.'",
       "options": [
         "A) hasn't been",
         "B) not have been",
@@ -8248,8 +7566,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "Choose the correct question word filler: \"Why _____ you been working late?\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"നിങ്ങൾ എന്തുകൊണ്ടാണ് വൈകി ജോലി ചെയ്യുന്നത്?\"",
+      "question": "Complete the WH-question: 'Why _____ you been working late every night?'",
       "options": [
         "A) has",
         "B) are",
@@ -8260,20 +7577,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 25,
-      "question": "Select the correct vocabulary word meaning \"doing something regularly and steadily\":",
-      "questionMl": "\"ഒരു കാര്യം കൃത്യമായും സ്ഥിരമായും ചെയ്യുക\" എന്നതിനെ കുറിക്കുന്ന പദം ഏതാണ്?",
+      "question": "Which word means 'continuing to practice regularly and steadily without stopping'?",
       "options": [
         "A) Consistency",
-        "B) Journey",
-        "C) Routine",
-        "D) Experience"
+        "B) Accident",
+        "C) Complaint",
+        "D) Silence"
       ],
       "correctIndex": 0
     },
     {
       "id": 26,
-      "question": "Correct the mistake: \"We have been waited for an hour.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"We have been waited for an hour.\"",
+      "question": "Correct the mistake: 'We have been waited for an hour.'",
       "options": [
         "A) We have waiting for an hour.",
         "B) We have been waiting for an hour.",
@@ -8284,8 +7599,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "Fill in the blank: \"How _____ you been preparing for the interview?\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"ഇന്റർവ്യൂവിനായി നിങ്ങൾ എങ്ങനെയാണ് തയ്യാറെടുക്കുന്നത്?\"",
+      "question": "Fill in the blank: 'How _____ you been preparing for the interview?'",
       "options": [
         "A) has",
         "B) do",
@@ -8296,8 +7610,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "Choose the correct preposition: \"I have been working _____ my goals.\"",
-      "questionMl": "ശരിയായ പ്രിപ്പോസിഷൻ തിരഞ്ഞെടുക്കുക: \"ഞാൻ എന്റെ ലക്ഷ്യങ്ങൾക്കായി പ്രവർത്തിച്ചുകൊണ്ടിരിക്കുകയാണ്.\"",
+      "question": "Choose the correct preposition: 'I have been working _____ my goals.'",
       "options": [
         "A) since",
         "B) into",
@@ -8308,8 +7621,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "Fill in the blank: \"She hasn't been _____ my calls.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"അവൾ എന്റെ കോളുകൾക്ക് മറുപടി നൽകുന്നില്ല.\"",
+      "question": "Fill in the blank: 'She hasn't been _____ my calls.'",
       "options": [
         "A) answering",
         "B) answer",
@@ -8320,8 +7632,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 30,
-      "question": "Complete the sentence: \"She has been practicing yoga every morning _____ three years.\"",
-      "questionMl": "ഒരു നിശ്ചിത കാലയളവിനെ (three years) സൂചിപ്പിക്കാൻ 'for' ഉപയോഗിക്കുക:",
+      "question": "Complete the sentence: 'She has been practising yoga every morning _____ three years.'",
       "options": [
         "A) since",
         "B) for",
@@ -8334,8 +7645,7 @@ const QUIZ_BANK = {
   "24": [
     {
       "id": 1,
-      "question": "Which is the most polite way to ask a shopkeeper to show an item?",
-      "questionMl": "ഒരു കടക്കാരനോട് ഒരു സാധനം കാണിക്കാൻ ആവശ്യപ്പെടാനുള്ള ഏറ്റവും മര്യാദയുള്ള മാർഗം ഏതാണ്?",
+      "question": "Which is the most polite way to ask a shopkeeper to show you a shirt?",
       "options": [
         "A) Give me this shirt.",
         "B) Show shirt now.",
@@ -8347,7 +7657,6 @@ const QUIZ_BANK = {
     {
       "id": 2,
       "question": "How should you politely ask for the price of an item?",
-      "questionMl": "ഒരു സാധനത്തിന്റെ വില മര്യാദയോടെ എങ്ങനെ ചോദിക്കാം?",
       "options": [
         "A) What price?",
         "B) Give price list.",
@@ -8358,20 +7667,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 3,
-      "question": "If an item costs too much money, what can you say?",
-      "questionMl": "ഒരു സാധനത്തിന് വളരെ ഉയർന്ന വിലയാണെങ്കിൽ നിങ്ങൾക്ക് എന്താണ് പറയാൻ സാധിക്കുക?",
+      "question": "If an item costs more than your budget, what natural sentence can you say?",
       "options": [
         "A) This is too expensive.",
-        "B) This is cheap.",
-        "C) This is low price.",
+        "B) Price bad.",
+        "C) Low price give.",
         "D) Give free."
       ],
       "correctIndex": 0
     },
     {
       "id": 4,
-      "question": "How do you politely request a lower price?",
-      "questionMl": "വില കുറച്ചു തരാൻ മര്യാദയോടെ എങ്ങനെ ആവശ്യപ്പെടാം?",
+      "question": "How do you politely ask for a price reduction in a store?",
       "options": [
         "A) I want discount.",
         "B) Can you give me a discount?",
@@ -8382,11 +7689,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "What do you say when you want to test if clothes fit you?",
-      "questionMl": "വസ്ത്രങ്ങൾ ധരിച്ചു നോക്കാമോ എന്ന് എങ്ങനെ ചോദിക്കാം?",
+      "question": "What do you say when you want to test if clothes fit you in the fitting room?",
       "options": [
         "A) Can I wear this home?",
-        "B) Can I test this?",
+        "B) Can I test this size?",
         "C) Can I try this on?",
         "D) Can I dress it?"
       ],
@@ -8394,8 +7700,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "Which sentence is used to state what you are searching for in a store?",
-      "questionMl": "നിങ്ങൾ കടയിൽ എന്താണ് അന്വേഷിക്കുന്നത് എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Which sentence naturally states what you are searching for in a store?",
       "options": [
         "A) I look sports shoes.",
         "B) I searching sports shoes.",
@@ -8406,8 +7711,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "How do you politely ask for a payment receipt?",
-      "questionMl": "പേയ്മെന്റ് ബിൽ മര്യാദയോടെ എങ്ങനെ ചോദിച്ചു വാങ്ങാം?",
+      "question": "How do you politely ask for proof of payment at checkout?",
       "options": [
         "A) Could I have the receipt, please?",
         "B) I need bill.",
@@ -8418,8 +7722,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "What is the person who works at the checkout counter called?",
-      "questionMl": "ക്യാഷ് കൗണ്ടറിൽ ജോലി ചെയ്യുന്ന വ്യക്തിയെ എന്ത് വിളിക്കുന്നു?",
+      "question": "What is the staff member who handles payments at the checkout counter called?",
       "options": [
         "A) Customer",
         "B) Cashier",
@@ -8430,11 +7733,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "If you want a different color, how do you ask?",
-      "questionMl": "മറ്റൊരു നിറത്തിൽ ഉണ്ടോ എന്ന് എങ്ങനെ ചോദിക്കാം?",
+      "question": "If you want to ask about another colour option, what is the natural question?",
       "options": [
-        "A) Give black color.",
-        "B) Is black color existing?",
+        "A) Give black colour.",
+        "B) Is black colour existing?",
         "C) Do you have this in black?",
         "D) Why not black?"
       ],
@@ -8442,8 +7744,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "Correct the mistake: \"Pack this.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"Pack this.\"",
+      "question": "Which polite request should replace the abrupt demand 'Pack this.'?",
       "options": [
         "A) Packing this.",
         "B) Pack this quickly.",
@@ -8454,8 +7755,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "Which word refers to a company's unique product name or mark?",
-      "questionMl": "ഒരു കമ്പനിയുടെ ഉൽപ്പന്ന നാമത്തെയോ അടയാളത്തെയോ കുറിക്കുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which word refers to a company's product name or label?",
       "options": [
         "A) Brand",
         "B) Discount",
@@ -8466,20 +7766,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "What does \"UPI\" refer to in shopping contexts?",
-      "questionMl": "ഷോപ്പിംഗിൽ \"UPI\" എന്നത് എന്തിനെ സൂചിപ്പിക്കുന്നു?",
+      "question": "What is 'UPI' in everyday shopping conversations?",
       "options": [
-        "A) A clothing brand",
+        "A) A clothing size",
         "B) A digital payment method",
-        "C) A store location",
-        "D) A type of discount"
+        "C) A store shelf",
+        "D) A return policy"
       ],
       "correctIndex": 1
     },
     {
       "id": 13,
-      "question": "If you want a bigger size in clothing, what do you ask?",
-      "questionMl": "വലിയ സൈസ് ഉണ്ടോ എന്ന് എങ്ങനെ ചോദിക്കാം?",
+      "question": "If a shirt is too tight, how do you ask politely for a bigger size?",
       "options": [
         "A) Give big size.",
         "B) Make it larger.",
@@ -8490,8 +7788,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 14,
-      "question": "Which phrase expresses that you have decided to buy an item?",
-      "questionMl": "ഒരു സാധനം വാങ്ങാൻ നിങ്ങൾ തീരുമാനിച്ചു എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Which phrase shows you have decided to buy an item right now?",
       "options": [
         "A) I'm looking for this.",
         "B) I leave this one.",
@@ -8502,8 +7799,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "What is the balance money returned after paying with a larger currency note called?",
-      "questionMl": "വലിയ നോട്ട് നൽകിയ ശേഷം തിരികെ ലഭിക്കുന്ന ബാക്കി പണത്തെ എന്ത് വിളിക്കുന്നു?",
+      "question": "What is the extra money returned to you when you pay with a larger note called?",
       "options": [
         "A) Change",
         "B) Bill",
@@ -8514,20 +7810,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "If an item is damaged, what store policy allows you to replace it?",
-      "questionMl": "ഒരു സാധനം കേടാണെങ്കിൽ അത് മാറ്റി വാങ്ങാൻ സഹായിക്കുന്ന കടയുടെ പോളിസി ഏതാണ്?",
+      "question": "If an item is damaged, which store service lets you swap it or get your money back?",
       "options": [
-        "A) Price tag policy",
-        "B) Return / Exchange policy",
-        "C) Cashier policy",
-        "D) Brand policy"
+        "A) Price tag",
+        "B) Return / Exchange",
+        "C) Cashier counter",
+        "D) Brand label"
       ],
       "correctIndex": 1
     },
     {
       "id": 17,
-      "question": "Identify the correct sentence for asking about card payment:",
-      "questionMl": "കാർഡ് ഉപയോഗിച്ച് പണം നൽകുന്നതിനെക്കുറിച്ച് ചോദിക്കുന്ന ശരിയായ വാചകം ഏതാണ്?",
+      "question": "Choose the grammatically correct question to ask about paying by card:",
       "options": [
         "A) Am I pay card?",
         "B) Do I giving card?",
@@ -8538,8 +7832,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "Select the correct vocabulary word for a document showing proof of purchase:",
-      "questionMl": "സാധനം വാങ്ങിയതിന്റെ തെളിവായി ലഭിക്കുന്ന രേഖയെ എന്ത് വിളിക്കുന്നു?",
+      "question": "Which word means the printed paper showing what you bought and paid for?",
       "options": [
         "A) Wallet",
         "B) Counter",
@@ -8550,8 +7843,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 19,
-      "question": "Which phrase is a standard polite closing when leaving a shop?",
-      "questionMl": "കടയിൽ നിന്ന് ഇറങ്ങുമ്പോൾ പറയുന്ന മര്യാദയുള്ള വാചകം ഏതാണ്?",
+      "question": "Which friendly closing phrase is polite when leaving a store?",
       "options": [
         "A) Have a nice day.",
         "B) Give me more.",
@@ -8562,8 +7854,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 20,
-      "question": "Complete the conversation:",
-      "questionMl": "സംഭാഷണം പൂർത്തിയാക്കുക:",
+      "question": "Complete the shopping dialogue: Shopkeeper: 'How can I help you?' Customer: '_____ a formal blue shirt.'",
       "options": [
         "A) I looking",
         "B) I'm looking for",
@@ -8574,8 +7865,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 21,
-      "question": "Choose the correct spelling and usage: \"Could you please give me a _____ on this item?\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"ഡിസ്കൗണ്ട്\" എന്നതിന്റെ ശരിയായ സ്പെല്ലിംഗ് ഏതാണ്?",
+      "question": "Choose the correctly spelled word: 'Could you please give me a _____ on this item?'",
       "options": [
         "A) disscount",
         "B) descount",
@@ -8586,8 +7876,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 22,
-      "question": "Which shop would you visit to buy medicines?",
-      "questionMl": "മരുന്നുകൾ വാങ്ങാൻ ഏത് കടയിലാണ് പോകേണ്ടത്?",
+      "question": "Which store do you visit to buy medicines?",
       "options": [
         "A) Footwear shop",
         "B) Bookstore",
@@ -8598,32 +7887,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 23,
-      "question": "What does \"quality\" refer to?",
-      "questionMl": "\"Quality\" (ഗുണനിലവാരം) എന്നത് എന്തിനെയാണ് സൂചിപ്പിക്കുന്നത്?",
+      "question": "What does 'quality' mean when comparing two products?",
       "options": [
-        "A) How good or well-made something is",
-        "B) How much something costs",
-        "C) The size of the shop",
-        "D) The color of the item"
+        "A) How good or well-made the product is",
+        "B) How far the shop is",
+        "C) Which counter is open",
+        "D) When the shop closes"
       ],
       "correctIndex": 0
     },
     {
       "id": 24,
-      "question": "Choose the best response when the shopkeeper asks: \"What size do you need?\"",
-      "questionMl": "\"What size do you need?\" എന്ന ചോദ്യത്തിന് ഏറ്റവും അനുയോജ്യമായ ഉത്തരം ഏതാണ്?",
+      "question": "Choose the best response when a shopkeeper asks, 'What size do you need?'",
       "options": [
         "A) Yes, I do.",
         "B) Medium, please.",
-        "C) ₹1,250.",
+        "C) Five hundred rupees.",
         "D) By card."
       ],
       "correctIndex": 1
     },
     {
       "id": 25,
-      "question": "Correct the mistake: \"What price?\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"What price?\"",
+      "question": "Which question politely and naturally asks the price instead of 'What price?'",
       "options": [
         "A) How price is?",
         "B) Which price this?",
@@ -8634,8 +7920,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "Fill in the blank: \"That's _____. I'll take it.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"അത് വളരെ അനുയോജ്യമാണ്. ഞാൻ ഇതെടുത്തോളാം.\"",
+      "question": "Fill in the blank: 'It fits well and looks _____. I'll take it.'",
       "options": [
         "A) expensive",
         "B) wrong",
@@ -8646,20 +7931,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "When a shop offers 10% off the original price, what is it called?",
-      "questionMl": "വിലയിൽ നിന്ന് 10% കുറവ് നൽകുമ്പോൾ അതിനെ എന്ത് വിളിക്കുന്നു?",
+      "question": "When a store reduces the original price by 10%, what is that reduction called?",
       "options": [
-        "A) A discount / offer",
+        "A) A discount",
         "B) A price hike",
-        "C) A bill",
+        "C) A receipt",
         "D) An exchange"
       ],
       "correctIndex": 0
     },
     {
       "id": 28,
-      "question": "Which tense is used in: \"I'm looking for sports shoes\"?",
-      "questionMl": "\"I'm looking for sports shoes\" എന്ന വാചകത്തിൽ ഉപയോഗിച്ചിരിക്കുന്ന ടെൻസ് ഏതാണ്?",
+      "question": "Which tense is used in 'I'm looking for sports shoes'?",
       "options": [
         "A) Simple Present",
         "B) Present Continuous",
@@ -8670,25 +7953,23 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "Which tense is used in: \"I bought this shirt yesterday\"?",
-      "questionMl": "\"I bought this shirt yesterday\" എന്ന വാചകത്തിൽ ഉപയോഗിച്ചിരിക്കുന്ന ടെൻസ് ഏതാണ്?",
+      "question": "Which tense is used in 'Do you have this in black?'",
       "options": [
         "A) Present Perfect",
         "B) Future Continuous",
-        "C) Simple Past",
-        "D) Simple Present"
+        "C) Simple Present",
+        "D) Past Continuous"
       ],
       "correctIndex": 2
     },
     {
       "id": 30,
-      "question": "What is the definition of a \"customer\"?",
-      "questionMl": "\"Customer\" (ഉപഭോക്താവ്) എന്നാൽ ആര്?",
+      "question": "What do you call a person who buys goods or services in a shop?",
       "options": [
-        "A) The person selling goods",
-        "B) The store owner",
-        "C) The security guard",
-        "D) The person buying goods or services"
+        "A) Cashier",
+        "B) Waiter",
+        "C) Security guard",
+        "D) Customer"
       ],
       "correctIndex": 3
     }
@@ -8697,7 +7978,6 @@ const QUIZ_BANK = {
     {
       "id": 1,
       "question": "How do you politely ask for the food menu at a restaurant?",
-      "questionMl": "ഒരു റെസ്റ്റോറന്റിൽ ഭക്ഷണം തിരഞ്ഞെടുക്കാനുള്ള മെനു മര്യാദയോടെ എങ്ങനെ ചോദിക്കാം?",
       "options": [
         "A) Could I see the menu, please?",
         "B) Give menu.",
@@ -8708,11 +7988,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "What is the polite way to order a dish like chicken biryani?",
-      "questionMl": "ചിക്കൻ ബിരിയാണി ഓർഡർ ചെയ്യാനുള്ള മര്യാദയുള്ള രീതി ഏതാണ്?",
+      "question": "What is a polite way to order a main dish at a restaurant?",
       "options": [
         "A) Give me biryani.",
-        "B) I'd like to have chicken biryani, please.",
+        "B) I'd like chicken biryani, please.",
         "C) Bring biryani fast.",
         "D) Biryani send to table."
       ],
@@ -8720,8 +7999,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 3,
-      "question": "How do you ask the waiter for a food recommendation?",
-      "questionMl": "റെസ്റ്റോറന്റിലെ വെയ്റ്ററോട് നല്ല വിഭവം നിർദ്ദേശിക്കാൻ എങ്ങനെ ചോദിക്കാം?",
+      "question": "How do you ask a waiter which dish they suggest?",
       "options": [
         "A) What is food?",
         "B) Tell me what to eat.",
@@ -8732,8 +8010,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "How do you politely ask to reduce the spice level in a dish?",
-      "questionMl": "ഒരു വിഭവത്തിൽ എരിവ് കുറയ്ക്കാൻ എങ്ങനെ മര്യാദയോടെ ആവശ്യപ്പെടാം?",
+      "question": "How do you politely ask the kitchen to reduce the chilli level in a dish?",
       "options": [
         "A) Too spicy.",
         "B) Don't put chilli.",
@@ -8744,8 +8021,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "How do you politely ask for drinking water?",
-      "questionMl": "കുടിവെള്ളം മര്യാദയോടെ എങ്ങനെ ചോദിച്ചു വാങ്ങാം?",
+      "question": "How do you politely ask a waiter for drinking water?",
       "options": [
         "A) Could I have some water, please?",
         "B) Bring water.",
@@ -8756,8 +8032,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "How do you politely request the final bill after eating?",
-      "questionMl": "ഭക്ഷണശേഷം ബിൽ തരാൻ മര്യാദയോടെ എങ്ങനെ ആവശ്യപ്പെടാം?",
+      "question": "How do you politely request the bill after finishing your meal?",
       "options": [
         "A) Bill.",
         "B) Could you bring the bill, please?",
@@ -8768,32 +8043,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "What is a \"starter\" in a restaurant menu?",
-      "questionMl": "റെസ്റ്റോറന്റ് മെനുവിലെ \"starter\" എന്നാൽ എന്ത്?",
+      "question": "What is a 'starter' on a restaurant menu?",
       "options": [
         "A) The final sweet item",
         "B) A hot drink after dinner",
-        "C) A small dish served before the main meal",
+        "C) A small dish served before the main course",
         "D) The bill received at the end"
       ],
       "correctIndex": 2
     },
     {
       "id": 8,
-      "question": "Which word refers to drinks like coffee, tea, or juice?",
-      "questionMl": "കാപ്പി, ചായ, ജ്യൂസ് പോലുള്ള പാനീയങ്ങളെ കുറിക്കുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which menu category includes drinks such as coffee, tea, and fresh juice?",
       "options": [
         "A) Dessert",
         "B) Main course",
         "C) Starter",
-        "D) Beverage"
+        "D) Beverages"
       ],
       "correctIndex": 3
     },
     {
       "id": 9,
-      "question": "What is the sweet item eaten at the end of a meal called?",
-      "questionMl": "ഭക്ഷണശേഷം കഴിക്കുന്ന മധുരപലഹാരത്തെ എന്ത് വിളിക്കുന്നു?",
+      "question": "What is the sweet dish eaten at the end of a meal called?",
       "options": [
         "A) Dessert",
         "B) Starter",
@@ -8804,44 +8076,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "How do you ask if a dish contains no meat or fish?",
-      "questionMl": "ഒരു വിഭവം വെജിറ്റേറിയനാണോ എന്ന് എങ്ങനെ ചോദിക്കാം?",
+      "question": "How do you check politely if a dish contains meat?",
       "options": [
         "A) Food no meat?",
         "B) Is this dish vegetarian?",
         "C) Vegetable inside?",
-        "D) Is this meat free?"
+        "D) Meat inside no?"
       ],
       "correctIndex": 1
     },
     {
       "id": 11,
-      "question": "What is the person who serves food in a restaurant called?",
-      "questionMl": "റെസ്റ്റോറന്റിൽ ഭക്ഷണം വിളമ്പുന്ന വ്യക്തിയെ എന്ത് വിളിക്കുന്നു?",
+      "question": "What is the staff member who serves food at your table called?",
       "options": [
         "A) Customer",
-        "B) Manager",
+        "B) Cashier",
         "C) Waiter",
-        "D) Chef"
+        "D) Driver"
       ],
       "correctIndex": 2
     },
     {
       "id": 12,
-      "question": "Correct the mistake: \"Give me biryani.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"Give me biryani.\"",
+      "question": "Which polite sentence should replace the blunt demand 'Give me biryani.'?",
       "options": [
         "A) Biryani bring to me.",
         "B) Biryani give fast.",
-        "C) Give biryani please.",
+        "C) Give biryani now.",
         "D) I'd like a chicken biryani, please."
       ],
       "correctIndex": 3
     },
     {
       "id": 13,
-      "question": "Correct the mistake: \"Bring water.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"Bring water.\"",
+      "question": "Which polite request should replace the blunt order 'Bring water.'?",
       "options": [
         "A) Could I have some water, please?",
         "B) Bring water quick.",
@@ -8852,20 +8120,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 14,
-      "question": "Correct the mistake: \"I want coffee.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"I want coffee.\"",
+      "question": "Which polite phrasing should replace 'I want coffee.' at a cafe?",
       "options": [
-        "A) I want coffee now.",
-        "B) I'd like a cup of coffee.",
-        "C) Coffee give me.",
-        "D) Coffee want."
+        "A) Coffee give me.",
+        "B) I'd like a cup of coffee, please.",
+        "C) Coffee want now.",
+        "D) Bring coffee quick."
       ],
       "correctIndex": 1
     },
     {
       "id": 15,
-      "question": "What compliment can you give when the food is very tasty?",
-      "questionMl": "ഭക്ഷണം വളരെ രുചികരമായിരുന്നു എന്ന് പറയാൻ ഉപയോഗിക്കുന്ന വാചകം ഏതാണ്?",
+      "question": "How do you warmly compliment the restaurant when the meal was very tasty?",
       "options": [
         "A) Food is finished.",
         "B) No bad food.",
@@ -8876,8 +8142,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "How do you ask to pay using a debit or credit card?",
-      "questionMl": "കാർഡ് ഉപയോഗിച്ച് പണം നൽകാൻ സാധിക്കുമോ എന്ന് എങ്ങനെ ചോദിക്കാം?",
+      "question": "How do you ask politely about paying with a debit or credit card at a restaurant?",
       "options": [
         "A) Is card okaying?",
         "B) Giving card for payment?",
@@ -8888,32 +8153,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "What power phrase is used to state your food order politely?",
-      "questionMl": "ഭക്ഷണം ഓർഡർ ചെയ്യാൻ ഉപയോഗിക്കുന്ന പവർ ഫ്രെയ്സ് ഏതാണ്?",
+      "question": "Complete the polite order: '_____ have the grilled chicken and fresh lime juice, please.'",
       "options": [
-        "A) I'd like to...",
-        "B) I must to...",
-        "C) You give me...",
-        "D) Bring me..."
+        "A) I'll",
+        "B) I must to",
+        "C) Give me",
+        "D) Bring"
       ],
       "correctIndex": 0
     },
     {
       "id": 18,
-      "question": "What does \"reservation\" mean in a restaurant context?",
-      "questionMl": "റെസ്റ്റോറന്റുമായി ബന്ധപ്പെട്ട് \"reservation\" എന്നാൽ എന്ത്?",
+      "question": "What does 'reservation' mean when dining out?",
       "options": [
-        "A) Paying the bill",
+        "A) Paying the bill online",
         "B) Booking a table in advance",
-        "C) Cleaning the table",
-        "D) Cooking the food"
+        "C) Asking for extra water",
+        "D) Leaving a tip"
       ],
       "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "Complete the sentence: \"I'll _____ a cup of tea.\"",
-      "questionMl": "വാചകം പൂർത്തിയാക്കുക: \"ഞാൻ ഒരു കപ്പ് ചായ എടുക്കാം.\"",
+      "question": "Complete the restaurant order: 'I'll _____ a cup of tea, please.'",
       "options": [
         "A) taking",
         "B) drank",
@@ -8924,20 +8186,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 20,
-      "question": "What is the \"main course\" in a meal?",
-      "questionMl": "ഒരു ഭക്ഷണത്തിലെ \"main course\" എന്നാൽ എന്ത്?",
+      "question": "What is the 'main course' of a meal?",
       "options": [
-        "A) The light drink at the start",
-        "B) The sweet item at the end",
-        "C) The tip given to the waiter",
-        "D) The primary, principal dish of the meal"
+        "A) The drink served first",
+        "B) The sweet dessert at the end",
+        "C) The printed bill",
+        "D) The primary, largest dish of the meal"
       ],
       "correctIndex": 3
     },
     {
       "id": 21,
-      "question": "Which phrase expresses gratitude for good service?",
-      "questionMl": "നല്ല സേവനത്തിന് നന്ദി പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Which polite sentence expresses gratitude to a waiter before leaving?",
       "options": [
         "A) Thank you for your service.",
         "B) Service is over.",
@@ -8948,20 +8208,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 22,
-      "question": "Fill in the blank: \"Could I see the _____, please?\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"ദയവായി മെനു കാണാമോ?\"",
+      "question": "Fill in the blank: 'Could I see the _____, please?'",
       "options": [
-        "A) table",
+        "A) chair",
         "B) menu",
-        "C) chair",
-        "D) order"
+        "C) kitchen",
+        "D) waiter"
       ],
       "correctIndex": 1
     },
     {
       "id": 23,
-      "question": "Which word means \"having a sugary flavor\"?",
-      "questionMl": "\"മധുരമുള്ള\" എന്നതിനെ കുറിക്കുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which adjective describes a dessert with a sugary flavour?",
       "options": [
         "A) Spicy",
         "B) Bitter",
@@ -8972,8 +8230,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "Fill in the blank: \"The food _____ great.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"ഭക്ഷണം വളരെ രുചികരമായിരിക്കുന്നു.\"",
+      "question": "Fill in the blank: 'The food _____ great!'",
       "options": [
         "A) tasting",
         "B) tasted be",
@@ -8984,20 +8241,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 25,
-      "question": "What do you call a formal meal list with prices?",
-      "questionMl": "വിലവിവരങ്ങൾ അടങ്ങിയ ഭക്ഷണ സാധനങ്ങളുടെ ലിസ്റ്റിനെ എന്ത് വിളിക്കുന്നു?",
+      "question": "Complete the dining update using Present Continuous: 'I _____ enjoying this meal.'",
       "options": [
-        "A) Menu",
-        "B) Recipe",
-        "C) Ticket",
-        "D) Coupon"
+        "A) am",
+        "B) is",
+        "C) are",
+        "D) be"
       ],
       "correctIndex": 0
     },
     {
       "id": 26,
-      "question": "Complete the response: Waiter: \"Would you like anything else?\" Customer: \"_____, thank you.\"",
-      "questionMl": "സംഭാഷണം പൂർത്തിയാക്കുക:",
+      "question": "Complete the dialogue: Waiter: 'Would you like anything else?' Customer: '_____, thank you.'",
       "options": [
         "A) Not",
         "B) No",
@@ -9008,20 +8263,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "What is the proof of payment document given after paying the bill?",
-      "questionMl": "പണം നൽകിയ ശേഷം ലഭിക്കുന്ന രേഖയെ എന്ത് വിളിക്കുന്നു?",
+      "question": "Choose the polite response when a waiter says, 'Here is your menu.'",
       "options": [
-        "A) Menu",
-        "B) Passport",
-        "C) Receipt",
-        "D) Ticket"
+        "A) Give food fast.",
+        "B) No menu needed.",
+        "C) Thank you.",
+        "D) Put it down."
       ],
       "correctIndex": 2
     },
     {
       "id": 28,
-      "question": "Complete the polite request: \"_____ you bring the bill, please?\"",
-      "questionMl": "വാചകം പൂർത്തിയാക്കുക:",
+      "question": "Complete the polite request: '_____ you bring the bill, please?'",
       "options": [
         "A) Did",
         "B) Are",
@@ -9032,20 +8285,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "What type of place serves quick meals like burgers and fries?",
-      "questionMl": "ബർഗറുകൾ, ഫ്രൈസ് തുടങ്ങിയ എളുപ്പത്തിൽ ലഭിക്കുന്ന ഭക്ഷണങ്ങൾ കിട്ടുന്ന സ്ഥലം ഏതാണ്?",
+      "question": "Complete the question to check spice level: 'Is this curry mild or _____?'",
       "options": [
-        "A) Fast food restaurant",
-        "B) Jewellery shop",
-        "C) Medical store",
-        "D) Footwear store"
+        "A) spicy",
+        "B) waiter",
+        "C) bill",
+        "D) table"
       ],
       "correctIndex": 0
     },
     {
       "id": 30,
-      "question": "Choose the correct option: \"I'd like to _____ food, please.\"",
-      "questionMl": "ശരിയായ ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക: \"എനിക്ക് ഭക്ഷണം ഓർഡർ ചെയ്യണം.\"",
+      "question": "Choose the grammatically correct verb: 'I'd like to _____ food now, please.'",
       "options": [
         "A) ordered",
         "B) order",
@@ -9058,8 +8309,7 @@ const QUIZ_BANK = {
   "26": [
     {
       "id": 1,
-      "question": "How do you politely excuse yourself to ask someone for directions?",
-      "questionMl": "വഴി ചോദിക്കാൻ ഒരാളുടെ ശ്രദ്ധ തിരിക്കാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "How do you politely get a stranger's attention before asking for directions?",
       "options": [
         "A) Hey you!",
         "B) Listen here.",
@@ -9070,8 +8320,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "How do you ask someone how to reach the bus station?",
-      "questionMl": "ബസ് സ്റ്റേഷനിൽ എങ്ങനെ എത്താം എന്ന് എങ്ങനെ ചോദിക്കാം?",
+      "question": "How do you politely ask someone for directions to the bus station?",
       "options": [
         "A) How go bus station?",
         "B) Where bus going?",
@@ -9082,8 +8331,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 3,
-      "question": "How do you ask about the departure platform for a train?",
-      "questionMl": "ട്രെയിൻ ഏത് പ്ലാറ്റ്‌ഫോമിൽ നിന്നാണ് പുറപ്പെടുന്നത് എന്ന് എങ്ങനെ ചോദിക്കാം?",
+      "question": "How do you ask which platform a train departs from?",
       "options": [
         "A) Which platform does the train leave from?",
         "B) What platform train going?",
@@ -9094,8 +8342,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "How do you ask for the price of a travel ticket?",
-      "questionMl": "യാത്രാ ടിക്കറ്റിന്റെ വില എത്രയാണെന്ന് എങ്ങനെ ചോദിക്കാം?",
+      "question": "How do you ask for the cost of a travel ticket?",
       "options": [
         "A) What ticket money?",
         "B) How much is the ticket?",
@@ -9106,8 +8353,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "How do you politely request a hotel room booking?",
-      "questionMl": "ഒരു ഹോട്ടൽ മുറി ബുക്ക് ചെയ്യാൻ മര്യാദയോടെ എങ്ങനെ ആവശ്യപ്പെടാം?",
+      "question": "How do you politely book a hotel room at reception?",
       "options": [
         "A) Hotel room want.",
         "B) Give me room.",
@@ -9118,8 +8364,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "How do you ask if morning meal is provided with the hotel stay?",
-      "questionMl": "ഹോട്ടൽ താമസത്തോടൊപ്പം പ്രഭാതഭക്ഷണം ഉൾപ്പെടുത്തിയിട്ടുണ്ടോ എന്ന് എങ്ങനെ ചോദിക്കാം?",
+      "question": "How do you ask a hotel receptionist whether breakfast comes with the room?",
       "options": [
         "A) Morning food giving?",
         "B) Food inside room price?",
@@ -9130,8 +8375,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "How do you ask someone to arrange a taxi for you?",
-      "questionMl": "നിങ്ങൾക്കായി ഒരു ടാക്സി വിളിച്ചു തരാമോ എന്ന് എങ്ങനെ ചോദിക്കാം?",
+      "question": "How do you politely ask hotel staff to arrange a taxi?",
       "options": [
         "A) Could you call a taxi for me?",
         "B) Taxi call.",
@@ -9143,7 +8387,6 @@ const QUIZ_BANK = {
     {
       "id": 8,
       "question": "How do you ask about a flight's departure time?",
-      "questionMl": "വിമാനം എപ്പോഴാണ് പുറപ്പെടുന്നത് എന്ന് എങ്ങനെ ചോദിക്കാം?",
       "options": [
         "A) Flight go when?",
         "B) When does the flight depart?",
@@ -9154,8 +8397,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "How do you ask where to collect your bags at an airport?",
-      "questionMl": "വിമാനത്താവളത്തിൽ ലഗേജ് എവിടെ നിന്ന് കൈപ്പറ്റാമെന്ന് എങ്ങനെ ചോദിക്കാം?",
+      "question": "How do you ask where to pick up your bags at an airport?",
       "options": [
         "A) Where my bag?",
         "B) Luggage place where?",
@@ -9166,20 +8408,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "What document gives you permission to board an airplane?",
-      "questionMl": "വിമാനത്തിൽ കയറാൻ സഹായിക്കുന്ന രേഖ ഏതാണ്?",
+      "question": "Which document allows a passenger to board an airplane?",
       "options": [
         "A) Receipt",
         "B) Menu",
-        "C) License",
+        "C) Driving license",
         "D) Boarding pass"
       ],
       "correctIndex": 3
     },
     {
       "id": 11,
-      "question": "What is the bags/suitcases carried during travel called?",
-      "questionMl": "യാത്രകളിൽ കൂടെ കരുതുന്ന ബാഗുകളെ/പെട്ടികളെ എന്ത് വിളിക്കുന്നു?",
+      "question": "Which word refers to the bags and suitcases you carry when travelling?",
       "options": [
         "A) Luggage",
         "B) Platform",
@@ -9190,44 +8430,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "What does \"destination\" mean in travel?",
-      "questionMl": "യാത്രയുമായി ബന്ധപ്പെട്ട് \"destination\" എന്നാൽ എന്ത്?",
+      "question": "What does 'destination' mean when planning a trip?",
       "options": [
-        "A) The starting place",
-        "B) The place to which someone is going",
-        "C) The vehicle used",
-        "D) The ticket price"
+        "A) The starting point",
+        "B) The final place you are travelling to",
+        "C) The vehicle ticket",
+        "D) The waiting lounge"
       ],
       "correctIndex": 1
     },
     {
       "id": 13,
-      "question": "What does \"departure\" mean?",
-      "questionMl": "\"Departure\" എന്നാൽ എന്ത്?",
+      "question": "What does 'departure' mean on an airport or railway board?",
       "options": [
-        "A) Arriving at a place",
-        "B) Staying in a hotel",
-        "C) Leaving a place",
-        "D) Eating food"
+        "A) Reaching the hotel",
+        "B) Packing bags",
+        "C) Leaving a place to start a journey",
+        "D) Ordering food"
       ],
       "correctIndex": 2
     },
     {
       "id": 14,
-      "question": "What does \"arrival\" mean?",
-      "questionMl": "\"Arrival\" എന്നാൽ എന്ത്?",
+      "question": "What does 'arrival' mean on a travel timetable?",
       "options": [
-        "A) Leaving a station",
+        "A) Leaving the station",
         "B) Buying a ticket",
-        "C) Missing a train",
+        "C) Missing a flight",
         "D) Reaching a destination"
       ],
       "correctIndex": 3
     },
     {
       "id": 15,
-      "question": "Correct the mistake: \"Where station?\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"Where station?\"",
+      "question": "Correct the broken phrase: 'Where station?'",
       "options": [
         "A) Where is the railway station?",
         "B) Where station is?",
@@ -9238,8 +8474,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "Correct the mistake: \"Give one ticket.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"Give one ticket.\"",
+      "question": "Which polite sentence should replace 'Give one ticket.'?",
       "options": [
         "A) One ticket give fast.",
         "B) I'd like to buy one ticket, please.",
@@ -9250,8 +8485,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "Correct the mistake: \"How go airport?\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"How go airport?\"",
+      "question": "Correct the broken question: 'How go airport?'",
       "options": [
         "A) How I can go airport?",
         "B) Airport going how?",
@@ -9262,20 +8496,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "What do you say to wish someone a safe travel?",
-      "questionMl": "ഒരാൾക്ക് സുരക്ഷിതമായ യാത്ര ആശംസിക്കാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "What friendly phrase wishes a traveller a safe trip?",
       "options": [
         "A) Go fast.",
         "B) Don't travel.",
-        "C) Come back soon.",
+        "C) Come back yesterday.",
         "D) Have a safe journey."
       ],
       "correctIndex": 3
     },
     {
       "id": 19,
-      "question": "How do you ask if a destination is far away from your current location?",
-      "questionMl": "ഒരു സ്ഥലം ഇവിടെ നിന്ന് വളരെ അകലെയാണോ എന്ന് എങ്ങനെ ചോദിക്കാം?",
+      "question": "How do you ask if a place is a long distance from where you are standing?",
       "options": [
         "A) Is it far from here?",
         "B) Very distance going?",
@@ -9286,22 +8518,20 @@ const QUIZ_BANK = {
     },
     {
       "id": 20,
-      "question": "Complete the response: \"Thank you very much.\" → \"_____\"",
-      "questionMl": "പ്രതികരണം പൂർത്തിയാക്കുക: \"Thank you very much.\" → \"_____\"",
+      "question": "Complete the polite exchange: 'Thank you very much.' -> '_____.'",
       "options": [
         "A) No thank you.",
         "B) You're welcome.",
-        "C) Bye bye.",
+        "C) Ask someone.",
         "D) I am fine."
       ],
       "correctIndex": 1
     },
     {
       "id": 21,
-      "question": "What is the place where trains stop for passengers called?",
-      "questionMl": "ട്രെയിനുകൾ യാത്രക്കാർക്കായി നിർത്തുന്ന സ്ഥലത്തെ എന്ത് വിളിക്കുന്നു?",
+      "question": "What is the place where trains stop so passengers can get on and off?",
       "options": [
-        "A) Airport",
+        "A) Airport terminal",
         "B) Bakery",
         "C) Railway station",
         "D) Food court"
@@ -9310,8 +8540,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 22,
-      "question": "Which official document is essential for international travel?",
-      "questionMl": "അന്താരാഷ്ട്ര യാത്രകൾക്ക് നിർബന്ധമായും വേണ്ട ഔദ്യോഗിക രേഖ ഏതാണ്?",
+      "question": "Which official identity booklet is required for international flights?",
       "options": [
         "A) Bill",
         "B) Receipt",
@@ -9322,8 +8551,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 23,
-      "question": "Fill in the blank: \"Go straight and _____ left.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"നേരെ പോയി ഇടത്തോട്ട് തിരിയുക.\"",
+      "question": "Fill in the blank when giving directions: 'Go straight and _____ left at the hospital.'",
       "options": [
         "A) turn",
         "B) turning",
@@ -9334,8 +8562,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "Fill in the blank: \"I'm looking _____ the nearest bus stop.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"ഞാൻ അടുത്തുള്ള ബസ് സ്റ്റോപ്പ് അന്വേഷിക്കുകയാണ്.\"",
+      "question": "Fill in the blank: 'I'm looking _____ the nearest bus stop.'",
       "options": [
         "A) at",
         "B) for",
@@ -9346,8 +8573,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 25,
-      "question": "What is a person visiting a new place for pleasure called?",
-      "questionMl": "വിനോദത്തിനായി പുതിയ സ്ഥലങ്ങൾ സന്ദർശിക്കുന്ന വ്യക്തിയെ എന്ത് വിളിക്കുന്നു?",
+      "question": "What do you call a person visiting another city or country for sightseeing and holidays?",
       "options": [
         "A) Cashier",
         "B) Waiter",
@@ -9358,8 +8584,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "What tool shows geographical routes and locations?",
-      "questionMl": "വഴികളും സ്ഥലങ്ങളും കാണിക്കുന്ന ഭൂപടത്തെ എന്ത് വിളിക്കുന്നു?",
+      "question": "Which item helps travellers find streets, routes, and landmarks?",
       "options": [
         "A) Ticket",
         "B) Receipt",
@@ -9370,8 +8595,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "Complete the phrase: \"Enjoy your _____!\"",
-      "questionMl": "വാചകം പൂർത്തിയാക്കുക: \"നിങ്ങളുടെ യാത്ര ആസ്വദിക്കൂ!\"",
+      "question": "Complete the friendly farewell before someone leaves on vacation: 'Enjoy your _____!'",
       "options": [
         "A) trip",
         "B) bill",
@@ -9382,20 +8606,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "Which modal verb is used to make polite requests like: \"_____ you please help me?\"",
-      "questionMl": "മര്യാദയോടെ സഹായം ചോദിക്കാൻ ഏത് മോഡൽ വെർബ് ഉപയോഗിക്കാം?",
+      "question": "Complete the polite travel question: '_____ you please tell me the way to the metro station?'",
       "options": [
         "A) Did",
         "B) Could",
-        "C) Must",
-        "D) Was"
+        "C) Was",
+        "D) Were"
       ],
       "correctIndex": 1
     },
     {
       "id": 29,
-      "question": "Choose the correct room option for two people staying together:",
-      "questionMl": "രണ്ടുപേർക്ക് ഒരുമിച്ച് താമസിക്കാനുള്ള ഹോട്ടൽ മുറി ഏതാണ്?",
+      "question": "Which hotel room option is designed for two guests?",
       "options": [
         "A) Single room",
         "B) Kitchen",
@@ -9406,8 +8628,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 30,
-      "question": "Complete the question: \"Which _____ does the train leave from?\"",
-      "questionMl": "ചോദ്യം പൂർത്തിയാക്കുക:",
+      "question": "Complete the station enquiry: 'Which _____ does the Bangalore train leave from?'",
       "options": [
         "A) menu",
         "B) table",
@@ -9420,20 +8641,18 @@ const QUIZ_BANK = {
   "27": [
     {
       "id": 1,
-      "question": "How do you introduce yourself on a phone call professionally?",
-      "questionMl": "ഫോൺ കോളിൽ നിങ്ങളെക്കുറിച്ച് പ്രൊഫഷണലായി എങ്ങനെ പരിചയപ്പെടുത്താം?",
+      "question": "How do you politely announce who you are at the start of a phone call?",
       "options": [
         "A) Hello, this is Ahmed speaking.",
-        "B) I am Ahmed speaking.",
-        "C) Myself Ahmed.",
-        "D) Ahmed here phone."
+        "B) Myself Ahmed here.",
+        "C) Ahmed phone talking.",
+        "D) I Ahmed calling."
       ],
       "correctIndex": 0
     },
     {
       "id": 2,
-      "question": "How do you politely ask to speak to someone on the phone?",
-      "questionMl": "ഫോണിൽ ഒരാളോട് സംസാരിക്കാമോ എന്ന് മര്യാദയോടെ എങ്ങനെ ചോദിക്കാം?",
+      "question": "How do you politely ask to speak with someone on a phone call?",
       "options": [
         "A) Give phone to Rahman.",
         "B) May I speak to Mr. Rahman, please?",
@@ -9444,8 +8663,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 3,
-      "question": "How do you politely ask who is on the line?",
-      "questionMl": "ആരാണ് വിളിക്കുന്നത് എന്ന് മര്യാദയോടെ എങ്ങനെ ചോദിക്കാം?",
+      "question": "How do you politely ask a caller for their name?",
       "options": [
         "A) Who are you?",
         "B) Tell name now.",
@@ -9456,8 +8674,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "How do you politely ask the receptionist to connect your call to the manager?",
-      "questionMl": "മാനേജറുമായി ഫോൺ ബന്ധിപ്പിച്ചു തരാമോ എന്ന് എങ്ങനെ ചോദിക്കാം?",
+      "question": "How do you politely ask a receptionist to transfer your call to the manager?",
       "options": [
         "A) Manager give now.",
         "B) Connect phone fast.",
@@ -9468,22 +8685,20 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "What do you say when the person requested is not present right now?",
-      "questionMl": "നിങ്ങൾ ചോദിക്കുന്ന വ്യക്തി ഇപ്പോൾ അവിടെ ലഭ്യമല്ല എന്ന് എങ്ങനെ പറയാം?",
+      "question": "What polite sentence explains that the person requested is busy or away?",
       "options": [
         "A) He's not available at the moment.",
         "B) He is not here ever.",
         "C) Don't talk now.",
-        "D) He went away."
+        "D) Cut the phone."
       ],
       "correctIndex": 0
     },
     {
       "id": 6,
-      "question": "How do you request someone to return your call later?",
-      "questionMl": "അദ്ദേഹത്തോട് എന്നെ തിരിച്ചു വിളിക്കാൻ പറയാമോ എന്ന് എങ്ങനെ ആവശ്യപ്പെടാം?",
+      "question": "How do you politely leave a message asking someone to phone you later?",
       "options": [
-        "A) Call me again.",
+        "A) Call me again fast.",
         "B) Could you ask him to call me back?",
         "C) Tell him phone me.",
         "D) Return call now."
@@ -9492,8 +8707,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "How do you tell the caller that you will contact them later?",
-      "questionMl": "ഞാൻ പിന്നീട് വിളിക്കാം എന്ന് എങ്ങനെ പറയാം?",
+      "question": "How do you promise a friend that you will telephone them later?",
       "options": [
         "A) I calling later.",
         "B) Later I phone.",
@@ -9504,8 +8718,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "How do you ask someone to repeat what they just said?",
-      "questionMl": "പറഞ്ഞ കാര്യം വീണ്ടും പറയാമോ എന്ന് മര്യാദയോടെ എങ്ങനെ ചോദിക്കാം?",
+      "question": "How do you politely ask someone to say something again over the phone?",
       "options": [
         "A) Repeat again.",
         "B) Tell once more fast.",
@@ -9516,20 +8729,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "How do you inform the other person that the audio quality is poor?",
-      "questionMl": "ഫോൺ ശബ്ദം വ്യക്തമല്ല എന്ന് എങ്ങനെ പറയാം?",
+      "question": "How do you politely tell a caller that the audio connection is weak?",
       "options": [
         "A) The line isn't clear.",
         "B) No sound came.",
-        "C) Voice is bad.",
+        "C) Voice is broken always.",
         "D) Phone line destroyed."
       ],
       "correctIndex": 0
     },
     {
       "id": 10,
-      "question": "How do you tell someone you will send details via messaging app?",
-      "questionMl": "വിവരങ്ങൾ വാട്ട്‌സ്ആപ്പിലൂടെ അയയ്ക്കാം എന്ന് എങ്ങനെ പറയാം?",
+      "question": "How do you tell someone you will message the information on WhatsApp?",
       "options": [
         "A) WhatsApp I send details.",
         "B) I'll send you the details by WhatsApp.",
@@ -9540,20 +8751,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "What is the polite way to ask a caller to wait briefly on the line?",
-      "questionMl": "ഫോൺ ലൈനിൽ അല്പസമയം കാത്തുനിൽക്കാൻ മര്യാദയോടെ എങ്ങനെ ആവശ്യപ്പെടാം?",
+      "question": "How do you politely ask a caller to wait briefly while you check?",
       "options": [
-        "A) Wait.",
-        "B) Stop there.",
-        "C) Hold on, please.",
+        "A) Wait there.",
+        "B) Stop talking.",
+        "C) Please hold for a moment.",
         "D) Don't cut call."
       ],
       "correctIndex": 2
     },
     {
       "id": 12,
-      "question": "What do you say when someone calls you by mistake?",
-      "questionMl": "ഒരാൾ തെറ്റായ നമ്പറിലേക്ക് വിളിച്ചാൽ എന്താണ് പറയുക?",
+      "question": "What do you say politely when someone dials your number by mistake?",
       "options": [
         "A) Why you calling me?",
         "B) Wrong call cut it.",
@@ -9564,20 +8773,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "Correct the mistake: \"Give phone to him.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"Give phone to him.\"",
+      "question": "Which polite request should replace 'Give phone to him.'?",
       "options": [
         "A) May I speak to him, please?",
         "B) Give phone him fast.",
         "C) Phone to him give.",
-        "D) Pass phone to him."
+        "D) Pass phone to him now."
       ],
       "correctIndex": 0
     },
     {
       "id": 14,
-      "question": "Correct the mistake: \"Wait.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"Wait.\"",
+      "question": "Which polite phone phrase should replace the abrupt word 'Wait.'?",
       "options": [
         "A) Wait there.",
         "B) Please hold for a moment.",
@@ -9588,8 +8795,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "Correct the mistake: \"I not hear.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"I not hear.\"",
+      "question": "Correct the broken phrase: 'I not hear.'",
       "options": [
         "A) No hearing to me.",
         "B) Hearing not possible.",
@@ -9600,8 +8806,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "Correct the mistake: \"Who are you?\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"Who are you?\"",
+      "question": "Which polite phone question should replace the blunt 'Who are you?'",
       "options": [
         "A) Who is you calling?",
         "B) What is your name tell?",
@@ -9612,8 +8817,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "What term refers to an automated voice message recorded when unattended?",
-      "questionMl": "ഫോൺ എടുക്കാത്തപ്പോൾ റെക്കോർഡ് ചെയ്യപ്പെടുന്ന വോയ്സ് മെസ്സേജിനെ എന്ത് വിളിക്കുന്നു?",
+      "question": "What term refers to a recorded audio message left when someone cannot answer a call?",
       "options": [
         "A) Voicemail",
         "B) Menu",
@@ -9624,20 +8828,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "What does \"callback\" mean in telephone terms?",
-      "questionMl": "\"Callback\" എന്നാൽ എന്ത്?",
+      "question": "What does 'callback' mean in phone conversations?",
       "options": [
-        "A) Cutting the call",
-        "B) Returning a phone call",
-        "C) Changing the phone number",
-        "D) Buying a new phone"
+        "A) Ending a call suddenly",
+        "B) Returning a phone call to someone who called earlier",
+        "C) Buying a SIM card",
+        "D) Turning off mobile data"
       ],
       "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "What do you say to close a telephone call politely?",
-      "questionMl": "ഫോൺ കോൾ മര്യാദയോടെ അവസാനിപ്പിക്കുമ്പോൾ എന്ത് പറയാം?",
+      "question": "How do you close a customer or office phone call politely?",
       "options": [
         "A) Cut call now.",
         "B) Go away.",
@@ -9648,8 +8850,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 20,
-      "question": "What is a call involving three or more people called?",
-      "questionMl": "മൂന്നോ അതിലധികമോ ആളുകൾ പങ്കാളികളാകുന്ന ഫോൺ കോളിനെ എന്ത് വിളിക്കുന്നു?",
+      "question": "What is a call involving three or more people talking together called?",
       "options": [
         "A) Missed call",
         "B) Wrong number",
@@ -9660,8 +8861,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 21,
-      "question": "Fill in the blank: \"Hello, _____ is Ali speaking.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"ഹലോ, ഞാൻ അലി സംസാരിക്കുന്നു.\"",
+      "question": "Fill in the blank: 'Hello, _____ is Ali speaking.'",
       "options": [
         "A) this",
         "B) I",
@@ -9672,8 +8872,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 22,
-      "question": "What phrase means \"a phone call that was not answered\"?",
-      "questionMl": "\"എടുക്കാത്ത ഫോൺ കോൾ\" എന്നതിനെ എന്താണ് വിളിക്കുന്നത്?",
+      "question": "What do you call a phone call that rang but was not answered?",
       "options": [
         "A) Conference call",
         "B) Missed call",
@@ -9684,8 +8883,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 23,
-      "question": "Fill in the blank: \"Please _____ the line while I check.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"ഞാൻ പരിശോധിക്കുന്നതുവരെ ലൈനിൽ കാത്തുനിൽക്കൂ.\"",
+      "question": "Fill in the blank: 'Please _____ the line while I transfer your call.'",
       "options": [
         "A) cut",
         "B) drop",
@@ -9696,8 +8894,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "What word refers to cellular network connectivity/reception?",
-      "questionMl": "ഫോണിന്റെ നെറ്റ്‌വർക്ക് ലഭ്യതയെ കുറിക്കുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which word refers to mobile network reception strength during a call?",
       "options": [
         "A) Receipt",
         "B) Menu",
@@ -9708,8 +8905,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 25,
-      "question": "Complete the response: \"I'm sorry, she's in a meeting.\" → \"_____. Could you ask her to call me back?\"",
-      "questionMl": "പ്രതികരണം പൂർത്തിയാക്കുക:",
+      "question": "Complete the reply: Receptionist: 'I'm sorry, she's in a meeting.' Caller: '_____. Could you ask her to call me back?'",
       "options": [
         "A) No problem",
         "B) Very bad",
@@ -9720,8 +8916,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "Fill in the blank: \"I can't _____ you clearly.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"എനിക്ക് നിങ്ങളെ വ്യക്തമായി കേൾക്കാൻ സാധിക്കുന്നില്ല.\"",
+      "question": "Fill in the blank: 'I can't _____ you clearly because of the bad signal.'",
       "options": [
         "A) hearing",
         "B) hear",
@@ -9732,8 +8927,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "What is the person receiving the call called?",
-      "questionMl": "ഫോൺ കോൾ സ്വീകരിക്കുന്ന വ്യക്തിയെ എന്ത് വിളിക്കുന്നു?",
+      "question": "What is the person who answers an incoming phone call called?",
       "options": [
         "A) Caller",
         "B) Waiter",
@@ -9744,8 +8938,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "What is the person making the call called?",
-      "questionMl": "ഫോൺ വിളിക്കുന്ന വ്യക്തിയെ എന്ത് വിളിക്കുന്നു?",
+      "question": "What is the person who dials and starts a phone call called?",
       "options": [
         "A) Receiver",
         "B) Cashier",
@@ -9756,8 +8949,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "Choose the polite phrase for scheduling a meeting/time with a professional:",
-      "questionMl": "പ്രൊഫഷണൽ മീറ്റിംഗിനായി സമയം ക്രമീകരിക്കുന്നതിനെ എന്ത് വിളിക്കുന്നു?",
+      "question": "Which phrase means 'scheduling a time to meet a doctor, manager, or client'?",
       "options": [
         "A) Booking an appointment",
         "B) Buying a ticket",
@@ -9768,8 +8960,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 30,
-      "question": "Complete the polite request: \"May I _____ to Faisal?\"",
-      "questionMl": "ചോദ്യം പൂർത്തിയാക്കുക:",
+      "question": "Complete the polite phone question: 'May I _____ to Faisal, please?'",
       "options": [
         "A) speaking",
         "B) speak",
@@ -9782,8 +8973,7 @@ const QUIZ_BANK = {
   "28": [
     {
       "id": 1,
-      "question": "How do you start a professional self-introduction in an interview?",
-      "questionMl": "ഇന്റർവ്യൂവിൽ എങ്ങനെയാണ് പ്രൊഫഷണലായി നിങ്ങളെക്കുറിച്ച് പരിചയപ്പെടുത്തി തുടങ്ങുന്നത്?",
+      "question": "How do you begin your self-introduction politely at a job interview?",
       "options": [
         "A) Listen to my story.",
         "B) I am candidate here.",
@@ -9794,8 +8984,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "Which sentence correctly describes graduation from a university?",
-      "questionMl": "ഒരു യൂണിവേഴ്സിറ്റിയിൽ നിന്ന് ബിരുദം നേടിയതിനെ സൂചിപ്പിക്കുന്ന ശരിയായ വാചകം ഏതാണ്?",
+      "question": "Which sentence correctly states where you completed your university degree?",
       "options": [
         "A) I am pass Calicut University.",
         "B) I finish university.",
@@ -9806,8 +8995,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 3,
-      "question": "How do you describe your previous work experience as a sales executive?",
-      "questionMl": "സെയിൽസ് എക്സിക്യൂട്ടീവായുള്ള നിങ്ങളുടെ മുൻ തൊഴിൽ പരിചയം എങ്ങനെ പറയാം?",
+      "question": "How do you describe your work experience using the Present Perfect Tense?",
       "options": [
         "A) I have worked as a sales executive.",
         "B) I working sales executive.",
@@ -9818,8 +9006,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "How do you state that you enjoy collaborating with others at work?",
-      "questionMl": "മറ്റുള്ളവരുമായി ചേർന്ന് ടീമിൽ ജോലി ചെയ്യുന്നത് ഇഷ്ടപ്പെടുന്നു എന്ന് എങ്ങനെ പറയാം?",
+      "question": "How do you professionally state that you collaborate well with colleagues?",
       "options": [
         "A) I like single work.",
         "B) I enjoy working in a team.",
@@ -9830,8 +9017,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "How do you state your ability to handle difficult or demanding work situations?",
-      "questionMl": "സമ്മർദ്ദമുള്ള സാഹചര്യങ്ങളിൽ ജോലി ചെയ്യാൻ എനിക്ക് കഴിയും എന്ന് എങ്ങനെ പറയാം?",
+      "question": "How do you state that you stay calm and handle tight deadlines well?",
       "options": [
         "A) I hate pressure work.",
         "B) I can't do hard work.",
@@ -9842,20 +9028,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "What is the polite way to explain that you pick up new skills fast?",
-      "questionMl": "ഒരു കാര്യം വേഗത്തിൽ പഠിച്ചെടുക്കാൻ കഴിയുന്ന ആളാണ് എന്ന് എങ്ങനെ പറയാം?",
+      "question": "Which simple, natural sentence explains that you learn new tools fast?",
       "options": [
         "A) I am slow student.",
-        "B) I know everything already.",
-        "C) Learning is hard for me.",
+        "B) I knowing everything already.",
+        "C) Learning hard for me.",
         "D) I learn quickly."
       ],
       "correctIndex": 3
     },
     {
       "id": 7,
-      "question": "How do you express your confidence that you are suitable for the job role?",
-      "questionMl": "ഈ ജോലിക്ക് ഞാൻ അനുയോജ്യനായ വ്യക്തിയാണെന്ന് വിശ്വസിക്കുന്നു എന്ന് എങ്ങനെ പറയാം?",
+      "question": "How do you politely express confidence that you fit the job role?",
       "options": [
         "A) I believe I am the right person for this role.",
         "B) Give job to me only.",
@@ -9866,8 +9050,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "What is the document containing your education, skills, and work history called?",
-      "questionMl": "നിങ്ങളുടെ വിദ്യാഭ്യാസം, കഴിവുകൾ, തൊഴിൽ പരിചയം എന്നിവ അടങ്ങിയ രേഖയെ എന്ത് വിളിക്കുന്നു?",
+      "question": "What is the document listing your education, skills, and work history called?",
       "options": [
         "A) Menu",
         "B) Resume / CV",
@@ -9878,32 +9061,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "What does \"qualification\" refer to in an interview?",
-      "questionMl": "ഇന്റർവ്യൂവിൽ \"qualification\" എന്നത് എന്തിനെ സൂചിപ്പിക്കുന്നു?",
+      "question": "What does 'qualification' refer to in a job application?",
       "options": [
         "A) Salary demands",
         "B) Hotel reservation",
-        "C) Educational achievements and degrees",
+        "C) Degrees, diplomas, and formal training",
         "D) Daily meal plan"
       ],
       "correctIndex": 2
     },
     {
       "id": 10,
-      "question": "What power phrase is used when explaining a point or topic in detail?",
-      "questionMl": "ഒരു കാര്യം വിശദീകരിച്ച് പറയാൻ ഉപയോഗിക്കുന്ന പവർ ഫ്രെയ്സ് ഏതാണ്?",
+      "question": "Which professional phrase politely introduces a detailed explanation in an interview?",
       "options": [
         "A) I don't care...",
         "B) Stop talking...",
-        "C) Give me money...",
+        "C) Give me job...",
         "D) Let me explain..."
       ],
       "correctIndex": 3
     },
     {
       "id": 11,
-      "question": "Correct the mistake: \"My name Ahmed.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"My name Ahmed.\"",
+      "question": "Correct the mistake: 'My name Ahmed.'",
       "options": [
         "A) My name is Ahmed.",
         "B) Me name Ahmed.",
@@ -9914,8 +9094,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "Correct the mistake: \"I have two year experience.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"I have two year experience.\"",
+      "question": "Correct the mistake: 'I have two year experience.'",
       "options": [
         "A) I have two year of experience.",
         "B) I have two years of experience.",
@@ -9926,8 +9105,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "Correct the mistake: \"I worked here since 2022.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"I worked here since 2022.\"",
+      "question": "Correct the tense mistake: 'I worked here since 2022.'",
       "options": [
         "A) I working here since 2022.",
         "B) I work here since 2022.",
@@ -9938,8 +9116,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 14,
-      "question": "Correct the mistake: \"I am graduate.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"I am graduate.\"",
+      "question": "Correct the article mistake: 'I am graduate.'",
       "options": [
         "A) I am graduating person.",
         "B) Me is graduate.",
@@ -9950,8 +9127,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "Correct the mistake: \"I want job.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"I want job.\"",
+      "question": "Which polite sentence should replace 'I want job.' in an interview?",
       "options": [
         "A) I would like to work in your company.",
         "B) Job give me fast.",
@@ -9962,20 +9138,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "What is the English phrase for stating your positive qualities or strong areas?",
-      "questionMl": "നിങ്ങളുടെ കഴിവുകളെയും നല്ല ഗുണങ്ങളെയും കുറിച്ച് പറയാൻ ഏത് വാക്ക് ഉപയോഗിക്കുന്നു?",
+      "question": "Which word describes your strongest skills and positive qualities?",
       "options": [
         "A) Weaknesses",
         "B) Strengths",
-        "C) Disadvantages",
+        "C) Complaints",
         "D) Failures"
       ],
       "correctIndex": 1
     },
     {
       "id": 17,
-      "question": "What word refers to areas you need to improve upon?",
-      "questionMl": "നിങ്ങൾ മെച്ചപ്പെടുത്തേണ്ട കാര്യങ്ങളെ/ദൗർബല്യങ്ങളെ കുറിച്ച് പറയാൻ ഏത് വാക്ക് ഉപയോഗിക്കുന്നു?",
+      "question": "Which word describes areas where you still need to improve?",
       "options": [
         "A) Strengths",
         "B) Achievements",
@@ -9986,11 +9160,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "How do you express your willingness to upgrade your skills?",
-      "questionMl": "എന്റെ കഴിവുകൾ മെച്ചപ്പെടുത്താൻ ഞാൻ തയ്യാറാണ് എന്ന് എങ്ങനെ പറയാം?",
+      "question": "How do you express readiness to keep learning new skills on the job?",
       "options": [
         "A) No need to learn new things.",
-        "B) I know all skills.",
+        "B) I know all skills already.",
         "C) Skill is not important.",
         "D) I am willing to improve my skills."
       ],
@@ -9998,20 +9171,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 19,
-      "question": "What do you say to express thanks for the interview time provided?",
-      "questionMl": "ഇന്റർവ്യൂവിന് സമയം അനുവദിച്ചതിന് നന്ദി പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "What do you say at the end of an interview to thank the panel politely?",
       "options": [
         "A) Thank you for your time.",
         "B) Time is up now.",
-        "C) You wasted my time.",
-        "D) Give me result fast."
+        "C) Give me result fast.",
+        "D) Call me tonight."
       ],
       "correctIndex": 0
     },
     {
       "id": 20,
-      "question": "How do you politely say you are waiting for their reply after an interview?",
-      "questionMl": "ഇന്റർവ്യൂവിന് ശേഷം നിങ്ങളുടെ മറുപടിക്കായി കാത്തിരിക്കുന്നു എന്ന് എങ്ങനെ പറയാം?",
+      "question": "How do you politely say you hope to hear their decision soon?",
       "options": [
         "A) Call me today itself.",
         "B) I look forward to hearing from you.",
@@ -10022,20 +9193,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 21,
-      "question": "What does \"career goal\" mean?",
-      "questionMl": "\"Career goal\" എന്നാൽ എന്ത്?",
+      "question": "What does 'career goal' mean?",
       "options": [
         "A) Sports score",
-        "B) Daily food plan",
-        "C) Professional ambition or target in work life",
-        "D) Travel itinerary"
+        "B) Daily lunch menu",
+        "C) Long-term professional target in your work life",
+        "D) Travel ticket"
       ],
       "correctIndex": 2
     },
     {
       "id": 22,
-      "question": "What word refers to the payment received for work done in a job?",
-      "questionMl": "ജോലിക്ക് പകരമായി ലഭിക്കുന്ന പ്രതിഫലത്തെ/ശമ്പളത്തെ എന്ത് വിളിക്കുന്നു?",
+      "question": "Which word means the regular money paid to an employee for their work?",
       "options": [
         "A) Receipt",
         "B) Menu",
@@ -10046,20 +9215,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 23,
-      "question": "What word means moving to a higher position or rank in a job?",
-      "questionMl": "ജോലിയിൽ ഉന്നത സ്ഥാനത്തേക്ക് കയറ്റം ലഭിക്കുന്നതിനെ എന്ത് വിളിക്കുന്നു?",
+      "question": "Which word means moving up to a higher job role or rank in a company?",
       "options": [
         "A) Promotion",
         "B) Resignation",
-        "C) Demotion",
+        "C) Vacation",
         "D) Penalty"
       ],
       "correctIndex": 0
     },
     {
       "id": 24,
-      "question": "Fill in the blank: \"My biggest _____ is my ability to communicate well.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"എന്റെ ഏറ്റവും വലിയ ശക്തി എന്റെ നല്ല ആശയവിനിമയ ശേഷിയാണ്.\"",
+      "question": "Fill in the blank: 'My biggest _____ is my ability to communicate clearly with customers.'",
       "options": [
         "A) weakness",
         "B) strength",
@@ -10070,8 +9237,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 25,
-      "question": "Fill in the blank: \"I have completed several _____ courses.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"ഞാൻ നിരവധി സർട്ടിഫിക്കേഷൻ കോഴ്സുകൾ പൂർത്തിയാക്കിയിട്ടുണ്ട്.\"",
+      "question": "Fill in the blank: 'I have completed several _____ courses.'",
       "options": [
         "A) certificate is",
         "B) certify",
@@ -10082,8 +9248,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "Complete the sentence: \"It was a pleasure _____ with you.\"",
-      "questionMl": "വാചകം പൂർത്തിയാക്കുക: \"നിങ്ങളോട് സംസാരിക്കാൻ സാധിച്ചതിൽ സന്തോഷമുണ്ട്.\"",
+      "question": "Complete the polite closing: 'It was a pleasure _____ with you.'",
       "options": [
         "A) speak",
         "B) spoke",
@@ -10094,10 +9259,9 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "What power phrase is used to state your personal belief or view?",
-      "questionMl": "നിങ്ങളുടെ വ്യക്തിപരമായ അഭിപ്രായം പറയാൻ ഏത് പവർ ഫ്രെയ്സ് ഉപയോഗിക്കാം?",
+      "question": "Which phrase politely introduces your personal viewpoint during an interview?",
       "options": [
-        "A) In my opinion... / I believe...",
+        "A) In my opinion...",
         "B) I don't know...",
         "C) You are wrong...",
         "D) No comment..."
@@ -10106,8 +9270,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "Which question asks where you aim to reach professionally in the future?",
-      "questionMl": "ഭാവിയിൽ തൊഴിൽ രംഗത്ത് നിങ്ങൾ എവിടെയെത്താൻ ആഗ്രഹിക്കുന്നു എന്ന് ചോദിക്കുന്ന ചോദ്യം ഏതാണ്?",
+      "question": "Which common interview question asks about your 5-year professional plan?",
       "options": [
         "A) Where do you live?",
         "B) Where do you see yourself in five years?",
@@ -10118,20 +9281,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "Choose the phrase that means \"from what I have learned in my work history\":",
-      "questionMl": "\"എന്റെ തൊഴിൽ പരിചയത്തിൽ നിന്ന്...\" എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Complete the interview sentence: '_____ my experience, teamwork always improves results.'",
       "options": [
-        "A) From my home...",
-        "B) From my story...",
-        "C) From my experience...",
-        "D) From my book..."
+        "A) Inside",
+        "B) On",
+        "C) From",
+        "D) Behind"
       ],
       "correctIndex": 2
     },
     {
       "id": 30,
-      "question": "Complete the polite closing: \"I am confident that I can _____ to your company.\"",
-      "questionMl": "വാചകം പൂർത്തിയാക്കുക: \"നിങ്ങളുടെ കമ്പനിയുടെ വളർച്ചയ്ക്ക് സംഭാവന നൽകാൻ എനിക്ക് സാധിക്കുമെന്ന് ഞാൻ വിശ്വസിക്കുന്നു.\"",
+      "question": "Complete the statement: 'I am confident that I can _____ to your company's growth.'",
       "options": [
         "A) contributing",
         "B) contributed",
@@ -10144,20 +9305,18 @@ const QUIZ_BANK = {
   "29": [
     {
       "id": 1,
-      "question": "What power phrase is used to request that a task be completed as fast as possible?",
-      "questionMl": "ഒരു ജോലി എത്രയും വേഗം ചെയ്തു തീർക്കണം എന്ന് ആവശ്യപ്പെടാൻ ഏത് പവർ ഫ്രെയ്സ് ഉപയോഗിക്കാം?",
+      "question": "Which common business phrase means 'with top urgency / at the earliest moment'?",
       "options": [
-        "A) As soon as possible...",
-        "B) Sometime next month...",
-        "C) No hurry...",
-        "D) Slowly do it..."
+        "A) As soon as possible",
+        "B) Sometime next year",
+        "C) No hurry at all",
+        "D) Yesterday evening"
       ],
       "correctIndex": 0
     },
     {
       "id": 2,
-      "question": "How do you politely open a workplace meeting?",
-      "questionMl": "ഓഫീസ് മീറ്റിംഗ് മര്യാദയോടെ എങ്ങനെ ആരംഭിക്കാം?",
+      "question": "How do you politely suggest starting a team meeting?",
       "options": [
         "A) Start meeting now!",
         "B) Could we start the meeting?",
@@ -10168,8 +9327,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 3,
-      "question": "How do you inform your manager that a report has been finished?",
-      "questionMl": "ഞാൻ റിപ്പോർട്ട് പൂർത്തിയാക്കിയിട്ടുണ്ട് എന്ന് മാനേജരെ എങ്ങനെ അറിയിക്കാം?",
+      "question": "How do you tell your manager that a report is finished?",
       "options": [
         "A) Report finish me.",
         "B) I doing report completed.",
@@ -10180,8 +9338,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "How do you state that you are currently working on a project?",
-      "questionMl": "ഞാൻ പ്രോജക്റ്റിൽ ജോലി ചെയ്യുകയാണ് എന്ന് എങ്ങനെ പറയാം?",
+      "question": "How do you state that you are currently working on a task?",
       "options": [
         "A) Project I do now.",
         "B) Working project me.",
@@ -10192,8 +9349,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "How do you politely ask a colleague to send you a file?",
-      "questionMl": "ഒരു ഫയൽ എനിക്ക് അയച്ചുതരാമോ എന്ന് സഹപ്രവർത്തകനോട് എങ്ങനെ ചോദിക്കാം?",
+      "question": "How do you politely ask a coworker to email you a document?",
       "options": [
         "A) Could you send me the file?",
         "B) Give file.",
@@ -10204,8 +9360,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "How do you state that you will complete a task before the evening?",
-      "questionMl": "ഞാൻ ഇത് ഇന്ന് വൈകുന്നേരത്തോടെ പൂർത്തിയാക്കും എന്ന് എങ്ങനെ പറയാം?",
+      "question": "How do you commit to finishing a task before the end of the day?",
       "options": [
         "A) Evening I finish.",
         "B) I'll finish it by this evening.",
@@ -10216,8 +9371,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "What word refers to the target date or time by which a task must be completed?",
-      "questionMl": "ഒരു ജോലി പൂർത്തിയാക്കേണ്ട അവസാന തീയതിയെ/സമയത്തെ എന്ത് വിളിക്കുന്നു?",
+      "question": "Which word refers to the final time limit for submitting a project?",
       "options": [
         "A) Menu",
         "B) Ticket",
@@ -10228,8 +9382,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "How do you suggest arranging another meeting time?",
-      "questionMl": "മറ്റൊരു മീറ്റിംഗ് ഷെഡ്യൂൾ ചെയ്യാം എന്ന് എങ്ങനെ നിർദ്ദേശിക്കാം?",
+      "question": "How do you suggest setting up a follow-up meeting?",
       "options": [
         "A) Make meeting again fast.",
         "B) Meeting tomorrow must.",
@@ -10240,11 +9393,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "How do you express appreciation for someone's help/support at work?",
-      "questionMl": "നിങ്ങളുടെ പിന്തുണയ്ക്ക് നന്ദി എന്ന് എങ്ങനെ പറയാം?",
+      "question": "How do you thank a team member for helping you at work?",
       "options": [
         "A) Thank you for your support.",
-        "B) Support is good.",
+        "B) Support is okay.",
         "C) You helped me fine.",
         "D) No support needed."
       ],
@@ -10252,8 +9404,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "What do you say to show appreciation for advice or constructive evaluation received?",
-      "questionMl": "നിങ്ങളുടെ അഭിപ്രായത്തിന്/അവലോകനത്തിന് നന്ദി എന്ന് എങ്ങനെ പറയാം?",
+      "question": "What polite sentence thanks a manager for helpful advice on your work?",
       "options": [
         "A) Feedback not needed.",
         "B) I appreciate your feedback.",
@@ -10264,8 +9415,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "Correct the mistake: \"Send report quickly.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"Send report quickly.\"",
+      "question": "Which professional request should replace 'Send report quickly.'?",
       "options": [
         "A) Report send quick fast.",
         "B) Send quick report now.",
@@ -10276,8 +9426,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "Correct the mistake: \"I finish tomorrow.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"I finish tomorrow.\"",
+      "question": "Correct the future statement: 'I finish tomorrow.'",
       "options": [
         "A) I finish iting tomorrow.",
         "B) Tomorrow I finish done.",
@@ -10288,8 +9437,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "Correct the mistake: \"Meeting now.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"Meeting now.\"",
+      "question": "Correct the broken sentence: 'Meeting now.'",
       "options": [
         "A) The meeting is starting now.",
         "B) Now meeting happen.",
@@ -10300,8 +9448,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 14,
-      "question": "Correct the mistake: \"I completed just now.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"I completed just now.\"",
+      "question": "Correct the broken sentence: 'I completed just now.'",
       "options": [
         "A) I complete just now done.",
         "B) I have just completed it.",
@@ -10312,8 +9459,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "Correct the mistake: \"Give file.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"Give file.\"",
+      "question": "Which polite office request should replace 'Give file.'?",
       "options": [
         "A) File give fast.",
         "B) Giving file to me.",
@@ -10324,8 +9470,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "What phrase means \"I will handle/manage this task\"?",
-      "questionMl": "\"ഞാൻ ഈ കാര്യം ഏറ്റെടുത്ത് ചെയ്തോളാം\" എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Which workplace phrase means 'I will handle this task myself'?",
       "options": [
         "A) I don't know it.",
         "B) You do it yourself.",
@@ -10336,8 +9481,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "What phrase means \"I will give you the latest information/status\"?",
-      "questionMl": "\"ഞാൻ പുതിയ വിവരങ്ങൾ നിങ്ങളെ അറിയിക്കാം\" എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Which phrase means 'I will share the latest progress with you'?",
       "options": [
         "A) I'll update you.",
         "B) I'll forget you.",
@@ -10348,8 +9492,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "What phrase means \"I will find the answer/information and reply to you later\"?",
-      "questionMl": "\"ഞാൻ അന്വേഷിച്ച ശേഷം നിങ്ങളെ തിരികെ അറിയിക്കാം\" എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Which phrase means 'I will check the details and reply to you later'?",
       "options": [
         "A) Go away now.",
         "B) I'll get back to you.",
@@ -10360,8 +9503,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 19,
-      "question": "What word refers to a person who works in the same organization as you?",
-      "questionMl": "നിങ്ങളോടൊപ്പം ജോലി ചെയ്യുന്ന സഹപ്രവർത്തകനെ എന്ത് വിളിക്കുന്നു?",
+      "question": "Which word refers to a person who works alongside you in the same office?",
       "options": [
         "A) Customer",
         "B) Waiter",
@@ -10372,8 +9514,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 20,
-      "question": "What word refers to a business customer or buyer of services in an office context?",
-      "questionMl": "ഓഫീസ് സേവനങ്ങൾ സ്വീകരിക്കുന്ന വ്യക്തിയെ/സ്ഥാപനത്തെ എന്ത് വിളിക്കുന്നു?",
+      "question": "Which word refers to an outside person or company that buys your firm's services?",
       "options": [
         "A) Cashier",
         "B) Driver",
@@ -10384,20 +9525,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 21,
-      "question": "What power phrase means \"following the decided schedule or strategy\"?",
-      "questionMl": "\"തീരുമാനിച്ച പ്ലാൻ അനുസരിച്ച്...\" എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Complete the workplace phrase meaning 'following the agreed schedule or strategy': '_____ the plan, we launch next Monday.'",
       "options": [
-        "A) According to the plan...",
-        "B) Out of plan...",
-        "C) No plan made...",
-        "D) Against the plan..."
+        "A) According to",
+        "B) Outside of",
+        "C) Against",
+        "D) Without"
       ],
       "correctIndex": 0
     },
     {
       "id": 22,
-      "question": "How do you propose discussing an issue together with a team?",
-      "questionMl": "നമുക്ക് ഇതിനെക്കുറിച്ച് ചർച്ച ചെയ്യാം എന്ന് എങ്ങനെ പറയാം?",
+      "question": "How do you invite teammates to talk through an issue together?",
       "options": [
         "A) Don't discuss this.",
         "B) Let's discuss this.",
@@ -10408,8 +9547,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 23,
-      "question": "What do you say to agree positively with a colleague's suggestion?",
-      "questionMl": "സഹപ്രവർത്തകന്റെ നല്ല നിർദ്ദേശത്തോട് യോജിക്കാൻ എന്ത് പറയാം?",
+      "question": "What do you say to support a colleague's helpful proposal?",
       "options": [
         "A) Bad idea this.",
         "B) Why telling ideas?",
@@ -10420,8 +9558,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "Fill in the blank: \"We are making good _____ on this project.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"ഞങ്ങൾ ഈ പ്രോജക്റ്റിൽ നല്ല പുരോഗതി കൈവരിക്കുന്നുണ്ട്.\"",
+      "question": "Fill in the blank: 'We are making good _____ on this project.'",
       "options": [
         "A) delay",
         "B) mistake",
@@ -10432,20 +9569,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 25,
-      "question": "Complete the sentence: \"Please send the email as _____ as possible.\"",
-      "questionMl": "വാചകം പൂർത്തിയാക്കുക:",
+      "question": "Complete the polite urgency phrase: 'Please send the email as _____ as possible.'",
       "options": [
         "A) soon",
         "B) fastly",
-        "C) early",
-        "D) quick"
+        "C) quickness",
+        "D) sooner"
       ],
       "correctIndex": 0
     },
     {
       "id": 26,
-      "question": "Fill in the blank: \"Keep me _____ on the project status.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"പ്രോജക്റ്റിന്റെ സ്ഥിതിവിവരങ്ങൾ എന്നെ അറിയിച്ചുകൊണ്ടിരിക്കുക.\"",
+      "question": "Fill in the blank: 'Keep me _____ on the project status.'",
       "options": [
         "A) updating",
         "B) updated",
@@ -10456,8 +9591,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "Which word refers to a visual talk using slides or speech at work?",
-      "questionMl": "സ്ലൈഡുകളും മറ്റും ഉപയോഗിച്ച് നടത്തുന്ന അവതരണത്തെ എന്ത് വിളിക്കുന്നു?",
+      "question": "Which word refers to a formal talk with slides given to a team or client?",
       "options": [
         "A) Receipt",
         "B) Passport",
@@ -10468,8 +9602,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "Complete the phrase: \"Let's work _____ to complete this project.\"",
-      "questionMl": "വാചകം പൂർത്തിയാക്കുക: \"ഈ പ്രോജക്റ്റ് പൂർത്തിയാക്കാൻ നമുക്ക് ഒരുമിച്ച് പ്രവർത്തിക്കാം.\"",
+      "question": "Complete the teamwork sentence: 'Let's work _____ to complete this project.'",
       "options": [
         "A) single",
         "B) alone",
@@ -10480,8 +9613,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "What term refers to a target goal set for sales or performance?",
-      "questionMl": "വിൽപ്പനയിലോ പെർഫോമൻസിലോ കൈവരിക്കേണ്ട ലക്ഷ്യത്തെ എന്ത് വിളിക്കുന്നു?",
+      "question": "Which word refers to a goal set for sales or team performance?",
       "options": [
         "A) Target",
         "B) Menu",
@@ -10492,12 +9624,11 @@ const QUIZ_BANK = {
     },
     {
       "id": 30,
-      "question": "How do you politely decline an invitation to a meeting due to a schedule conflict?",
-      "questionMl": "മറ്റൊരു തിരക്കുള്ളതുകൊണ്ട് ഒരു മീറ്റിംഗിൽ പങ്കെടുക്കാൻ കഴിയില്ലെന്ന് മാന്യമായി അറിയിക്കാൻ:",
+      "question": "How do you politely decline a meeting invitation when you have a schedule conflict?",
       "options": [
         "A) I cannot come because I don't want to.",
         "B) I apologize, but I have a prior commitment at that time.",
-        "C) No, I am very busy.",
+        "C) No, leave me alone.",
         "D) Meeting is cancelled by me."
       ],
       "correctIndex": 1
@@ -10506,8 +9637,7 @@ const QUIZ_BANK = {
   "30": [
     {
       "id": 1,
-      "question": "What conversation connector is used to introduce a new topic naturally into speech?",
-      "questionMl": "സംഭാഷണത്തിനിടെ ഒരു പുതിയ വിഷയം സ്വാഭാവികമായി അവതരിപ്പിക്കാൻ ഏത് ഫ്രെയ്സ് ഉപയോഗിക്കാം?",
+      "question": "Which phrase naturally introduces a new or related topic during a chat?",
       "options": [
         "A) Stop now...",
         "B) No more topic...",
@@ -10518,20 +9648,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "What power phrase is used to emphasize a real fact or truth?",
-      "questionMl": "ഒരു യഥാർത്ഥ വസ്തുത ഊന്നിപ്പറയാൻ ഏത് ഫ്രെയ്സ് ഉപയോഗിക്കാം?",
+      "question": "Complete the office reply to emphasize a completed fact: 'Yes, I have finished the report. _____, I sent it this morning.'",
       "options": [
-        "A) In fake...",
-        "B) Out of truth...",
-        "C) Not fact...",
-        "D) In fact..."
+        "A) Not really",
+        "B) Tomorrow",
+        "C) Never",
+        "D) In fact"
       ],
       "correctIndex": 3
     },
     {
       "id": 3,
-      "question": "What phrase is used to show that an answer relies on specific conditions or circumstances?",
-      "questionMl": "ഒരു കാര്യം സാഹചര്യങ്ങളെ ആശ്രയിച്ചിരിക്കുന്നു എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Which phrase shows that an answer relies on specific circumstances?",
       "options": [
         "A) It depends...",
         "B) It is fixed...",
@@ -10542,8 +9670,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "What phrase means \"certainly\" or \"without doubt\"?",
-      "questionMl": "\"തീർച്ചയായും\" എന്ന് പറയാൻ ഉപയോഗിക്കുന്ന ലളിതമായ വാചകം ഏതാണ്?",
+      "question": "Which short reply clearly means 'yes, certainly'?",
       "options": [
         "A) Never at all.",
         "B) Of course.",
@@ -10554,8 +9681,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "How do you politely respond when someone apologizes or thanks you?",
-      "questionMl": "\"പ്രശ്നമില്ല\" അല്ലെങ്കിൽ \"സാരമില്ല\" എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "How do you reply warmly when someone thanks you or says sorry for a small delay?",
       "options": [
         "A) Big problem.",
         "B) Don't talk.",
@@ -10566,8 +9692,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "How do you express complete agreement with someone's opinion?",
-      "questionMl": "ഞാൻ നിങ്ങളോട് പൂർണ്ണമായും യോജിക്കുന്നു എന്ന് എങ്ങനെ പറയാം?",
+      "question": "How do you express full agreement with a speaker's point?",
       "options": [
         "A) I am disagreeing always.",
         "B) You are wrong.",
@@ -10578,8 +9703,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "How do you politely state that you have a different perspective?",
-      "questionMl": "എനിക്ക് വ്യത്യസ്തമായ ഒരു അഭിപ്രായമുണ്ട് എന്ന് എങ്ങനെ പറയാം?",
+      "question": "How do you politely state that you hold a different view?",
       "options": [
         "A) I have a different opinion.",
         "B) You know nothing.",
@@ -10590,8 +9714,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "What do you say to compliment someone on asking a clever or relevant question?",
-      "questionMl": "അത് നല്ലൊരു ചോദ്യമാണ് എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "What compliment praises someone for asking a thoughtful question?",
       "options": [
         "A) Bad question asked.",
         "B) That's a good question.",
@@ -10602,8 +9725,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "Correct the mistake: \"I no understand.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"I no understand.\"",
+      "question": "Correct the mistake: 'I no understand.'",
       "options": [
         "A) I not understanding.",
         "B) Me no understand.",
@@ -10614,8 +9736,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "Correct the mistake: \"He go yesterday.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"He go yesterday.\"",
+      "question": "Correct the mistake: 'He go yesterday.'",
       "options": [
         "A) He goings yesterday.",
         "B) Yesterday he go.",
@@ -10626,8 +9747,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "Correct the mistake: \"I have went there.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"I have went there.\"",
+      "question": "Correct the mistake: 'I have went there.'",
       "options": [
         "A) I have gone there.",
         "B) I have go there.",
@@ -10638,8 +9758,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 12,
-      "question": "Correct the mistake: \"I am agree.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"I am agree.\"",
+      "question": "Correct the mistake: 'I am agree.'",
       "options": [
         "A) I agreeing am.",
         "B) I agree.",
@@ -10650,8 +9769,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "Correct the mistake: \"Explain me.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"Explain me.\"",
+      "question": "Correct the mistake: 'Explain me.'",
       "options": [
         "A) Explain me it.",
         "B) Me explain doing.",
@@ -10662,8 +9780,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 14,
-      "question": "What power phrase is used to show that you find something intriguing or engaging?",
-      "questionMl": "അത് രസകരമായിരിക്കുന്നു എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "How do you show genuine interest when a friend tells you engaging news?",
       "options": [
         "A) That's boring.",
         "B) I don't care.",
@@ -10674,8 +9791,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "How do you politely express disagreement with a statement?",
-      "questionMl": "ഞാൻ അങ്ങനെ കരുതുന്നില്ല എന്ന് മര്യാദയോടെ എങ്ങനെ പറയാം?",
+      "question": "How do you disagree gently in a conversation?",
       "options": [
         "A) I don't think so.",
         "B) You lie.",
@@ -10686,32 +9802,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "What word means \"the ability to speak a language smoothly and easily\"?",
-      "questionMl": "ഒരു ഭാഷ തടസ്സമില്ലാതെ ഒഴുക്കോടെ സംസാരിക്കാനുള്ള കഴിവിനെ എന്ത് വിളിക്കുന്നു?",
+      "question": "Which word means 'the ability to speak a language smoothly, naturally, and easily'?",
       "options": [
-        "A) Grammar",
+        "A) Spelling",
         "B) Fluency",
-        "C) Vocabulary",
-        "D) Spelling"
+        "C) Hesitation",
+        "D) Grammar"
       ],
       "correctIndex": 1
     },
     {
       "id": 17,
-      "question": "Complete the phrase: \"In my opinion, communication is more important than _____.\"",
-      "questionMl": "വാചകം പൂർത്തിയാക്കുക: \"എന്റെ അഭിപ്രായത്തിൽ, ഗ്രാമറിനേക്കാൾ പ്രധാനമാണ് ആശയവിനിമയം.\"",
+      "question": "Complete the idea: 'In my opinion, communication is more important than memorizing isolated _____.'",
       "options": [
-        "A) food",
-        "B) sleep",
-        "C) grammar",
-        "D) travel"
+        "A) luggage",
+        "B) tickets",
+        "C) rules",
+        "D) menus"
       ],
       "correctIndex": 2
     },
     {
       "id": 18,
-      "question": "What word refers to a feeling of self-assurance arising from one's appreciation of one's own abilities?",
-      "questionMl": "ആത്മവിശ്വാസം എന്നതിനെ ഇംഗ്ലീഷിൽ എന്ത് വിളിക്കുന്നു?",
+      "question": "Which word refers to feeling sure of your ability to communicate?",
       "options": [
         "A) Hesitation",
         "B) Fear",
@@ -10722,8 +9835,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 19,
-      "question": "Fill in the blank: \"No problem. _____ your time.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"സാരമില്ല, സമയം എടുത്തോളൂ.\"",
+      "question": "Fill in the blank: 'No problem. _____ your time.'",
       "options": [
         "A) Take",
         "B) Taking",
@@ -10734,8 +9846,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 20,
-      "question": "What phrase is used when offering to make something clear to the listener?",
-      "questionMl": "ഞാൻ ഇത് വിശദീകരിക്കാം എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Which phrase politely offers to make a confusing point clearer?",
       "options": [
         "A) Don't ask me.",
         "B) Let me explain.",
@@ -10746,8 +9857,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 21,
-      "question": "Complete the conversation: A: \"Is there a supermarket nearby?\" B: \"Yes, _____ one opposite the station.\"",
-      "questionMl": "സംഭാഷണം പൂർത്തിയാക്കുക:",
+      "question": "Complete the conversation: 'Is there a supermarket nearby?' -> 'Yes, _____ one opposite the station.'",
       "options": [
         "A) is",
         "B) here",
@@ -10758,8 +9868,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 22,
-      "question": "Choose the correct phrase for expressing a personal view:",
-      "questionMl": "നിങ്ങളുടെ കാഴ്ചപ്പാട് അവതരിപ്പിക്കാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Choose the natural phrase for introducing your own viewpoint:",
       "options": [
         "A) Out of my view...",
         "B) No view I have...",
@@ -10770,32 +9879,29 @@ const QUIZ_BANK = {
     },
     {
       "id": 23,
-      "question": "Fill in the blank: \"In fact, I have _____ completed the course.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"വാസ്തവത്തിൽ, ഞാൻ ഇതിനകം കോഴ്സ് പൂർത്തിയാക്കിയിട്ടുണ്ട്.\"",
+      "question": "Fill in the blank: 'In fact, I have _____ completed the training programme.'",
       "options": [
         "A) already",
         "B) never",
-        "C) not",
-        "D) future"
+        "C) yesterday",
+        "D) tomorrow"
       ],
       "correctIndex": 0
     },
     {
       "id": 24,
-      "question": "What does \"opportunity\" mean?",
-      "questionMl": "\"Opportunity\" എന്നാൽ എന്ത്?",
+      "question": "What does 'opportunity' mean?",
       "options": [
-        "A) A mistake",
-        "B) A set of circumstances that makes it possible to do something / A chance",
-        "C) A problem",
-        "D) A delay"
+        "A) A spelling error",
+        "B) A favourable chance to do or achieve something",
+        "C) A road accident",
+        "D) A traffic delay"
       ],
       "correctIndex": 1
     },
     {
       "id": 25,
-      "question": "What word means \"a conclusion reached after consideration\"?",
-      "questionMl": "ഒരു തീരുമാനത്തെ/തീർപ്പിനെ ഇംഗ്ലീഷിൽ എന്ത് വിളിക്കുന്നു?",
+      "question": "Which word means 'a firm choice made after thinking about options'?",
       "options": [
         "A) Problem",
         "B) Question",
@@ -10806,8 +9912,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "What word refers to a means of solving a problem or dealing with a difficult situation?",
-      "questionMl": "ഒരു പ്രശ്നത്തിനുള്ള പരിഹാരത്തെ എന്ത് വിളിക്കുന്നു?",
+      "question": "Which word means 'an effective answer or fix for a problem'?",
       "options": [
         "A) Challenge",
         "B) Conflict",
@@ -10818,20 +9923,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "What word means \"a testing or difficult task/situation\"?",
-      "questionMl": "ഒരു വെല്ലുവിളിയെ ഇംഗ്ലീഷിൽ എന്ത് വിളിക്കുന്നു?",
+      "question": "Which word means 'a difficult task or situation that tests your skills'?",
       "options": [
         "A) Challenge",
         "B) Agreement",
         "C) Solution",
-        "D) Opinion"
+        "D) Menu"
       ],
       "correctIndex": 0
     },
     {
       "id": 28,
-      "question": "Complete the polite response: \"Thank you for helping me.\" → \"_____. It was my pleasure.\"",
-      "questionMl": "പ്രതികരണം പൂർത്തിയാക്കുക:",
+      "question": "Complete the warm reply: 'Thank you for helping me.' -> '_____. It was my pleasure.'",
       "options": [
         "A) Not helping",
         "B) No problem",
@@ -10842,8 +9945,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "Choose the option that correctly combines polite English and natural expression:",
-      "questionMl": "മര്യാദയുള്ളതും സ്വാഭാവികവുമായ ശരിയായ ഇംഗ്ലീഷ് വാചകം തിരഞ്ഞെടുക്കുക:",
+      "question": "Which question naturally shifts the topic to ask about someone's recent job interview?",
       "options": [
         "A) Tell interview fast.",
         "B) Interview happened how?",
@@ -10854,13 +9956,12 @@ const QUIZ_BANK = {
     },
     {
       "id": 30,
-      "question": "What is the ultimate goal of real-life English communication?",
-      "questionMl": "വാസ്തവ ജീവിതത്തിലെ ഇംഗ്ലീഷ് ആശയവിനിമയത്തിന്റെ അന്തിമ ലക്ഷ്യം എന്താണ്?",
+      "question": "Complete the office exchange: Manager: 'We have a client meeting tomorrow.' Employee: '_____. I'll be ready.'",
       "options": [
-        "A) To memorize grammar rules without speaking",
-        "B) To speak as fast as possible with errors",
-        "C) To avoid talking to people",
-        "D) To speak naturally and confidently without translating mentally from Malayalam"
+        "A) No way",
+        "B) I am agree",
+        "C) Explain me",
+        "D) No problem"
       ],
       "correctIndex": 3
     }
@@ -10868,11 +9969,10 @@ const QUIZ_BANK = {
   "31": [
     {
       "id": 1,
-      "question": "Instead of the basic phrase \"Very good\", what natural expression can you use?",
-      "questionMl": "\"Very good\" എന്നതിന് പകരം ഉപയോഗിക്കാവുന്ന സ്വാഭാവികമായ ഇംഗ്ലീഷ് ശൈലി ഏതാണ്?",
+      "question": "Instead of repeating 'Very good', which natural spoken expression shows genuine enthusiasm?",
       "options": [
         "A) That's awesome!",
-        "B) Very fine.",
+        "B) Very fine good.",
         "C) Too much good.",
         "D) Much better good."
       ],
@@ -10880,8 +9980,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "What is a more natural spoken expression for \"Okay\"?",
-      "questionMl": "\"Okay\" എന്നതിന് പകരം കൂടുതൽ സ്വാഭാവികമായി എന്താണ് പറയാൻ സാധിക്കുക?",
+      "question": "What is a natural everyday alternative to simply saying 'Okay' when agreeing to a plan?",
       "options": [
         "A) Is good.",
         "B) Sounds good.",
@@ -10892,8 +9991,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 3,
-      "question": "How do native speakers naturally say \"Wait\" when asking for a brief moment?",
-      "questionMl": "\"Wait\" എന്ന് പറയുന്നതിന് പകരം ഒരു നിമിഷം കാത്തുനിൽക്കാൻ ഏത് ശൈലി ഉപയോഗിക്കാം?",
+      "question": "How do fluent speakers naturally say 'Wait' when asking someone to pause briefly?",
       "options": [
         "A) Stop walking.",
         "B) Standing there.",
@@ -10904,8 +10002,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "Instead of saying \"I don't know\", what polite phrase can you use?",
-      "questionMl": "\"I don't know\" എന്നതിന് പകരം ഉപയോഗിക്കാവുന്ന മര്യാദയുള്ള വാചകം ഏതാണ്?",
+      "question": "Instead of saying a blunt 'I don't know', what softer natural phrase can you use?",
       "options": [
         "A) I don't care.",
         "B) No knowledge me.",
@@ -10916,8 +10013,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "What is an expressive way to say \"Thank you\" to show deep appreciation?",
-      "questionMl": "\"Thank you\" എന്നതിന് പകരം കൃതജ്ഞത പ്രകടിപ്പിക്കാൻ ഉപയോഗിക്കുന്ന വാചകം ഏതാണ്?",
+      "question": "Which natural phrase expresses warm gratitude in everyday and workplace speech?",
       "options": [
         "A) I appreciate it.",
         "B) Thanks done.",
@@ -10928,8 +10024,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "What is a natural way to say \"Come quickly / Come fast\"?",
-      "questionMl": "\"Come quickly\" എന്നതിന് പകരം എന്താണ് പറയേണ്ടത്?",
+      "question": "What is a natural spoken alternative to 'Come fast'?",
       "options": [
         "A) Run fastly.",
         "B) Hurry up!",
@@ -10940,8 +10035,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "What expression means \"I understand / I comprehend\"?",
-      "questionMl": "\"എനിക്ക് മനസ്സിലായി\" എന്ന് പറയാൻ ഉപയോഗിക്കുന്ന നാച്വറൽ ശൈലി ഏതാണ്?",
+      "question": "Which short casual phrase means 'I understand / I've understood what you told me'?",
       "options": [
         "A) Catch it.",
         "B) Take it.",
@@ -10952,8 +10046,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "What casual expression is used to say \"It's okay / Don't worry about it\"?",
-      "questionMl": "\"പ്രശ്നമില്ല / സാരമില്ല\" എന്ന് പറയാൻ ഉപയോഗിക്കുന്ന കാഷ്വൽ ശൈലി ഏതാണ്?",
+      "question": "Which casual expression means 'It's completely fine; don't feel bad about it'?",
       "options": [
         "A) No fear.",
         "B) Worry not.",
@@ -10964,8 +10057,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "Which conversation filler is used while considering or thinking about an answer?",
-      "questionMl": "ചിന്തിക്കുമ്പോഴും കാര്യങ്ങൾ പ്ലാൻ ചെയ്യുമ്പോഴും ഉപയോഗിക്കുന്ന സംഭാഷണ ഫില്ലർ ഏതാണ്?",
+      "question": "Which conversation starter gives you a brief moment to think before answering a question?",
       "options": [
         "A) Well...",
         "B) Stop...",
@@ -10976,68 +10068,62 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "What conversation filler is used to state a fact or truth?",
-      "questionMl": "ഒരു കാര്യത്തിന്റെ സത്യാവസ്ഥ വെളിപ്പെടുത്തുമ്പോൾ ഉപയോഗിക്കുന്ന ഫില്ലർ ഏതാണ്?",
+      "question": "Which word naturally introduces a polite correction or true detail: '_____, I already changed my plan.'?",
       "options": [
-        "A) Fake...",
-        "B) Actually...",
-        "C) Lie...",
-        "D) Wrongly..."
+        "A) Fake",
+        "B) Actually",
+        "C) Sadly never",
+        "D) Wrongly"
       ],
       "correctIndex": 1
     },
     {
       "id": 11,
-      "question": "What filler is used to share something truthful and candid?",
-      "questionMl": "\"സത്യമായി പറഞ്ഞാൽ...\" എന്ന് വ്യക്തമാക്കാൻ ഏത് പദം ഉപയോഗിക്കാം?",
+      "question": "Which opening word signals that you are about to share a candid, truthful feeling: '_____, I was nervous at first.'?",
       "options": [
-        "A) Dishonestly...",
-        "B) Cheat...",
-        "C) Honestly...",
-        "D) Doubt..."
+        "A) Dishonestly",
+        "B) Secretly wrong",
+        "C) Honestly",
+        "D) Doubtfully"
       ],
       "correctIndex": 2
     },
     {
       "id": 12,
-      "question": "What filler is used to explain the main point or core idea simply?",
-      "questionMl": "\"അടിസ്ഥാനപരമായി പറയുകയാണെങ്കിൽ...\" എന്ന് വ്യക്തമാക്കാൻ ഏത് ഫില്ലർ ഉപയോഗിക്കാം?",
+      "question": "Which opening word summarizes the main point simply: '_____, we just need daily practice.'?",
       "options": [
-        "A) Hard...",
-        "B) Complex...",
-        "C) Tough...",
-        "D) Basically..."
+        "A) Hardly",
+        "B) Complexly",
+        "C) Toughly",
+        "D) Basically"
       ],
       "correctIndex": 3
     },
     {
       "id": 13,
-      "question": "What power phrase filler helps keep a casual connection with the listener?",
-      "questionMl": "\"നിങ്ങൾക്ക് അറിയാമല്ലോ...\" എന്ന് സ്വാഭാവികമായി സംഭാഷണത്തിൽ ചേർക്കാൻ ഏത് ഫ്രെയ്സ് ഉപയോഗിക്കുന്നു?",
+      "question": "Complete the conversational remark: '_____, everyone learns English at a slightly different pace.'",
       "options": [
-        "A) You know...",
-        "B) You know not...",
-        "C) Don't know...",
-        "D) Know you..."
+        "A) You know",
+        "B) You know not",
+        "C) Don't know",
+        "D) Know you"
       ],
       "correctIndex": 0
     },
     {
       "id": 14,
-      "question": "What filler is used to clarify or rephrase what you intended to say?",
-      "questionMl": "\"ഞാൻ ഉദ്ദേശിച്ചത് എന്തെന്നാൽ...\" എന്ന് പറയാൻ ഏത് ശൈലി ഉപയോഗിക്കുന്നു?",
+      "question": "Which phrase clarifies what you really intended to say: '_____, we can try again tomorrow.'?",
       "options": [
-        "A) I say...",
-        "B) I mean...",
-        "C) I call...",
-        "D) I shout..."
+        "A) I shout",
+        "B) I mean",
+        "C) I call",
+        "D) I silent"
       ],
       "correctIndex": 1
     },
     {
       "id": 15,
-      "question": "What natural reaction shows shock or disbelief at surprising news?",
-      "questionMl": "വിശ്വസിക്കാൻ പ്രയാസമുള്ള കാര്യങ്ങൾ കേൾക്കുമ്പോൾ ഉപയോഗിക്കുന്ന പ്രതികരണം ഏതാണ്?",
+      "question": "Which natural reaction expresses surprise or disbelief at astonishing good news?",
       "options": [
         "A) Go away!",
         "B) Yes way!",
@@ -11048,8 +10134,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "How do you express strong emphatic agreement instead of just saying \"Yes\"?",
-      "questionMl": "\"Yes\" എന്നതിന് പകരം തീർച്ചയായും യോജിക്കുന്നു എന്ന് പറയാൻ ഏത് വാക്ക് ഉപയോഗിക്കാം?",
+      "question": "How can you express strong, natural agreement instead of just saying 'Yes'?",
       "options": [
         "A) Never.",
         "B) No.",
@@ -11060,8 +10145,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "What phrase means \"Go ahead and do it confidently\"?",
-      "questionMl": "\"ധൈര്യമായി മുന്നോട്ട് പോയി ചെയ്യൂ\" എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Which encouraging phrase means 'Yes, do it with confidence!'?",
       "options": [
         "A) Go for it.",
         "B) Go back.",
@@ -11072,8 +10156,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "What casual phrase means \"It was my mistake\"?",
-      "questionMl": "\"എന്റെ തെറ്റാണ്\" എന്ന് സ്വയം ഏറ്റുപറയാൻ കാഷ്വലായി ഉപയോഗിക്കുന്ന വാചകം ഏതാണ്?",
+      "question": "Which short casual phrase admits a small mistake in a friendly way?",
       "options": [
         "A) My good.",
         "B) My bad.",
@@ -11084,11 +10167,10 @@ const QUIZ_BANK = {
     },
     {
       "id": 19,
-      "question": "What phrase means \"I am fully prepared and ready\"?",
-      "questionMl": "\"ഞാൻ പൂർണ്ണമായും തയ്യാറാണ്\" എന്ന് പറയാൻ ഏത് ശൈലി ഉപയോഗിക്കാം?",
+      "question": "Which casual phrase means 'I am completely ready / I don't need anything else'?",
       "options": [
         "A) I'm sleeping.",
-        "B) I'm going.",
+        "B) I'm late.",
         "C) I'm all set.",
         "D) I'm confused."
       ],
@@ -11096,20 +10178,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 20,
-      "question": "What phrase means \"I am currently traveling / on my destination route\"?",
-      "questionMl": "\"ഞാൻ വരുന്ന വഴിയിലാണ്\" എന്ന് അറിയിക്കാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Which phrase tells someone that a suggested meeting time suits you well?",
       "options": [
-        "A) I'm at home.",
-        "B) I'm sleeping.",
-        "C) I'm stopped.",
-        "D) I'm on my way."
+        "A) Works not me.",
+        "B) Time bad.",
+        "C) No works.",
+        "D) That works for me."
       ],
       "correctIndex": 3
     },
     {
       "id": 21,
-      "question": "In a professional context, what phrase means \"I will check and provide details later\"?",
-      "questionMl": "പ്രൊഫഷണലായി \"ഞാൻ പരിശോധിച്ച ശേഷം പിന്നീട് വിവരങ്ങൾ അറിയിക്കാം\" എന്ന് എങ്ങനെ പറയാം?",
+      "question": "In a workplace message, which phrase means 'I will check the details and reply later'?",
       "options": [
         "A) I'll get back to you.",
         "B) Don't ask me.",
@@ -11120,8 +10200,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 22,
-      "question": "What professional phrase means \"Keep sharing updates with me\"?",
-      "questionMl": "\"പുതിയ വിവരങ്ങൾ എന്നെ അറിയിച്ചുകൊണ്ടിരിക്കുക\" എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Which workplace phrase asks a colleague to continue sending you updates?",
       "options": [
         "A) Don't send mail.",
         "B) Keep me posted.",
@@ -11132,8 +10211,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 23,
-      "question": "What phrase shows that a proposed plan sounds acceptable and good?",
-      "questionMl": "\"നല്ലൊരു പദ്ധതിയാണ് / എനിക്ക് സമ്മതമാണ്\" എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Which natural phrase shows that you enthusiastically accept a proposed idea or schedule?",
       "options": [
         "A) Bad plan.",
         "B) No planning.",
@@ -11144,44 +10222,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "Correct the mistake: \"Come fast.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"Come fast.\"",
+      "question": "What warm reaction congratulates a friend who just told you good news, like getting a new job?",
       "options": [
-        "A) Fast coming.",
-        "B) Speed run.",
-        "C) Come speed.",
-        "D) Hurry up!"
+        "A) Wait there.",
+        "B) Never mind.",
+        "C) Go back.",
+        "D) Good for you!"
       ],
       "correctIndex": 3
     },
     {
       "id": 25,
-      "question": "Correct the mistake: \"Wait.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"Wait.\"",
+      "question": "How do you express polite agreement with a logical point a colleague just made?",
       "options": [
-        "A) Hang on a second.",
-        "B) Wait line.",
-        "C) Stopping.",
-        "D) Wait there now."
+        "A) That makes sense.",
+        "B) No sense.",
+        "C) You wrong.",
+        "D) Stop now."
       ],
       "correctIndex": 0
     },
     {
       "id": 26,
-      "question": "Correct the mistake: \"Very good.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"Very good.\"",
+      "question": "Which natural closing encourages keeping contact after a friendly conversation?",
       "options": [
-        "A) Much good.",
-        "B) That's awesome!",
-        "C) Very much good.",
-        "D) Gooding."
+        "A) Never call.",
+        "B) Let's stay in touch.",
+        "C) Don't message.",
+        "D) Forget my name."
       ],
       "correctIndex": 1
     },
     {
       "id": 27,
-      "question": "Complete the phrase: \"Thanks for _____ me know.\"",
-      "questionMl": "വാചകം പൂർത്തിയാക്കുക: \"എന്നെ കാര്യം അറിയിച്ചതിന് നന്ദി.\"",
+      "question": "Complete the workplace thank-you phrase: 'Thanks for _____ me know.'",
       "options": [
         "A) making",
         "B) giving",
@@ -11192,8 +10266,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 28,
-      "question": "Complete the phrase: \"I'll look _____ it.\"",
-      "questionMl": "വാചകം പൂർത്തിയാക്കുക: \"ഞാൻ അത് പരിശോധിക്കാം.\"",
+      "question": "Complete the polite workplace offer to investigate a problem: 'I'll look _____ it right away.'",
       "options": [
         "A) onto",
         "B) over to",
@@ -11204,25 +10277,23 @@ const QUIZ_BANK = {
     },
     {
       "id": 29,
-      "question": "What natural reaction means \"How wonderful / impressive!\"?",
-      "questionMl": "\"അത്ഭുതകരം / വളരെയധികം കൊള്ളാം\" എന്ന് പറയാൻ ഏത് വാക്ക് ഉപയോഗിക്കാം?",
+      "question": "Which natural reaction responds warmly to great news?",
       "options": [
         "A) That's amazing!",
         "B) That's terrible!",
         "C) That's boring!",
-        "D) That's bad!"
+        "D) That's sad!"
       ],
       "correctIndex": 0
     },
     {
       "id": 30,
-      "question": "Complete the polite disagreement phrase: \"I see your point, _____\"",
-      "questionMl": "വാചകം പൂർത്തിയാക്കുക: \"നിങ്ങളുടെ അഭിപ്രായം എനിക്ക് മനസ്സിലാകുന്നു, പക്ഷേ...\"",
+      "question": "Complete the diplomatic disagreement: 'I see your point, _____ I think we need more time.'",
       "options": [
-        "A) and...",
-        "B) but...",
-        "C) so...",
-        "D) or..."
+        "A) and",
+        "B) but",
+        "C) because",
+        "D) so"
       ],
       "correctIndex": 1
     }
@@ -11230,8 +10301,7 @@ const QUIZ_BANK = {
   "32": [
     {
       "id": 1,
-      "question": "Instead of saying \"I think...\", what is an advanced professional phrase to state your opinion?",
-      "questionMl": "\"I think...\" എന്നതിന് പകരം സ്വന്തം അഭിപ്രായം പറയാൻ ഉപയോഗിക്കുന്ന അഡ്വാൻസ്ഡ് ശൈലി ഏതാണ്?",
+      "question": "Which polished phrase introduces a personal viewpoint more professionally than plain 'I think...'?",
       "options": [
         "A) My mind says...",
         "B) Brain thinking...",
@@ -11242,8 +10312,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 2,
-      "question": "Instead of saying \"I think yes\", what phrase expresses complete agreement?",
-      "questionMl": "\"ഞാൻ പൂർണ്ണമായും യോജിക്കുന്നു\" എന്ന് പറയാൻ ഏത് അഡ്വാൻസ്ഡ് ശൈലി ഉപയോഗിക്കാം?",
+      "question": "Which strong agreement expression upgrades a simple 'I think yes'?",
       "options": [
         "A) I agree yes.",
         "B) Thinking yes.",
@@ -11254,8 +10323,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 3,
-      "question": "Instead of \"I don't know\", what advanced expression means \"To the extent of my knowledge\"?",
-      "questionMl": "\"എനിക്ക് അറിയാവുന്നിടത്തോളം...\" എന്ന് പറയാൻ ഏത് അഡ്വാൻസ്ഡ് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Which fluent phrase shares information while showing the limit of your current knowledge?",
       "options": [
         "A) As far as I know...",
         "B) No knowledge...",
@@ -11266,8 +10334,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 4,
-      "question": "Instead of saying \"Maybe\", what phrase indicates that the answer depends on conditions?",
-      "questionMl": "\"സാഹചര്യങ്ങളെ ആശ്രയിച്ചിരിക്കുന്നു\" എന്ന് വ്യക്തമാക്കാൻ ഏത് ശൈലി ഉപയോഗിക്കാം?",
+      "question": "Which concise, natural reply handles a nuanced question where the answer changes by situation?",
       "options": [
         "A) Maybe yes no.",
         "B) It depends.",
@@ -11278,8 +10345,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 5,
-      "question": "Instead of saying \"Listen...\", what phrase is used to draw attention to the main point?",
-      "questionMl": "\"കാര്യം ഇതാണ്...\" എന്ന് സംഭാഷണത്തിൽ ശ്രദ്ധ തിരിക്കാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Which engaging phrase introduces the core issue in a discussion instead of 'Listen...'?",
       "options": [
         "A) Listen me...",
         "B) Ear give me...",
@@ -11290,8 +10356,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 6,
-      "question": "Instead of saying \"Because...\", what formal phrase introduces the primary reason?",
-      "questionMl": "\"പ്രധാന കാരണം എന്തെന്നാൽ...\" എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കാം?",
+      "question": "Which clear transition introduces a primary explanation instead of just 'Because...'?",
       "options": [
         "A) Because why...",
         "B) Reason is that why...",
@@ -11302,8 +10367,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 7,
-      "question": "Instead of saying \"Finally...\", what phrase is used to conclude a topic or presentation?",
-      "questionMl": "\"ചുരുക്കി പറഞ്ഞാൽ / ഉപസംഹരിക്കുകയാണെങ്കിൽ...\" എന്ന് പറയാൻ ഏത് ശൈലി ഉപയോഗിക്കാം?",
+      "question": "Which formal conclusion phrase summarizes your main points at the end of a talk?",
       "options": [
         "A) To sum up...",
         "B) Finish all...",
@@ -11314,8 +10378,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 8,
-      "question": "Instead of \"I want to say...\", what phrase expresses your desire to make a statement politely?",
-      "questionMl": "\"ഞാൻ പറയാൻ ആഗ്രഹിക്കുന്നത് എന്തെന്നാൽ...\" എന്ന് മര്യാദയോടെ എങ്ങനെ പറയാം?",
+      "question": "Which polished phrase frames an important point you want to express in a meeting?",
       "options": [
         "A) I tell want...",
         "B) What I'd like to say is...",
@@ -11326,8 +10389,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 9,
-      "question": "Instead of bluntly saying \"I think you're wrong\", how do you politely disagree?",
-      "questionMl": "\"നിങ്ങളുടെ അഭിപ്രായം എനിക്ക് മനസ്സിലാകുന്നുണ്ട്, പക്ഷേ...\" എന്ന് മര്യാദയോടെ എങ്ങനെ പറയാം?",
+      "question": "Instead of bluntly saying 'I think you're wrong', how do you disagree respectfully?",
       "options": [
         "A) You are wrong completely.",
         "B) Bad opinion yours.",
@@ -11338,8 +10400,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 10,
-      "question": "What conversation starter is used when sharing a candid, truthful feeling?",
-      "questionMl": "\"സത്യമായി പറഞ്ഞാൽ...\" എന്ന് പറയാൻ ഉപയോഗിക്കുന്ന അഡ്വാൻസ്ഡ് ശൈലി ഏതാണ്?",
+      "question": "Which conversation starter signals an honest personal reflection?",
       "options": [
         "A) Lie away...",
         "B) Fake opinion...",
@@ -11350,20 +10411,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 11,
-      "question": "What phrase means \"Whether you accept it as true or not, it is a fact\"?",
-      "questionMl": "\"വിശ്വസിച്ചാലും ഇല്ലെങ്കിലും...\" എന്ന് പറയാൻ ഏത് ഫ്രെയ്സ് ഉപയോഗിക്കുന്നു?",
+      "question": "Which expression introduces a surprising truth: '_____, I used to be afraid of speaking in public.'?",
       "options": [
-        "A) Believe it or not...",
-        "B) Don't believe...",
-        "C) Lie or truth...",
-        "D) Fake story..."
+        "A) Believe it or not",
+        "B) Don't believe",
+        "C) Lie or truth",
+        "D) Fake story"
       ],
       "correctIndex": 0
     },
     {
       "id": 12,
-      "question": "What phrase means \"When everything is taken into consideration / ultimately\"?",
-      "questionMl": "\"അവസാനം പ്രധാനപ്പെട്ടത്...\" എന്ന് ഉപസംഹാരമായി പറയാൻ ഏത് ശൈലി ഉപയോഗിക്കുന്നു?",
+      "question": "Which expression means 'ultimately, when everything is considered'?",
       "options": [
         "A) At night time...",
         "B) At the end of the day...",
@@ -11374,20 +10433,18 @@ const QUIZ_BANK = {
     },
     {
       "id": 13,
-      "question": "Which phrase is used to give your own personal perspective?",
-      "questionMl": "\"വ്യക്തിപരമായി പറയുകയാണെങ്കിൽ...\" എന്ന് പറയാൻ ഏത് വാക്ക് ഉപയോഗിക്കുന്നു?",
+      "question": "Which adverb neatly introduces your individual viewpoint: '_____, I prefer structured practice.'?",
       "options": [
-        "A) Publicly...",
-        "B) Everyone...",
-        "C) Personally...",
-        "D) Nobody..."
+        "A) Publicly",
+        "B) Everyone",
+        "C) Personally",
+        "D) Nobody"
       ],
       "correctIndex": 2
     },
     {
       "id": 14,
-      "question": "How do you introduce an opinion based on what you have experienced in life?",
-      "questionMl": "\"എന്റെ അനുഭവത്തിൽ നിന്ന്...\" എന്ന് പറയാൻ ഏത് ശൈലി ഉപയോഗിക്കാം?",
+      "question": "How do you ground an opinion in lessons you have actually lived through?",
       "options": [
         "A) From my eyes...",
         "B) From my brain...",
@@ -11398,8 +10455,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 15,
-      "question": "What phrase invites the speaker's personal viewpoint if requested?",
-      "questionMl": "\"എന്നോട് ചോദിക്കുകയാണെങ്കിൽ...\" എന്ന് പറയാൻ ഏത് ശൈലി ഉപയോഗിക്കുന്നു?",
+      "question": "Which conversational opener offers your candid view on a topic?",
       "options": [
         "A) If you ask me...",
         "B) Don't ask me...",
@@ -11410,8 +10466,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 16,
-      "question": "What phrase is used to state a firm personal conviction?",
-      "questionMl": "\"ഞാൻ ഉറച്ചു വിശ്വസിക്കുന്നു\" എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കുന്നു?",
+      "question": "Which phrase states a firm personal conviction?",
       "options": [
         "A) I weakly think...",
         "B) I strongly believe...",
@@ -11422,8 +10477,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 17,
-      "question": "What advanced phrase means \"As far as it affects or relates to me\"?",
-      "questionMl": "\"എന്നെ സംബന്ധിച്ചിടത്തോളം...\" എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കുന്നു?",
+      "question": "Which formal phrase means 'from my perspective / regarding my involvement'?",
       "options": [
         "A) As far as I go...",
         "B) Far away from me...",
@@ -11434,8 +10488,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 18,
-      "question": "What phrase means \"The way I interpret or analyze the situation\"?",
-      "questionMl": "\"ഞാൻ ഇതിനെ കാണുന്ന രീതിയിൽ...\" എന്ന് പറയാൻ ഏത് ഫ്രെയ്സ് ഉപയോഗിക്കുന്നു?",
+      "question": "Which phrase introduces how you interpret a situation?",
       "options": [
         "A) The eye I look...",
         "B) Seeing way my...",
@@ -11446,8 +10499,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 19,
-      "question": "How do you offer a polite request to clear up any misunderstanding in a meeting?",
-      "questionMl": "\"വ്യക്തത വരുത്താൻ എന്നെ അനുവദിക്കൂ\" എന്ന് പ്രൊഫഷണലായി എങ്ങനെ പറയാം?",
+      "question": "How do you politely offer to remove any confusion during a presentation?",
       "options": [
         "A) Allow me to clarify.",
         "B) Clear it now.",
@@ -11458,8 +10510,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 20,
-      "question": "How do you politely request to contribute a point to an ongoing discussion?",
-      "questionMl": "\"എനിക്ക് ഒരു കാര്യം കൂടി കൂട്ടിച്ചേർക്കാനുണ്ട്\" എന്ന് പ്രൊഫഷണലായി എങ്ങനെ പറയാം?",
+      "question": "How do you politely ask to contribute an extra point in a meeting?",
       "options": [
         "A) I will talk now.",
         "B) I'd like to add something.",
@@ -11470,8 +10521,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 21,
-      "question": "What compliment do you give when someone raises a thoughtful question in a presentation?",
-      "questionMl": "\"അതൊരു മികച്ച ചോദ്യമാണ്\" എന്ന് പറയാൻ ഏത് വാചകം ഉപയോഗിക്കുന്നു?",
+      "question": "How do you warmly praise an audience member for asking a thoughtful question?",
       "options": [
         "A) Bad question raised.",
         "B) Why this question?",
@@ -11482,8 +10532,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 22,
-      "question": "How do you thank someone for drawing attention to an important error or detail?",
-      "questionMl": "\"അത് ചൂണ്ടിക്കാണിച്ചതിന് നന്ദി\" എന്ന് പ്രൊഫഷണലായി എങ്ങനെ പറയാം?",
+      "question": "How do you thank a colleague graciously when they notice a helpful detail or oversight?",
       "options": [
         "A) Don't point details.",
         "B) Why pointing me?",
@@ -11494,8 +10543,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 23,
-      "question": "What phrase directs a team's energy toward resolving a problem rather than complaining?",
-      "questionMl": "\"നമുക്ക് പരിഹാരത്തിലേക്ക് ശ്രദ്ധ കേന്ദ്രീകരിക്കാം\" എന്ന് എങ്ങനെ പറയാം?",
+      "question": "Which constructive workplace phrase shifts a team from complaining to problem-solving?",
       "options": [
         "A) Let's focus on the solution.",
         "B) Focus on problem only.",
@@ -11506,8 +10554,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 24,
-      "question": "What informal idiom means \"To make a long story brief and get to the point\"?",
-      "questionMl": "\"ചുരുക്കത്തിൽ സംഗതി ഇതാണ്...\" എന്ന് പറയാൻ ഏത് ഇഡിയം ഉപയോഗിക്കാം?",
+      "question": "Which natural idiom condenses a detailed explanation into a quick summary?",
       "options": [
         "A) Big story long...",
         "B) Long story short...",
@@ -11518,8 +10565,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 25,
-      "question": "What word refers to a particular attitude or way of considering a matter?",
-      "questionMl": "കാഴ്ചപ്പാട് എന്ന അർത്ഥത്തിൽ വരുന്ന വാക്ക് ഏതാണ്?",
+      "question": "Which word means 'a particular way of thinking about or viewing a situation'?",
       "options": [
         "A) Receipt",
         "B) Platform",
@@ -11530,8 +10576,7 @@ const QUIZ_BANK = {
     },
     {
       "id": 26,
-      "question": "What word means \"the quality of always performing in a similar way or maintaining high standards\"?",
-      "questionMl": "സ്ഥിരത എന്ന അർത്ഥം വരുന്ന അഡ്വാൻസ്ഡ് വാക്ക് ഏതാണ്?",
+      "question": "Which word means 'showing steady, reliable effort day after day'?",
       "options": [
         "A) Delay",
         "B) Error",
@@ -11542,44 +10587,40 @@ const QUIZ_BANK = {
     },
     {
       "id": 27,
-      "question": "Correct the mistake: \"I think you're wrong.\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"I think you're wrong.\"",
+      "question": "Which professional phrase shows ownership when something goes wrong on your task?",
       "options": [
-        "A) I see your point, but...",
-        "B) You are wrong completely.",
-        "C) Bad opinion yours.",
-        "D) Shut up now."
+        "A) I'll take responsibility.",
+        "B) Blame the other team.",
+        "C) Not my problem ever.",
+        "D) Forget the issue."
       ],
       "correctIndex": 0
     },
     {
       "id": 28,
-      "question": "Correct the mistake: \"I want to say...\"",
-      "questionMl": "തെറ്റ് തിരുത്തുക: \"I want to say...\"",
+      "question": "Which polite phrase promises to check on an action item after a meeting?",
       "options": [
-        "A) Saying wish I have.",
-        "B) What I'd like to say is...",
-        "C) Wanting to tell.",
-        "D) I am tell want."
+        "A) Let me forgot.",
+        "B) I'll follow up on that.",
+        "C) Wait forever.",
+        "D) Nobody cares."
       ],
       "correctIndex": 1
     },
     {
       "id": 29,
-      "question": "Fill in the blank: \"At the end of the day, _____ matters.\"",
-      "questionMl": "വിട്ടഭാഗം പൂരിപ്പിക്കുക: \"അവസാനം പ്രധാനം ആത്മവിശ്വാസമാണ്.\"",
+      "question": "Fill in the blank: 'At the end of the day, daily _____ matters more than perfection.'",
       "options": [
         "A) fear",
         "B) worry",
-        "C) confidence",
+        "C) consistency",
         "D) hesitation"
       ],
       "correctIndex": 2
     },
     {
       "id": 30,
-      "question": "Complete the phrase: \"To sum up, practice makes _____.\"",
-      "questionMl": "വാചകം പൂർത്തിയാക്കുക: \"ചുരുക്കത്തിൽ, പരിശീലനം പുരോഗതിയിലേക്ക് നയിക്കുന്നു.\"",
+      "question": "Complete the confident closing statement: 'To sum up, practice makes _____.'",
       "options": [
         "A) problem",
         "B) failure",
@@ -11594,9 +10635,6 @@ const QUIZ_BANK = {
 if (typeof window !== 'undefined') {
   window.QUIZ_BANK = QUIZ_BANK;
 }
-if (typeof globalThis !== 'undefined') {
-  globalThis.QUIZ_BANK = QUIZ_BANK;
-}
 if (typeof module !== 'undefined' && module.exports) {
-  module.exports = { QUIZ_BANK };
+  module.exports = QUIZ_BANK;
 }

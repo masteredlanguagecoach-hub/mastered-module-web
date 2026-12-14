@@ -1,112 +1,3975 @@
 /**
- * Mastered Language Coach - 32-Mission Hindi Quiz Bank
- * Aligned with Official 32-Mission Curriculum (Missions.pdf, spec_report.md & curriculum.js)
- * Exactly 32 missions (keys "1" to "32"), 30 questions each = 960 questions total.
- * Schema: { id: 1..30, question: string, questionHindi: string, options: [string x 4], correctIndex: 0..3 }
- * Options prefixed with A), B), C), D). Balanced correctIndex (~25% each).
+ * Mastered Language Coach - 32-Module English Speaking & Grammar Quiz Bank (HIND TO ENG)
+ * Strictly aligned with Official 32-Module Curriculum
+ * Exactly 32 modules (keys "1" to "32"), 30 unique questions each = 960 questions total.
+ * Pure English grammar, vocabulary, mistake correction & spoken conversation questions (no translations).
+ * Schema: { id, question, options: [4], correctIndex: 0..3 }
  */
 const HINDI_QUIZ_BANK = {
   "1": [
     {
       "id": 1,
-      "question": "Translate the introduction: 'मेरा नाम राहुल है।' (My name is...)",
-      "questionHindi": "आत्म-परिचय का अनुवाद करें: 'मेरा नाम राहुल है।'",
+      "question": "Choose the grammatically correct way to introduce yourself: 'Hello! _____ Arjun.'",
       "options": [
-        "A) My name is Rahul.",
-        "B) I am name Rahul.",
-        "C) My name am Rahul.",
-        "D) I name is Rahul."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 2,
-      "question": "Translate where you are from: 'मैं दिल्ली से हूँ।' (I am from...)",
-      "questionHindi": "आप कहाँ से हैं यह बताने वाले वाक्य का अनुवाद करें: 'मैं दिल्ली से हूँ।'",
-      "options": [
-        "A) I am to Delhi.",
-        "B) I am from Delhi.",
-        "C) My place am Delhi.",
-        "D) I from Delhi."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
-      "options": [
-        "A) I am teacher.",
-        "B) I am an teacher.",
-        "C) I am a teacher.",
-        "D) My job teacher."
+        "A) I is",
+        "B) I are",
+        "C) I am",
+        "D) Me am"
       ],
       "correctIndex": 2
     },
     {
-      "id": 4,
-      "question": "Translate your hobby: 'मुझे किताबें पढ़ना पसंद है।' (I like reading...)",
-      "questionHindi": "अपने शौक का अनुवाद करें: 'मुझे किताबें पढ़ना पसंद है।'",
+      "id": 2,
+      "question": "Complete the self-introduction: 'I am _____ Delhi.'",
       "options": [
-        "A) My hobby reading books.",
-        "B) I am like reading books.",
-        "C) I reading books.",
-        "D) I like reading books."
+        "A) from",
+        "B) to",
+        "C) on",
+        "D) at"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 3,
+      "question": "Choose the correct possessive word: '_____ hometown is Jaipur.'",
+      "options": [
+        "A) I",
+        "B) My",
+        "C) Me",
+        "D) Am"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 4,
+      "question": "Fill in the blank with the right article: 'I work as _____ accountant in a firm.'",
+      "options": [
+        "A) a",
+        "B) my",
+        "C) at",
+        "D) an"
       ],
       "correctIndex": 3
     },
     {
       "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
+      "question": "Fix the common mistake: 'My name Priya.'",
       "options": [
-        "A) By profession",
-        "B) By hobby",
-        "C) By name",
-        "D) By goal"
+        "A) My name is Priya.",
+        "B) My name am Priya.",
+        "C) I name is Priya.",
+        "D) Mine name Priya."
       ],
       "correctIndex": 0
     },
     {
       "id": 6,
-      "question": "Choose the correct English phrase for 'मेरा लक्ष्य':",
-      "questionHindi": "'मेरा लक्ष्य' के लिए सही अंग्रेजी वाक्यांश चुनें:",
+      "question": "Which sentence uses the article 'a' correctly?",
       "options": [
-        "A) My hobby",
-        "B) My goal",
-        "C) My profession",
-        "D) My place"
+        "A) I am a engineer.",
+        "B) I am a software developer.",
+        "C) I am a artist.",
+        "D) I am a orange seller."
       ],
       "correctIndex": 1
     },
     {
       "id": 7,
-      "question": "Choose the correct English word for where you are from originally: 'मूल रूप से'",
-      "questionHindi": "मूल रूप से (where you are from) के लिए सही अंग्रेजी शब्द चुनें: 'मूल रूप से'",
+      "question": "Complete the sentence about where you live: 'I _____ in Mumbai now.'",
       "options": [
-        "A) Currently",
-        "B) Finally",
-        "C) Originally",
-        "D) Usually"
+        "A) lives",
+        "B) living",
+        "C) live",
+        "D) am live"
       ],
       "correctIndex": 2
     },
     {
       "id": 8,
-      "question": "Choose the correct English phrase for your free-time hobby: 'खाली समय'",
-      "questionHindi": "खाली समय के शौक (free-time hobby) के लिए सही अंग्रेजी वाक्यांश चुनें: 'खाली समय'",
+      "question": "Why do we say 'an honest person' instead of 'a honest person'?",
       "options": [
-        "A) Busy time",
-        "B) Work time",
-        "C) Goal time",
-        "D) Free time"
+        "A) Because 'honest' is a plural noun",
+        "B) Because 'honest' ends with a vowel",
+        "C) Because all adjectives take 'an'",
+        "D) Because the 'h' is silent, so it starts with a vowel sound"
       ],
       "correctIndex": 3
     },
     {
       "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
+      "question": "Why do we say 'a useful book' instead of 'an useful book'?",
+      "options": [
+        "A) Because 'useful' begins with a consonant 'you' sound",
+        "B) Because 'book' is singular",
+        "C) Because 'u' is always silent",
+        "D) Because 'useful' is an adjective"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 10,
+      "question": "Correct the sentence: 'I am teacher.'",
+      "options": [
+        "A) I is a teacher.",
+        "B) I am a teacher.",
+        "C) My am a teacher.",
+        "D) I are a teacher."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 11,
+      "question": "Which sentence correctly talks about a hobby?",
+      "options": [
+        "A) My hobby are cooking.",
+        "B) I hobby is cooking.",
+        "C) My hobby is cooking.",
+        "D) Mine hobby is cook."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 12,
+      "question": "Complete the polite greeting when meeting someone for the first time: 'I'm _____ to meet you.'",
+      "options": [
+        "A) nervously",
+        "B) nicely",
+        "C) hello",
+        "D) glad"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 13,
+      "question": "Fix the error: 'I are excited to learn English.'",
+      "options": [
+        "A) I am excited to learn English.",
+        "B) I is excited to learn English.",
+        "C) I be excited to learn English.",
+        "D) My am excited to learn English."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 14,
+      "question": "Which word means 'believing in yourself and your ability to speak without fear'?",
+      "options": [
+        "A) Nervous",
+        "B) Confident",
+        "C) Shy",
+        "D) Silent"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 15,
+      "question": "Complete the sentence: 'I have _____ important exam tomorrow morning.'",
+      "options": [
+        "A) a",
+        "B) my",
+        "C) an",
+        "D) is"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 16,
+      "question": "When someone says 'It's nice to meet you', what is a polite reply?",
+      "options": [
+        "A) Go away.",
+        "B) My name is.",
+        "C) I am from.",
+        "D) Nice to meet you too."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 17,
+      "question": "Which polite phrase expresses gratitude after someone listens to your introduction?",
+      "options": [
+        "A) Thank you for your time.",
+        "B) Finish now.",
+        "C) Tell your name fast.",
+        "D) I am stop."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 18,
+      "question": "Fill in the blank: 'I would like to _____ my English speaking skills this year.'",
+      "options": [
+        "A) career",
+        "B) improve",
+        "C) hobby",
+        "D) confident"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 19,
+      "question": "Choose the grammatically correct sentence:",
+      "options": [
+        "A) I is from Lucknow.",
+        "B) I from Lucknow.",
+        "C) I am from Lucknow.",
+        "D) My from Lucknow."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 20,
+      "question": "Which word describes someone who puts steady, strong effort into their work?",
+      "options": [
+        "A) Lazy",
+        "B) Nervous",
+        "C) Careless",
+        "D) Hardworking"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 21,
+      "question": "Complete the polite leave-taking expression: 'Have a _____ day!'",
+      "options": [
+        "A) great",
+        "B) greatly",
+        "C) happiness",
+        "D) smile"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 22,
+      "question": "Which noun means 'what you hope to achieve in the future'?",
+      "options": [
+        "A) Habit",
+        "B) Goal",
+        "C) Mistake",
+        "D) Silence"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 23,
+      "question": "Choose the option that correctly uses 'an':",
+      "options": [
+        "A) an university",
+        "B) an doctor",
+        "C) an umbrella",
+        "D) an teacher"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 24,
+      "question": "Choose the option that correctly uses 'a':",
+      "options": [
+        "A) a apple",
+        "B) a elephant",
+        "C) a orange",
+        "D) a university"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 25,
+      "question": "How do you reply politely when someone says 'Thank you for helping me'?",
+      "options": [
+        "A) It's my pleasure.",
+        "B) Don't say that.",
+        "C) I am busy.",
+        "D) Give me pen."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 26,
+      "question": "Fill in the blank: 'My _____ is to get a promotion at work.'",
+      "options": [
+        "A) live",
+        "B) goal",
+        "C) from",
+        "D) am"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 27,
+      "question": "Which sentence has a grammatical error?",
+      "options": [
+        "A) I am ready.",
+        "B) My name is Rohan.",
+        "C) I is a student.",
+        "D) I work as a designer."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 28,
+      "question": "Complete the introduction: 'Hello, I am Neha and I am _____ artist.'",
+      "options": [
+        "A) a",
+        "B) my",
+        "C) am",
+        "D) an"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 29,
+      "question": "Which verb means 'to share thoughts clearly with another person in words'?",
+      "options": [
+        "A) Communicate",
+        "B) Hesitate",
+        "C) Worry",
+        "D) Forget"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 30,
+      "question": "Complete the friendly goodbye: 'See you _____!'",
+      "options": [
+        "A) yesterday",
+        "B) tomorrow",
+        "C) ago",
+        "D) last week"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "2": [
+    {
+      "id": 1,
+      "question": "Which pronoun replaces 'Rohan' when talking about him: '_____ is my colleague.'?",
+      "options": [
+        "A) She",
+        "B) They",
+        "C) He",
+        "D) We"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 2,
+      "question": "Which pronoun replaces 'Ananya' when talking about her: '_____ is a nurse.'?",
+      "options": [
+        "A) He",
+        "B) We",
+        "C) They",
+        "D) She"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 3,
+      "question": "Which helping verb pairs with 'He', 'She', and 'It' in the present tense?",
+      "options": [
+        "A) is",
+        "B) are",
+        "C) am",
+        "D) be"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 4,
+      "question": "Which helping verb pairs with 'We', 'You', and 'They' in the present tense?",
+      "options": [
+        "A) is",
+        "B) are",
+        "C) am",
+        "D) be"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 5,
+      "question": "Correct the mistake: 'He are my classmate.'",
+      "options": [
+        "A) He am my classmate.",
+        "B) Him is my classmate.",
+        "C) He is my classmate.",
+        "D) He be my classmate."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 6,
+      "question": "Correct the mistake: 'They is my neighbours.'",
+      "options": [
+        "A) They am my neighbours.",
+        "B) Them are my neighbours.",
+        "C) They is neighbour.",
+        "D) They are my neighbours."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 7,
+      "question": "Fix the agreement error: 'We is happy to be here.'",
+      "options": [
+        "A) We are happy to be here.",
+        "B) We am happy to be here.",
+        "C) Us are happy to be here.",
+        "D) We be happy to be here."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 8,
+      "question": "Which word means 'a person who lives in the house or apartment next to yours'?",
+      "options": [
+        "A) Manager",
+        "B) Neighbour",
+        "C) Teammate",
+        "D) Employee"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 9,
+      "question": "Which word describes someone who tells the truth and can be trusted?",
+      "options": [
+        "A) Rude",
+        "B) Impatient",
+        "C) Honest",
+        "D) Lazy"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 10,
+      "question": "Complete the introduction of a female friend: 'Let me introduce _____. She is my teammate.'",
+      "options": [
+        "A) he",
+        "B) she",
+        "C) him",
+        "D) her"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 11,
+      "question": "Complete the introduction of a male friend: 'Let me introduce _____. He works in finance.'",
+      "options": [
+        "A) him",
+        "B) his",
+        "C) he",
+        "D) her"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 12,
+      "question": "Choose the grammatically correct sentence describing two brothers:",
+      "options": [
+        "A) He is my brothers.",
+        "B) They are my brothers.",
+        "C) They is my brothers.",
+        "D) We is my brothers."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 13,
+      "question": "Fill in the blank: 'My sister and I are in the same college. _____ study together every evening.'",
+      "options": [
+        "A) They",
+        "B) He",
+        "C) We",
+        "D) She"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 14,
+      "question": "Which sentence describes a person's helpful character accurately?",
+      "options": [
+        "A) She are very helpful.",
+        "B) Her is very helpful.",
+        "C) She am very helpful.",
+        "D) She is very helpful."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 15,
+      "question": "Complete the sentence: 'My uncle _____ an engineer in Pune.'",
+      "options": [
+        "A) is",
+        "B) are",
+        "C) am",
+        "D) be"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 16,
+      "question": "Which word means 'someone who plays on the same sports team or works in the same group'?",
+      "options": [
+        "A) Neighbour",
+        "B) Teammate",
+        "C) Stranger",
+        "D) Driver"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 17,
+      "question": "Identify the sentence with a grammatical error:",
+      "options": [
+        "A) She is very intelligent.",
+        "B) They are friendly.",
+        "C) She are a nurse.",
+        "D) We are ready."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 18,
+      "question": "Fill in the blank: 'Amit is my classmate. He _____ very polite.'",
+      "options": [
+        "A) are",
+        "B) am",
+        "C) be",
+        "D) is"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 19,
+      "question": "Complete the sentence: 'They live _____ our house, just two streets away.'",
+      "options": [
+        "A) nearby",
+        "B) neighbour",
+        "C) friendly",
+        "D) team"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 20,
+      "question": "Which pronoun refers to a single thing or object, like a laptop?",
+      "options": [
+        "A) They",
+        "B) It",
+        "C) We",
+        "D) You"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 21,
+      "question": "Fill in the blank: 'My friends _____ waiting outside the library.'",
+      "options": [
+        "A) is",
+        "B) am",
+        "C) are",
+        "D) be"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 22,
+      "question": "Which word describes a person who takes their duties seriously and can be relied on?",
+      "options": [
+        "A) Careless",
+        "B) Shy",
+        "C) Impolite",
+        "D) Responsible"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 23,
+      "question": "Complete the dialogue: 'Who is she?' -> '_____ is my English teacher.'",
+      "options": [
+        "A) She",
+        "B) He",
+        "C) We",
+        "D) They"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 24,
+      "question": "Complete the dialogue: 'Who are they?' -> 'They _____ my cousins from Bhopal.'",
+      "options": [
+        "A) is",
+        "B) are",
+        "C) am",
+        "D) be"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 25,
+      "question": "Which sentence uses 'classmate' correctly?",
+      "options": [
+        "A) Ravi are my classmate.",
+        "B) Ravi am my classmate.",
+        "C) Ravi is my classmate.",
+        "D) Ravi be my classmate."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 26,
+      "question": "Complete the workplace statement: 'Pooja and Neha are _____ at the same hospital.'",
+      "options": [
+        "A) doctor",
+        "B) a doctors",
+        "C) doctor's",
+        "D) doctors"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 27,
+      "question": "Fix the error: 'They is really friendly.'",
+      "options": [
+        "A) They are really friendly.",
+        "B) They am really friendly.",
+        "C) Them are really friendly.",
+        "D) They is friend."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 28,
+      "question": "Which word means 'a person who works for a company or organisation'?",
+      "options": [
+        "A) Classmate",
+        "B) Employee",
+        "C) Cousin",
+        "D) Child"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 29,
+      "question": "Fill in the blank: 'You _____ a very supportive friend.'",
+      "options": [
+        "A) is",
+        "B) am",
+        "C) are",
+        "D) be"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 30,
+      "question": "Choose the grammatically correct sentence introducing your parents:",
+      "options": [
+        "A) My parents is very kind.",
+        "B) My parents am very kind.",
+        "C) My parents be very kind.",
+        "D) My parents are very kind."
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "3": [
+    {
+      "id": 1,
+      "question": "Complete the sentence to show ownership: 'My brother _____ a new bicycle.'",
+      "options": [
+        "A) has",
+        "B) have",
+        "C) having",
+        "D) are have"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 2,
+      "question": "Fill in the blank: 'I _____ two sisters and one brother.'",
+      "options": [
+        "A) has",
+        "B) have",
+        "C) having",
+        "D) haves"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 3,
+      "question": "Which demonstrative is used for ONE item right here in your hand?",
+      "options": [
+        "A) That",
+        "B) These",
+        "C) This",
+        "D) Those"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 4,
+      "question": "Which demonstrative is used for MULTIPLE items near you?",
+      "options": [
+        "A) This",
+        "B) That",
+        "C) Those",
+        "D) These"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 5,
+      "question": "Pointing to a distant mountain, which sentence is correct?",
+      "options": [
+        "A) That is a tall mountain.",
+        "B) These is a tall mountain.",
+        "C) Those is a tall mountain.",
+        "D) This are a tall mountain."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 6,
+      "question": "Pointing to several birds high in the sky far away, which sentence is correct?",
+      "options": [
+        "A) This are birds.",
+        "B) Those are birds.",
+        "C) That are birds.",
+        "D) These is birds."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 7,
+      "question": "Correct the mistake: 'She have an old camera.'",
+      "options": [
+        "A) She having an old camera.",
+        "B) She am have an old camera.",
+        "C) She has an old camera.",
+        "D) She haves an old camera."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 8,
+      "question": "Correct the mistake: 'They has a large house.'",
+      "options": [
+        "A) They having a large house.",
+        "B) They is have a large house.",
+        "C) They haves a large house.",
+        "D) They have a large house."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 9,
+      "question": "Fix the demonstrative mistake: 'This are my keys.'",
+      "options": [
+        "A) These are my keys.",
+        "B) That are my keys.",
+        "C) Those is my keys.",
+        "D) This is my keys."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 10,
+      "question": "Which family word refers to your mother's or father's brother?",
+      "options": [
+        "A) Cousin",
+        "B) Uncle",
+        "C) Grandfather",
+        "D) Nephew"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 11,
+      "question": "Which word means 'people connected to your family by blood or marriage'?",
+      "options": [
+        "A) Strangers",
+        "B) Neighbours",
+        "C) Relatives",
+        "D) Managers"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 12,
+      "question": "Complete the possessive pronoun sentence: 'This bag belongs to me. It is _____.'",
+      "options": [
+        "A) my",
+        "B) me",
+        "C) I",
+        "D) mine"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 13,
+      "question": "Complete the sentence: 'This pen belongs _____ my classmate.'",
+      "options": [
+        "A) to",
+        "B) for",
+        "C) of",
+        "D) with"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 14,
+      "question": "Choose the correct possessive adjective: 'Ravi has a car. _____ car is blue.'",
+      "options": [
+        "A) Her",
+        "B) His",
+        "C) Their",
+        "D) Its"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 15,
+      "question": "Choose the correct possessive adjective: 'Meera has a dog. _____ dog is very playful.'",
+      "options": [
+        "A) His",
+        "B) Our",
+        "C) Her",
+        "D) Their"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 16,
+      "question": "Choose the correct possessive adjective: 'We live in a flat. _____ flat is on the third floor.'",
+      "options": [
+        "A) Their",
+        "B) His",
+        "C) Her",
+        "D) Our"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 17,
+      "question": "Fill in the blank: 'The students brought _____ notebooks to class.'",
+      "options": [
+        "A) their",
+        "B) his",
+        "C) her",
+        "D) its"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 18,
+      "question": "Which sentence uses 'its' correctly for a table or dog?",
+      "options": [
+        "A) The table has lost one of their legs.",
+        "B) The dog is wagging its tail.",
+        "C) The table is broken on his side.",
+        "D) The cat is drinking her milk with our."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 19,
+      "question": "Identify the sentence that is grammatically INCORRECT:",
+      "options": [
+        "A) These shoes are comfortable.",
+        "B) That house looks peaceful.",
+        "C) Those is my cousins.",
+        "D) I have an idea."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 20,
+      "question": "Complete the sentence: 'Do you _____ a spare charger I can borrow?'",
+      "options": [
+        "A) has",
+        "B) having",
+        "C) had to",
+        "D) have"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 21,
+      "question": "Choose the correct question using 'Does': '_____ your sister have a laptop?'",
+      "options": [
+        "A) Does",
+        "B) Do",
+        "C) Is",
+        "D) Are"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 22,
+      "question": "Fix the error: 'Does he has a bike?'",
+      "options": [
+        "A) Do he has a bike?",
+        "B) Does he have a bike?",
+        "C) Is he have a bike?",
+        "D) Does he having a bike?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 23,
+      "question": "Complete the family description: 'My _____ are very loving and always guide me.'",
+      "options": [
+        "A) parent",
+        "B) child",
+        "C) parents",
+        "D) cousin"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 24,
+      "question": "How do you draw someone's attention to a photo in your hand?",
+      "options": [
+        "A) Look at those over there.",
+        "B) That is far.",
+        "C) Take a look at those.",
+        "D) Take a look at this."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 25,
+      "question": "Which word means 'the person who legally possesses something'?",
+      "options": [
+        "A) Owner",
+        "B) Relative",
+        "C) Cousin",
+        "D) Aunt"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 26,
+      "question": "Complete the sentence: 'I _____ a wonderful family.'",
+      "options": [
+        "A) has",
+        "B) have",
+        "C) am have",
+        "D) haves"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 27,
+      "question": "Choose the right demonstrative for books on a shelf far across the room: 'Are _____ your books?'",
+      "options": [
+        "A) this",
+        "B) that",
+        "C) those",
+        "D) these"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 28,
+      "question": "Complete the compliment: '_____ looks really nice!'",
+      "options": [
+        "A) Those",
+        "B) These",
+        "C) They",
+        "D) That"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 29,
+      "question": "Which word means 'the close bond or connection between family members'?",
+      "options": [
+        "A) Relationship",
+        "B) Backpack",
+        "C) Furniture",
+        "D) Bicycle"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 30,
+      "question": "Complete the sentence: 'Our company _____ three branch offices in India.'",
+      "options": [
+        "A) have",
+        "B) has",
+        "C) having",
+        "D) are having"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "4": [
+    {
+      "id": 1,
+      "question": "Which sentence expresses ability correctly using 'can'?",
+      "options": [
+        "A) I can to swim.",
+        "B) I can swims.",
+        "C) I can swim.",
+        "D) I am can swim."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 2,
+      "question": "Which sentence politely asks a stranger for help?",
+      "options": [
+        "A) Help me fast.",
+        "B) Could you to help me?",
+        "C) You can helps me?",
+        "D) Could you help me, please?"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 3,
+      "question": "Fill in the blank: 'My sister can _____ three languages fluently.'",
+      "options": [
+        "A) speak",
+        "B) speaks",
+        "C) speaking",
+        "D) to speak"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 4,
+      "question": "Choose the correct negative sentence expressing inability:",
+      "options": [
+        "A) He can't to drive.",
+        "B) He can't drive.",
+        "C) He can't drives.",
+        "D) He no can drive."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 5,
+      "question": "Correct the mistake: 'She can sings very well.'",
+      "options": [
+        "A) She can to sing very well.",
+        "B) She can singing very well.",
+        "C) She can sing very well.",
+        "D) She is can sing very well."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 6,
+      "question": "Complete the polite classroom request: 'Could you _____ that word again, please?'",
+      "options": [
+        "A) to explain",
+        "B) explaining",
+        "C) explains",
+        "D) explain"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 7,
+      "question": "How do you ask your coach to slow down while speaking?",
+      "options": [
+        "A) Could you speak a little slowly, please?",
+        "B) Speak slow now.",
+        "C) Could you to speak slowly?",
+        "D) You can speaks slowly."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 8,
+      "question": "Complete the question checking audio clarity on a call: '_____ you hear me clearly?'",
+      "options": [
+        "A) Are",
+        "B) Can",
+        "C) Does",
+        "D) Have"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 9,
+      "question": "Fill in the blank: 'Can I _____ the window? It is quite warm in here.'",
+      "options": [
+        "A) opens",
+        "B) opening",
+        "C) open",
+        "D) to open"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 10,
+      "question": "What does 'ability' mean in English?",
+      "options": [
+        "A) A fear of speaking",
+        "B) A traffic delay",
+        "C) A polite refusal",
+        "D) The power or skill to do something"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 11,
+      "question": "Which verb means 'to help someone complete a task'?",
+      "options": [
+        "A) Assist",
+        "B) Refuse",
+        "C) Forget",
+        "D) Wait"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 12,
+      "question": "Which verb means 'to say the same thing one more time so the listener catches it'?",
+      "options": [
+        "A) Forget",
+        "B) Repeat",
+        "C) Drive",
+        "D) Ignore"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 13,
+      "question": "Complete the polite offer: 'Let me _____ you with those heavy bags.'",
+      "options": [
+        "A) to help",
+        "B) helping",
+        "C) help",
+        "D) helps"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 14,
+      "question": "Fix the error: 'Could you to repeat the question?'",
+      "options": [
+        "A) Could you repeating the question?",
+        "B) Could you repeats the question?",
+        "C) Can you to repeat the question?",
+        "D) Could you repeat the question?"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 15,
+      "question": "Choose the natural reply when someone says 'Thank you for your help!'",
+      "options": [
+        "A) No problem, I'm happy to help.",
+        "B) I can't to help.",
+        "C) Repeat again.",
+        "D) You are welcome to not."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 16,
+      "question": "Complete the sentence: 'With daily _____, anyone can speak English smoothly.'",
+      "options": [
+        "A) slowly",
+        "B) practice",
+        "C) can't",
+        "D) carefully"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 17,
+      "question": "Which sentence asks for permission politely?",
+      "options": [
+        "A) Can I to borrow your pen?",
+        "B) Give me your pen.",
+        "C) Could I borrow your pen for a moment?",
+        "D) I borrowing your pen."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 18,
+      "question": "Choose the right short negative reply to 'Can you play chess?'",
+      "options": [
+        "A) No, I don't.",
+        "B) No, I am not.",
+        "C) No, I didn't.",
+        "D) No, I can't."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 19,
+      "question": "Choose the right short affirmative reply to 'Can your brother cook?'",
+      "options": [
+        "A) Yes, he can.",
+        "B) Yes, he does.",
+        "C) Yes, he is.",
+        "D) Yes, he can cooks."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 20,
+      "question": "Which adverb means 'paying close attention to avoid mistakes'?",
+      "options": [
+        "A) Loudly",
+        "B) Carefully",
+        "C) Fast",
+        "D) Late"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 21,
+      "question": "Fill in the blank: 'I couldn't attend the session yesterday, but I _____ join today.'",
+      "options": [
+        "A) could to",
+        "B) am can",
+        "C) can",
+        "D) cans"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 22,
+      "question": "Which sentence using 'can' or 'could' has a grammatical error?",
+      "options": [
+        "A) I can ride a bicycle.",
+        "B) Could you open the door?",
+        "C) She can't find her keys.",
+        "D) We can to start now."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 23,
+      "question": "Complete the sentence: 'After you explained it, I _____ the rule clearly now.'",
+      "options": [
+        "A) understand",
+        "B) understanding",
+        "C) understoods",
+        "D) to understand"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 24,
+      "question": "Fill in the blank: 'She has a natural _____ for public speaking.'",
+      "options": [
+        "A) explain",
+        "B) talent",
+        "C) slowly",
+        "D) repeat"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 25,
+      "question": "How do you express a past inability compared to a present ability?",
+      "options": [
+        "A) Last year I can't swim, now I can.",
+        "B) Last year I couldn't to swim, now I can.",
+        "C) Last year I couldn't swim, but now I can.",
+        "D) Last year I not could swim, now I can."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 26,
+      "question": "Complete the polite invitation to collaborate: '_____ practice together after class!'",
+      "options": [
+        "A) We can't to",
+        "B) Could to",
+        "C) Can't we to",
+        "D) Let's"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 27,
+      "question": "Fill in the blank: 'Can he _____ a car in heavy traffic?'",
+      "options": [
+        "A) drive",
+        "B) drives",
+        "C) drove",
+        "D) driving"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 28,
+      "question": "Which phrase means 'I understand your explanation right now'?",
+      "options": [
+        "A) I don't know.",
+        "B) I understand now.",
+        "C) Could you forget?",
+        "D) I can't explain."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 29,
+      "question": "Complete the sentence: 'They _____ understand fast speech, so please speak clearly.'",
+      "options": [
+        "A) can't to",
+        "B) not can",
+        "C) can't",
+        "D) couldn't to"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 30,
+      "question": "Which sentence politely asks someone to spell a name?",
+      "options": [
+        "A) Spell name fast.",
+        "B) Could you to spell your name?",
+        "C) You can spells your name?",
+        "D) Could you spell your name, please?"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "5": [
+    {
+      "id": 1,
+      "question": "Complete the obligation sentence: 'I _____ finish my report before 5 PM today.'",
+      "options": [
+        "A) have to",
+        "B) has to",
+        "C) having to",
+        "D) should to"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 2,
+      "question": "Fill in the blank for a third-person singular obligation: 'My brother _____ wear a uniform at work.'",
+      "options": [
+        "A) have to",
+        "B) has to",
+        "C) having to",
+        "D) should to"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 3,
+      "question": "Which sentence correctly describes a past obligation?",
+      "options": [
+        "A) I have to visit the bank yesterday.",
+        "B) I has to visit the bank yesterday.",
+        "C) I had to visit the bank yesterday.",
+        "D) I had visit the bank yesterday."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 4,
+      "question": "Which sentence correctly gives helpful advice?",
+      "options": [
+        "A) You should to sleep eight hours.",
+        "B) You shoulds sleep eight hours.",
+        "C) You has to sleep eight hours.",
+        "D) You should sleep eight hours."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 5,
+      "question": "Correct the mistake: 'She have to wake up at 6 AM.'",
+      "options": [
+        "A) She has to wake up at 6 AM.",
+        "B) She having to wake up at 6 AM.",
+        "C) She had to woke up at 6 AM.",
+        "D) She should to wake up at 6 AM."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 6,
+      "question": "Correct the mistake: 'We had to stayed late at the office last night.'",
+      "options": [
+        "A) We had to staying late last night.",
+        "B) We had to stay late at the office last night.",
+        "C) We has to stay late last night.",
+        "D) We should to stay late last night."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 7,
+      "question": "Fix the error: 'He should practises every morning.'",
+      "options": [
+        "A) He should to practise every morning.",
+        "B) He should practising every morning.",
+        "C) He should practise every morning.",
+        "D) He have to practise every morning."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 8,
+      "question": "Which word means 'a duty or job that you are expected to take care of'?",
+      "options": [
+        "A) Hesitation",
+        "B) Vacation",
+        "C) Joke",
+        "D) Responsibility"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 9,
+      "question": "Complete the workplace guidance: 'It is _____ to check your emails before the meeting.'",
+      "options": [
+        "A) important",
+        "B) deadline",
+        "C) duty",
+        "D) habit"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 10,
+      "question": "Which sentence uses 'need to' correctly?",
+      "options": [
+        "A) You needs to study harder.",
+        "B) You need to speak calmly during interviews.",
+        "C) She need to leave early.",
+        "D) They needs to finish the file."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 11,
+      "question": "Complete the encouraging response: 'I made a small mistake in my speech.' -> '_____. Keep practising!'",
+      "options": [
+        "A) Stop now",
+        "B) You should to quit",
+        "C) Don't worry",
+        "D) Never speak again"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 12,
+      "question": "What does 'balance' mean in 'work-life balance'?",
+      "options": [
+        "A) Working without rest",
+        "B) Avoiding all responsibilities",
+        "C) Missing every deadline",
+        "D) Giving the right amount of time to both work and personal life"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 13,
+      "question": "Choose the right verb after 'had to': 'Yesterday, my father had to _____ to Chennai for a meeting.'",
+      "options": [
+        "A) travel",
+        "B) travelled",
+        "C) travelling",
+        "D) travels"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 14,
+      "question": "How do you ask someone about their duties today?",
+      "options": [
+        "A) What you have to do today?",
+        "B) What do you have to do today?",
+        "C) What has you to do today?",
+        "D) What do you has to do today?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 15,
+      "question": "Complete the question about a friend's routine: 'Does he _____ travel far for work?'",
+      "options": [
+        "A) has to",
+        "B) had to",
+        "C) have to",
+        "D) having to"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 16,
+      "question": "Which sentence is a polite suggestion for saving money?",
+      "options": [
+        "A) You must to save money.",
+        "B) You has to save money.",
+        "C) You should saving money.",
+        "D) You should save a little money every month."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 17,
+      "question": "Which word means 'self-control that helps you follow good habits every day'?",
+      "options": [
+        "A) Discipline",
+        "B) Excuse",
+        "C) Delay",
+        "D) Complaint"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 18,
+      "question": "Fill in the blank: 'We _____ clean the kitchen before the guests arrive.'",
+      "options": [
+        "A) has to",
+        "B) have to",
+        "C) had to tomorrow",
+        "D) should to"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 19,
+      "question": "How do you react supportively when a teammate proposes a helpful plan?",
+      "options": [
+        "A) That is bad idea.",
+        "B) You shouldn't to try.",
+        "C) That's a good idea.",
+        "D) We has to stop."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 20,
+      "question": "Complete the negative advice: 'You _____ stay up too late before an exam.'",
+      "options": [
+        "A) shouldn't to",
+        "B) doesn't should",
+        "C) not should",
+        "D) shouldn't"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 21,
+      "question": "Which word means 'an idea or plan you offer to help someone decide what to do'?",
+      "options": [
+        "A) Suggestion",
+        "B) Mistake",
+        "C) Emergency",
+        "D) Deadline"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 22,
+      "question": "Complete the sentence: 'I have to _____ now, or I will miss my bus.'",
+      "options": [
+        "A) left",
+        "B) leave",
+        "C) leaving",
+        "D) leaves"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 23,
+      "question": "Which sentence contains a grammatical error?",
+      "options": [
+        "A) We should respect elders.",
+        "B) She has to submit the form.",
+        "C) I has to attend a class.",
+        "D) They had to wait for an hour."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 24,
+      "question": "Complete the sentence: 'Every citizen has a _____ to keep public places clean.'",
+      "options": [
+        "A) should",
+        "B) had to",
+        "C) routine",
+        "D) duty"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 25,
+      "question": "What polite encouragement tells someone they are improving steadily?",
+      "options": [
+        "A) You'll improve every day.",
+        "B) You has to stop.",
+        "C) Never try again.",
+        "D) You should to quit."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 26,
+      "question": "Fill in the blank: 'He has an important client _____ at 3 PM.'",
+      "options": [
+        "A) should",
+        "B) appointment",
+        "C) necessary",
+        "D) advise"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 27,
+      "question": "Choose the right verb form: 'What should I _____ if my internet disconnects?'",
+      "options": [
+        "A) does",
+        "B) did",
+        "C) do",
+        "D) doing"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 28,
+      "question": "Complete the sentence: 'Parents _____ guide their children patiently.'",
+      "options": [
+        "A) should to",
+        "B) has to",
+        "C) had to yesterday",
+        "D) should"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 29,
+      "question": "Which adjective means 'needed or essential, something you cannot skip'?",
+      "options": [
+        "A) Necessary",
+        "B) Careless",
+        "C) Optional",
+        "D) Late"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 30,
+      "question": "Fix the error: 'They has to complete the assignment by Friday.'",
+      "options": [
+        "A) They had to completed the assignment by Friday.",
+        "B) They have to complete the assignment by Friday.",
+        "C) They should to complete the assignment by Friday.",
+        "D) They has complete the assignment by Friday."
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "6": [
+    {
+      "id": 1,
+      "question": "Which sentence is the most polite way to ask for a glass of water?",
+      "options": [
+        "A) Give water.",
+        "B) Bring me water fast.",
+        "C) Could I have a glass of water, please?",
+        "D) I want water right now."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 2,
+      "question": "Complete the polite wish: 'I _____ to speak English like a pro.'",
+      "options": [
+        "A) would like to",
+        "B) would liking",
+        "C) may to",
+        "D) would like"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 3,
+      "question": "How do you ask permission politely before entering a manager's cabin?",
+      "options": [
+        "A) May I come in?",
+        "B) May I to come in?",
+        "C) Come in me?",
+        "D) Am I come in?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 4,
+      "question": "Complete the polite request: 'Would you _____ opening the window?'",
+      "options": [
+        "A) please",
+        "B) mind",
+        "C) like to",
+        "D) may"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 5,
+      "question": "Which modal expresses a smaller, less certain possibility: 'She _____ join us tomorrow if she finishes work early.'?",
+      "options": [
+        "A) would to",
+        "B) has",
+        "C) might",
+        "D) must to"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 6,
+      "question": "Correct the mistake: 'I would like learn French.'",
+      "options": [
+        "A) I would like learning French.",
+        "B) I would likes to learn French.",
+        "C) I am would like learn French.",
+        "D) I would like to learn French."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 7,
+      "question": "Fix the error: 'She might comes to the party.'",
+      "options": [
+        "A) She might come to the party.",
+        "B) She might to come to the party.",
+        "C) She mights come to the party.",
+        "D) She may comes to the party."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 8,
+      "question": "Fix the error: 'Would you likes some tea?'",
+      "options": [
+        "A) Would you to like some tea?",
+        "B) Would you like some tea?",
+        "C) May you likes some tea?",
+        "D) Would you liking some tea?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 9,
+      "question": "Which word means 'saying yes to an offer or invitation'?",
+      "options": [
+        "A) Refuse",
+        "B) Delay",
+        "C) Accept",
+        "D) Forget"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 10,
+      "question": "Which adverb means 'maybe / possibly'?",
+      "options": [
+        "A) Definitely",
+        "B) Never",
+        "C) Always",
+        "D) Perhaps"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 11,
+      "question": "How do you decline a snack politely when you are full?",
+      "options": [
+        "A) No, thank you. I'm fine.",
+        "B) Take it away.",
+        "C) I refuse food.",
+        "D) Don't give me."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 12,
+      "question": "Which sentence politely asks a friend to go with you?",
+      "options": [
+        "A) Would you to come with me?",
+        "B) Would you come with me?",
+        "C) Come with me fast.",
+        "D) May you comes with me?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 13,
+      "question": "Complete the dialogue: 'May I borrow your dictionary?' -> 'Yes, you _____.'",
+      "options": [
+        "A) would",
+        "B) might to",
+        "C) may",
+        "D) are"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 14,
+      "question": "Complete the polite preference statement: 'I _____ prefer a morning appointment if available.'",
+      "options": [
+        "A) may to",
+        "B) might to",
+        "C) am",
+        "D) would"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 15,
+      "question": "Which phrase means 'a helpful moment or chance to achieve something good'?",
+      "options": [
+        "A) Opportunity",
+        "B) Refusal",
+        "C) Problem",
+        "D) Mistake"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 16,
+      "question": "Fill in the blank: '_____ I ask you a quick question about the schedule?'",
+      "options": [
+        "A) Would like",
+        "B) May",
+        "C) Might to",
+        "D) Am"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 17,
+      "question": "Which sentence expresses a 60% likelihood (stronger possibility) about the weather?",
+      "options": [
+        "A) It may to rain this evening.",
+        "B) It may rains this evening.",
+        "C) It may rain this evening.",
+        "D) It mights rain this evening."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 18,
+      "question": "Which polite reply warmly welcomes a visitor to your office?",
+      "options": [
+        "A) Why you came?",
+        "B) Stand outside.",
+        "C) Come fast.",
+        "D) You're very welcome. Please have a seat."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 19,
+      "question": "How do you apologize politely when arriving a few minutes late?",
+      "options": [
+        "A) I'm sorry I'm late. Thank you for waiting.",
+        "B) Why did you wait?",
+        "C) I not late.",
+        "D) Wait more."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 20,
+      "question": "Complete the negative possibility: 'He _____ attend the meeting because he is travelling.'",
+      "options": [
+        "A) might not to",
+        "B) might not",
+        "C) not might",
+        "D) doesn't might"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 21,
+      "question": "Which polite request or modal sentence has a grammatical error?",
+      "options": [
+        "A) I'd like to book a ticket.",
+        "B) Would you help me carry this?",
+        "C) May I to use your phone?",
+        "D) We might visit Agra next month."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 22,
+      "question": "Complete the polite hospitality question: '_____ you like something to drink?'",
+      "options": [
+        "A) May",
+        "B) Might",
+        "C) Should to",
+        "D) Would"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 23,
+      "question": "Which word means 'being allowed to do something'?",
+      "options": [
+        "A) Permission",
+        "B) Guest",
+        "C) Doubt",
+        "D) Silence"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 24,
+      "question": "Fill in the blank: 'They would like _____ a new business together.'",
+      "options": [
+        "A) start",
+        "B) to start",
+        "C) starting",
+        "D) started"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 25,
+      "question": "Which polite opener softens an interruption at a busy colleague's desk?",
+      "options": [
+        "A) Listen to me!",
+        "B) Stop working!",
+        "C) Excuse me, do you have a minute?",
+        "D) Answer me fast!"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 26,
+      "question": "Complete the polite wish using a contraction: '_____ like to thank everyone for coming.'",
+      "options": [
+        "A) I'm",
+        "B) I've",
+        "C) I'll",
+        "D) I'd"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 27,
+      "question": "Which word refers to a person invited to your home or event?",
+      "options": [
+        "A) Guest",
+        "B) Waiter",
+        "C) Driver",
+        "D) Stranger"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 28,
+      "question": "How do you ask politely if you can turn up the fan or AC?",
+      "options": [
+        "A) On the fan.",
+        "B) May I turn on the air conditioner?",
+        "C) May I to turn on the AC?",
+        "D) I turning on the AC."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 29,
+      "question": "Which adverb means 'very likely / almost certainly'?",
+      "options": [
+        "A) Never",
+        "B) Rarely",
+        "C) Probably",
+        "D) Hardly"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 30,
+      "question": "Complete the polite request: 'Could you speak a bit louder, _____?'",
+      "options": [
+        "A) may",
+        "B) might",
+        "C) would",
+        "D) please"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "7": [
+    {
+      "id": 1,
+      "question": "Which question correctly asks about someone's profession?",
+      "options": [
+        "A) What do you do?",
+        "B) What you do?",
+        "C) What does you do?",
+        "D) Who do you work?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 2,
+      "question": "Fill in the blank to ask about location: '_____ did you buy this jacket?'",
+      "options": [
+        "A) Who",
+        "B) Where",
+        "C) Whom",
+        "D) Whose"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 3,
+      "question": "Fill in the blank to ask about time: '_____ does the evening class begin?'",
+      "options": [
+        "A) Who",
+        "B) Where",
+        "C) When",
+        "D) Which"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 4,
+      "question": "Fill in the blank to ask about a reason: '_____ did you choose this career?'",
+      "options": [
+        "A) Who",
+        "B) Whose",
+        "C) Where",
+        "D) Why"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 5,
+      "question": "Fill in the blank to ask about ownership: '_____ keys are lying on the table?'",
+      "options": [
+        "A) Whose",
+        "B) Who",
+        "C) Whom",
+        "D) Where"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 6,
+      "question": "Choose the right question word when selecting from a few fixed options: '_____ train goes to Surat—the morning or evening one?'",
+      "options": [
+        "A) Who",
+        "B) Which",
+        "C) Whom",
+        "D) Why"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 7,
+      "question": "Complete the formal object question: '_____ did you speak to at the reception desk?'",
+      "options": [
+        "A) Whose",
+        "B) Which",
+        "C) Whom",
+        "D) When"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 8,
+      "question": "Correct the missing-auxiliary error: 'Where you work?'",
+      "options": [
+        "A) Where are you work?",
+        "B) Where working you?",
+        "C) Where does you work?",
+        "D) Where do you work?"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 9,
+      "question": "Correct the word-order error: 'What your brother is doing?'",
+      "options": [
+        "A) What is your brother doing?",
+        "B) What your brother doing is?",
+        "C) What are your brother doing?",
+        "D) What do your brother doing?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 10,
+      "question": "Fix the error: 'How you reached here so fast?'",
+      "options": [
+        "A) How you did reach here?",
+        "B) How did you reach here so fast?",
+        "C) How were you reach here?",
+        "D) How reached you here?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 11,
+      "question": "Which question asks politely for directions to the nearest metro station?",
+      "options": [
+        "A) Metro station where?",
+        "B) Tell metro way.",
+        "C) Excuse me, how can I get to the nearest metro station?",
+        "D) Go metro how?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 12,
+      "question": "Complete the question asking about a person: '_____ is the manager of this branch?'",
+      "options": [
+        "A) Who",
+        "B) Whom",
+        "C) Whose",
+        "D) Where"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 13,
+      "question": "How do you ask a store clerk politely for the price of an item?",
+      "options": [
+        "A) Money how?",
+        "B) What rupees?",
+        "C) Tell price fast.",
+        "D) How much does this cost?"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 14,
+      "question": "How do you ask a colleague politely for their opinion on a proposal?",
+      "options": [
+        "A) Say your mind.",
+        "B) What do you think about this idea?",
+        "C) Why you think?",
+        "D) Tell opinion now."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 15,
+      "question": "Fill in the blank: '_____ many languages can you speak?'",
+      "options": [
+        "A) Who",
+        "B) What",
+        "C) How",
+        "D) Which"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 16,
+      "question": "Complete the question: 'When _____ the meeting start?'",
+      "options": [
+        "A) do",
+        "B) is",
+        "C) are",
+        "D) does"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 17,
+      "question": "Which question correctly asks who owns the red umbrella?",
+      "options": [
+        "A) Whose red umbrella is this?",
+        "B) Who red umbrella is this?",
+        "C) Whom red umbrella is this?",
+        "D) Where red umbrella is this?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 18,
+      "question": "Fix the mistake: 'Why she is crying?'",
+      "options": [
+        "A) Why crying she is?",
+        "B) Why is she crying?",
+        "C) Why does she crying?",
+        "D) Why she crying?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 19,
+      "question": "Which word means 'facts or details you want to find out about a person, place, or topic'?",
+      "options": [
+        "A) Mistake",
+        "B) Silence",
+        "C) Information",
+        "D) Delay"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 20,
+      "question": "Which word means 'guidance telling you which way to turn to reach a place'?",
+      "options": [
+        "A) Answer",
+        "B) Choice",
+        "C) Reason",
+        "D) Direction"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 21,
+      "question": "Complete the polite clarification request: 'Sorry, what do you _____ by that?'",
+      "options": [
+        "A) mean",
+        "B) means",
+        "C) meaning",
+        "D) meant"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 22,
+      "question": "Complete the question about someone's best friend: '_____ is your best friend?'",
+      "options": [
+        "A) Whom",
+        "B) Who",
+        "C) Whose",
+        "D) Which"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 23,
+      "question": "Which question asks about someone's health or mood politely?",
+      "options": [
+        "A) How you?",
+        "B) What are you?",
+        "C) How are you today?",
+        "D) Who are you doing?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 24,
+      "question": "Identify the grammatically INCORRECT question:",
+      "options": [
+        "A) Where are you going?",
+        "B) What happened yesterday?",
+        "C) Whose phone is ringing?",
+        "D) When you will arrive?"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 25,
+      "question": "Fill in the blank: '_____ is the best way to learn new English words?'",
+      "options": [
+        "A) What",
+        "B) Who",
+        "C) Whom",
+        "D) Where"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 26,
+      "question": "Complete the polite acknowledgement after receiving helpful directions:",
+      "options": [
+        "A) Why you help?",
+        "B) Thank you for your help!",
+        "C) Go straight now.",
+        "D) Tell me faster."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 27,
+      "question": "Fill in the blank: '_____ colour shirt are you looking for—blue or white?'",
+      "options": [
+        "A) Who",
+        "B) Whom",
+        "C) Which",
+        "D) Where"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 28,
+      "question": "Complete the question: 'Where _____ your parents live?'",
+      "options": [
+        "A) does",
+        "B) is",
+        "C) are",
+        "D) do"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 29,
+      "question": "Which verb means 'to find out something new for the first time'?",
+      "options": [
+        "A) Discover",
+        "B) Ignore",
+        "C) Hesitate",
+        "D) Refuse"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 30,
+      "question": "How do you ask politely when a job interview is scheduled?",
+      "options": [
+        "A) Interview time what?",
+        "B) When is the interview scheduled?",
+        "C) When interview is?",
+        "D) Where time interview?"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "8": [
+    {
+      "id": 1,
+      "question": "Fill in the blank with the right preposition: 'My sister lives _____ Mumbai.'",
+      "options": [
+        "A) on",
+        "B) at",
+        "C) in",
+        "D) to"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 2,
+      "question": "Fill in the blank: 'Our team meeting is _____ Friday morning.'",
+      "options": [
+        "A) in",
+        "B) at",
+        "C) to",
+        "D) on"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 3,
+      "question": "Fill in the blank: 'The bus leaves _____ 7:30 AM sharp.'",
+      "options": [
+        "A) at",
+        "B) on",
+        "C) in",
+        "D) for"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 4,
+      "question": "Which preposition shows direction or destination: 'He walked _____ the pharmacy.'?",
+      "options": [
+        "A) of",
+        "B) to",
+        "C) with",
+        "D) from"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 5,
+      "question": "Which preposition shows origin or starting point: 'This flight arrives _____ Bengaluru.'?",
+      "options": [
+        "A) to",
+        "B) with",
+        "C) from",
+        "D) on"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 6,
+      "question": "Fill in the blank to show duration: 'I waited at the station _____ thirty minutes.'",
+      "options": [
+        "A) of",
+        "B) to",
+        "C) at",
+        "D) for"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 7,
+      "question": "Fill in the blank to show companionship: 'I went to the market _____ my cousin.'",
+      "options": [
+        "A) with",
+        "B) of",
+        "C) for",
+        "D) to"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 8,
+      "question": "Complete the common phrase: 'Could I have a glass _____ water, please?'",
+      "options": [
+        "A) with",
+        "B) of",
+        "C) for",
+        "D) to"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 9,
+      "question": "Correct the preposition mistake: 'I am going in the office.'",
+      "options": [
+        "A) I am going at the office.",
+        "B) I am going on the office.",
+        "C) I am going to the office.",
+        "D) I am going of the office."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 10,
+      "question": "Correct the time preposition mistake: 'The exam is in 15 August.'",
+      "options": [
+        "A) The exam is at 15 August.",
+        "B) The exam is to 15 August.",
+        "C) The exam is for 15 August.",
+        "D) The exam is on 15 August."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 11,
+      "question": "Fill in the blank with the right article: 'Please close _____ door behind you.'",
+      "options": [
+        "A) the",
+        "B) an",
+        "C) at",
+        "D) in"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 12,
+      "question": "Choose the correct plural form of 'person': 'There are ten _____ in the room.'",
+      "options": [
+        "A) persons",
+        "B) people",
+        "C) peoples",
+        "D) person"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 13,
+      "question": "Choose the correct irregular plural of 'child': 'The _____ are playing in the park.'",
+      "options": [
+        "A) childs",
+        "B) childrens",
+        "C) children",
+        "D) child"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 14,
+      "question": "Choose the correct irregular plural of 'foot': 'My _____ hurt after walking all day.'",
+      "options": [
+        "A) foots",
+        "B) feets",
+        "C) foot",
+        "D) feet"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 15,
+      "question": "How do you greet a neighbour politely in the morning?",
+      "options": [
+        "A) Good morning! How are you today?",
+        "B) Morning fast.",
+        "C) Where you go?",
+        "D) Stop here."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 16,
+      "question": "How do you guide a visitor asking for the nearest pharmacy?",
+      "options": [
+        "A) Pharmacy go straight.",
+        "B) Go straight and take the second left; it's next to the bank.",
+        "C) Left turn pharmacy there is.",
+        "D) In front pharmacy go."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 17,
+      "question": "Which polite phrase means 'I didn't hear what you said in this noisy room'?",
+      "options": [
+        "A) Speak loud.",
+        "B) Say again fast.",
+        "C) Excuse me, could you repeat that, please?",
+        "D) Noise too much stop."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 18,
+      "question": "If someone asks you 'What time is it?', how do you answer politely?",
+      "options": [
+        "A) Time 4.",
+        "B) Four hour now.",
+        "C) Watch says four.",
+        "D) It's four o'clock."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 19,
+      "question": "Which phrase means 'directly opposite or on the other side of the road'?",
+      "options": [
+        "A) Across the street",
+        "B) Inside the box",
+        "C) Between two chairs",
+        "D) Far away"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 20,
+      "question": "Fill in the blank: 'The cafe is right _____ the bank and the bookstore.'",
+      "options": [
+        "A) across",
+        "B) between",
+        "C) inside",
+        "D) from"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 21,
+      "question": "Which phrase means 'arriving right at the scheduled hour, not late'?",
+      "options": [
+        "A) By the way",
+        "B) Right now",
+        "C) On time",
+        "D) Welcome to"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 22,
+      "question": "Fill in the blank: 'Wait for me at the main _____ of the mall.'",
+      "options": [
+        "A) journey",
+        "B) far",
+        "C) between",
+        "D) entrance"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 23,
+      "question": "Complete the sentence: 'The keys are _____ my pocket.'",
+      "options": [
+        "A) in",
+        "B) to",
+        "C) for",
+        "D) of"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 24,
+      "question": "Complete the sentence: 'There is a clock hanging _____ the wall.'",
+      "options": [
+        "A) in",
+        "B) on",
+        "C) to",
+        "D) from"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 25,
+      "question": "Correct the error: 'She reached in the airport on time.'",
+      "options": [
+        "A) She reached on the airport on time.",
+        "B) She reached of the airport on time.",
+        "C) She arrived at the airport on time.",
+        "D) She arrived to the airport on time."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 26,
+      "question": "Which sentence uses 'men' and 'women' correctly?",
+      "options": [
+        "A) Five mans and three womans attended.",
+        "B) Five man and three woman attended.",
+        "C) Five mens and three womens attended.",
+        "D) Five men and three women attended the workshop."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 27,
+      "question": "Complete the polite shopkeeper greeting: 'Good afternoon! _____ to our store. How may I help you?'",
+      "options": [
+        "A) Welcome",
+        "B) Goodbye",
+        "C) Beside",
+        "D) Across"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 28,
+      "question": "Complete the sentence: 'Please write your _____ clearly on the delivery form.'",
+      "options": [
+        "A) beside",
+        "B) address",
+        "C) between",
+        "D) corner"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 29,
+      "question": "Fix the error: 'He goes to school in Monday to Friday.'",
+      "options": [
+        "A) He goes to school at Monday to Friday.",
+        "B) He goes to school for Monday to Friday.",
+        "C) He goes to school from Monday to Friday.",
+        "D) He goes to school of Monday to Friday."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 30,
+      "question": "Which preposition correctly fits: 'Please wait _____ home until the parcel arrives.'?",
+      "options": [
+        "A) on",
+        "B) to",
+        "C) of",
+        "D) at"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "9": [
+    {
+      "id": 1,
+      "question": "Complete the daily routine sentence: 'I _____ up at 6:30 AM every morning.'",
+      "options": [
+        "A) wakes",
+        "B) waking",
+        "C) wake",
+        "D) woke up tomorrow"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 2,
+      "question": "Fill in the blank for a third-person singular routine: 'My father _____ the newspaper after tea.'",
+      "options": [
+        "A) read",
+        "B) reading",
+        "C) is read",
+        "D) reads"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 3,
+      "question": "Choose the grammatically correct Simple Present sentence:",
+      "options": [
+        "A) She brushes her teeth twice a day.",
+        "B) She brush her teeth twice a day.",
+        "C) She brushing her teeth twice a day.",
+        "D) She is brush her teeth twice a day."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 4,
+      "question": "Complete the negative daily routine sentence: 'He _____ eat heavy food at night.'",
+      "options": [
+        "A) don't",
+        "B) doesn't",
+        "C) isn't",
+        "D) not"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 5,
+      "question": "Complete the question: 'What time _____ you leave for work every morning?'",
+      "options": [
+        "A) does",
+        "B) are",
+        "C) do",
+        "D) is"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 6,
+      "question": "Fix the error: 'My sister go to college by metro.'",
+      "options": [
+        "A) My sister going to college by metro.",
+        "B) My sister are go to college by metro.",
+        "C) My sister is go to college by metro.",
+        "D) My sister goes to college by metro."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 7,
+      "question": "Fix the error: 'They watches the news at 9 PM every day.'",
+      "options": [
+        "A) They watch the news at 9 PM every day.",
+        "B) They watching the news every day.",
+        "C) They is watch the news every day.",
+        "D) They was watch the news every day."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 8,
+      "question": "Complete the timetable sentence: 'The bank _____ at 10 AM from Monday to Friday.'",
+      "options": [
+        "A) open",
+        "B) opens",
+        "C) opening",
+        "D) are open"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 9,
+      "question": "Which meal do you eat in the morning soon after waking up?",
+      "options": [
+        "A) Dinner",
+        "B) Lunch",
+        "C) Breakfast",
+        "D) Supper"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 10,
+      "question": "Which question asks someone about their usual evening commute?",
+      "options": [
+        "A) How you goes home?",
+        "B) How does you go home?",
+        "C) How are you go home?",
+        "D) How do you go home after work?"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 11,
+      "question": "Fill in the blank: 'After reaching home, I _____ for twenty minutes before dinner.'",
+      "options": [
+        "A) relax",
+        "B) relaxes",
+        "C) relaxing",
+        "D) am relax"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 12,
+      "question": "Choose the right verb form: 'My mother _____ dinner for the whole family at 8 PM.'",
+      "options": [
+        "A) cook",
+        "B) cooks",
+        "C) cooking",
+        "D) cooker"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 13,
+      "question": "Complete the negative sentence: 'We _____ work on Sundays.'",
+      "options": [
+        "A) doesn't",
+        "B) aren't",
+        "C) don't",
+        "D) not"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 14,
+      "question": "How do you ask a friend if they drink tea in the morning?",
+      "options": [
+        "A) Does you drink tea?",
+        "B) Are you drink tea?",
+        "C) You drinking tea?",
+        "D) Do you drink tea in the morning?"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 15,
+      "question": "Complete the short reply: 'Does Priya live near the station?' -> 'Yes, she _____.'",
+      "options": [
+        "A) does",
+        "B) do",
+        "C) is",
+        "D) lives"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 16,
+      "question": "Complete the short negative reply: 'Do you wake up at 5 AM?' -> 'No, I _____.'",
+      "options": [
+        "A) doesn't",
+        "B) don't",
+        "C) am not",
+        "D) won't yesterday"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 17,
+      "question": "Fill in the blank: 'The last metro train _____ at 11 PM every night.'",
+      "options": [
+        "A) depart",
+        "B) departing",
+        "C) departs",
+        "D) are depart"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 18,
+      "question": "Which sentence has a grammatical mistake?",
+      "options": [
+        "A) I check my messages after lunch.",
+        "B) He goes for a jog every morning.",
+        "C) We study together on weekends.",
+        "D) She don't wake up early."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 19,
+      "question": "Complete the routine sequence: 'First I wash my face. _____, I have a cup of tea.'",
+      "options": [
+        "A) Then",
+        "B) Yesterday",
+        "C) Tomorrow",
+        "D) Never"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 20,
+      "question": "Fill in the blank: 'Amit _____ his homework right after school.'",
+      "options": [
+        "A) do",
+        "B) does",
+        "C) doing",
+        "D) are doing"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 21,
+      "question": "Which word means 'Saturday and Sunday, the days away from work or school'?",
+      "options": [
+        "A) Morning",
+        "B) Breakfast",
+        "C) Weekend",
+        "D) Evening"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 22,
+      "question": "Complete the sentence: 'I usually _____ to bed around 10:30 PM.'",
+      "options": [
+        "A) goes",
+        "B) going",
+        "C) am go",
+        "D) go"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 23,
+      "question": "Fill in the blank: 'She _____ yoga for thirty minutes every morning.'",
+      "options": [
+        "A) practises",
+        "B) practise",
+        "C) practising",
+        "D) is practise"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 24,
+      "question": "Correct the question mistake: 'Does she works in a bank?'",
+      "options": [
+        "A) Do she work in a bank?",
+        "B) Does she work in a bank?",
+        "C) Is she work in a bank?",
+        "D) Does she working in a bank?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 25,
+      "question": "Complete the sentence: 'At noon, my colleagues and I _____ lunch together in the canteen.'",
+      "options": [
+        "A) has",
+        "B) having",
+        "C) eat",
+        "D) eats"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 26,
+      "question": "How do you describe a quiet evening at home in Simple Present?",
+      "options": [
+        "A) In the evening, I reading a book.",
+        "B) In the evening, I reads a book.",
+        "C) In the evening, I am read a book.",
+        "D) In the evening, I read a book and listen to music."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 27,
+      "question": "Which word describes the part of the day between 12 PM and 5 PM?",
+      "options": [
+        "A) Afternoon",
+        "B) Midnight",
+        "C) Dawn",
+        "D) Morning"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 28,
+      "question": "Fill in the blank: 'He always _____ his emails before leaving the office.'",
+      "options": [
+        "A) reply",
+        "B) checks",
+        "C) checking",
+        "D) check"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 29,
+      "question": "Complete the question: 'When _____ your office shift end?'",
+      "options": [
+        "A) do",
+        "B) is",
+        "C) does",
+        "D) are"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 30,
+      "question": "Choose the grammatically correct daily-routine sentence:",
+      "options": [
+        "A) My father drive to office every morning.",
+        "B) My father driving to office every morning.",
+        "C) My father is drive to office every morning.",
+        "D) My father drives to the office every morning."
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "10": [
+    {
+      "id": 1,
+      "question": "Which frequency adverb means you do a habit every single time (100%)?",
+      "options": [
+        "A) Always",
+        "B) Rarely",
+        "C) Sometimes",
+        "D) Never"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 2,
+      "question": "Which frequency adverb means you almost never do something (around 10%)?",
+      "options": [
+        "A) Always",
+        "B) Rarely",
+        "C) Usually",
+        "D) Often"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 3,
+      "question": "Which sentence shows the correct word order with a frequency adverb?",
+      "options": [
+        "A) I drink always warm water.",
+        "B) Always I drinks warm water.",
+        "C) I always drink warm water in the morning.",
+        "D) I am always drink warm water."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 4,
+      "question": "Complete the sentence about a healthy habit: 'She _____ skips breakfast because she knows energy matters.'",
+      "options": [
+        "A) always",
+        "B) often",
+        "C) usually",
+        "D) never"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 5,
+      "question": "Fix the error: 'He never tell a lie.'",
+      "options": [
+        "A) He never tells a lie.",
+        "B) He never telling a lie.",
+        "C) He doesn't never tells a lie.",
+        "D) He is never tell a lie."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 6,
+      "question": "Complete the lifestyle sentence: 'We _____ go for a long walk in the park on Sundays.'",
+      "options": [
+        "A) yesterday",
+        "B) often",
+        "C) tomorrow",
+        "D) ago"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 7,
+      "question": "Which habit helps keep your body fit and healthy?",
+      "options": [
+        "A) Sleeping only two hours",
+        "B) Skipping water all day",
+        "C) Exercising regularly",
+        "D) Eating junk food every hour"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 8,
+      "question": "Complete the question: 'How _____ do you practise speaking English with a friend?'",
+      "options": [
+        "A) always",
+        "B) never",
+        "C) rarely",
+        "D) often"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 9,
+      "question": "Choose the right word order with the verb 'be': 'He _____ on time for class.'",
+      "options": [
+        "A) is always",
+        "B) always is",
+        "C) are always",
+        "D) always be"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 10,
+      "question": "Fill in the blank: 'They _____ watch a movie together on Saturday evenings—about once or twice a month.'",
+      "options": [
+        "A) never",
+        "B) sometimes",
+        "C) always",
+        "D) yesterday"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 11,
+      "question": "Which word means 'the way a person regularly lives, works, eats, and spends free time'?",
+      "options": [
+        "A) Accident",
+        "B) Appointment",
+        "C) Lifestyle",
+        "D) Signature"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 12,
+      "question": "Fix the double negative mistake: 'I don't never eat sweets.'",
+      "options": [
+        "A) I not never eat sweets.",
+        "B) I doesn't eat sweets.",
+        "C) I never eats sweets.",
+        "D) I never eat sweets."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 13,
+      "question": "Complete the lifestyle statement: 'Most mornings, I _____ have oats or eggs for breakfast.'",
+      "options": [
+        "A) usually",
+        "B) never",
+        "C) rarely",
+        "D) zero"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 14,
+      "question": "How do you ask someone about their weekend lifestyle?",
+      "options": [
+        "A) How you spends your weekend?",
+        "B) What do you usually do on weekends?",
+        "C) What does you do on weekends?",
+        "D) Why you weekend usually?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 15,
+      "question": "Complete the sentence: 'My grandmother _____ drinks green tea after dinner.'",
+      "options": [
+        "A) every",
+        "B) yesterday",
+        "C) regularly",
+        "D) tomorrow"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 16,
+      "question": "Which sentence describes a good study habit correctly?",
+      "options": [
+        "A) I reviews my notes daily.",
+        "B) She review her notes daily.",
+        "C) We are review notes daily.",
+        "D) She reviews her notes for 15 minutes every evening."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 17,
+      "question": "Complete the sentence: 'Do you _____ read before going to sleep?'",
+      "options": [
+        "A) usually",
+        "B) yesterday",
+        "C) reads",
+        "D) reading"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 18,
+      "question": "Which word means 'giving strength and energy, good for your body and mind'?",
+      "options": [
+        "A) Boring",
+        "B) Healthy",
+        "C) Expensive",
+        "D) Delayed"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 19,
+      "question": "Fill in the blank: 'He _____ drinks soda because he prefers fresh juice.'",
+      "options": [
+        "A) always",
+        "B) daily",
+        "C) rarely",
+        "D) often"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 20,
+      "question": "Correct the mistake: 'Meera always walk to the bus stop.'",
+      "options": [
+        "A) Meera always walking to the bus stop.",
+        "B) Meera is always walk to the bus stop.",
+        "C) Meera always are walking to the bus stop.",
+        "D) Meera always walks to the bus stop."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 21,
+      "question": "Complete the reply: 'Do you eat out often?' -> 'No, I _____ cook at home.'",
+      "options": [
+        "A) usually",
+        "B) never cooks",
+        "C) rarely cooking",
+        "D) am usually"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 22,
+      "question": "Which phrase means 'the hours when you do not have to work or study'?",
+      "options": [
+        "A) Work shift",
+        "B) Free time",
+        "C) Rush hour",
+        "D) Deadline"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 23,
+      "question": "Complete the sentence: 'Drinking enough water every day is a great _____.'",
+      "options": [
+        "A) problem",
+        "B) mistake",
+        "C) habit",
+        "D) delay"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 24,
+      "question": "Identify the habit sentence with a grammatical error:",
+      "options": [
+        "A) I often listen to English podcasts.",
+        "B) They rarely eat fast food.",
+        "C) We sometimes play badminton.",
+        "D) He usually finish work at 6 PM."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 25,
+      "question": "Fill in the blank: 'Whenever she feels stressed, she _____ a short walk outside.'",
+      "options": [
+        "A) takes",
+        "B) take",
+        "C) taking",
+        "D) took tomorrow"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 26,
+      "question": "Which question asks about someone's sleeping schedule?",
+      "options": [
+        "A) What time you sleeps?",
+        "B) What time do you usually go to bed?",
+        "C) When does you sleep?",
+        "D) How sleeps you usually?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 27,
+      "question": "Complete the sentence: 'My parents _____ take a morning walk together at 6 AM.'",
+      "options": [
+        "A) takes",
+        "B) is",
+        "C) always",
+        "D) doesn't"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 28,
+      "question": "Choose the right verb form: 'Good sleep _____ us stay energetic all day.'",
+      "options": [
+        "A) help",
+        "B) helping",
+        "C) to help",
+        "D) helps"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 29,
+      "question": "Which frequency adverb falls between 'rarely' (10%) and 'often' (60%)?",
+      "options": [
+        "A) Sometimes",
+        "B) Never",
+        "C) Always",
+        "D) Usually"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 30,
+      "question": "How do you express a balanced daily routine clearly?",
+      "options": [
+        "A) I balances work and rest.",
+        "B) I balance my work and rest by taking short breaks.",
+        "C) I am balance my work and rest.",
+        "D) I balancing work and rest."
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "11": [
+    {
+      "id": 1,
+      "question": "Which sentence expresses a personal preference correctly?",
+      "options": [
+        "A) I am prefer working from home.",
+        "B) I prefers working from home.",
+        "C) I prefer working from home to commuting daily.",
+        "D) I preferring work from home."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 2,
+      "question": "Complete the sentence: 'I really _____ reading late at night when the house is quiet.'",
+      "options": [
+        "A) liking",
+        "B) am like",
+        "C) likes",
+        "D) enjoy"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 3,
+      "question": "Choose the correct negative dislike for a third-person singular subject: 'Rohan _____ spicy street food.'",
+      "options": [
+        "A) doesn't like",
+        "B) don't like",
+        "C) isn't like",
+        "D) not likes"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 4,
+      "question": "Fix the error: 'I am like cricket very much.'",
+      "options": [
+        "A) I likes cricket very much.",
+        "B) I like cricket very much.",
+        "C) I am liking cricket very much.",
+        "D) I do likes cricket."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 5,
+      "question": "Complete the opinion sentence: 'In my _____, early mornings are best for focused study.'",
+      "options": [
+        "A) think",
+        "B) prefer",
+        "C) opinion",
+        "D) favourite"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 6,
+      "question": "Which sentence politely shares an opinion about smartphones?",
+      "options": [
+        "A) I am think smartphones are useful.",
+        "B) I thinks smartphones are useful.",
+        "C) Smartphones is useful in opinion.",
+        "D) I think smartphones help people stay connected."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 7,
+      "question": "Complete the preference comparison: 'She prefers green tea _____ black coffee.'",
+      "options": [
+        "A) to",
+        "B) than",
+        "C) for",
+        "D) from"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 8,
+      "question": "How do you ask a friend about their favourite movie?",
+      "options": [
+        "A) Which you favourite movie?",
+        "B) What is your favourite movie?",
+        "C) What does your favourite movie?",
+        "D) Who favourite movie yours?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 9,
+      "question": "Complete the reply to 'What do you think of our city?'",
+      "options": [
+        "A) I am agree it's clean.",
+        "B) I thinking it's clean.",
+        "C) I believe it is peaceful and clean.",
+        "D) Opinion mine is clean."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 10,
+      "question": "Correct the mistake: 'She don't enjoy horror movies.'",
+      "options": [
+        "A) She not enjoy horror movies.",
+        "B) She isn't enjoy horror movies.",
+        "C) She don't enjoys horror movies.",
+        "D) She doesn't enjoy horror movies."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 11,
+      "question": "Which polite phrase keeps a friendly conversation going when someone mentions a hobby?",
+      "options": [
+        "A) Tell me more—what do you enjoy most about it?",
+        "B) Stop talking about hobbies.",
+        "C) I don't care at all.",
+        "D) Why you like that?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 12,
+      "question": "Complete the statement: 'They _____ that daily practice builds speaking fluency.'",
+      "options": [
+        "A) believes",
+        "B) believe",
+        "C) believing",
+        "D) are believe"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 13,
+      "question": "Which adjective describes an activity that gives you energy and joy?",
+      "options": [
+        "A) Boring",
+        "B) Dull",
+        "C) Exciting",
+        "D) Stressful"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 14,
+      "question": "How do you express polite disagreement with someone's opinion?",
+      "options": [
+        "A) You are totally wrong!",
+        "B) Shut up, bad idea!",
+        "C) Your brain is wrong.",
+        "D) I see your point, though I feel differently."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 15,
+      "question": "Fill in the blank: 'My brother _____ listening to classical music while studying.'",
+      "options": [
+        "A) loves",
+        "B) love",
+        "C) loving",
+        "D) is love"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 16,
+      "question": "Which polite reply agrees with 'Regular exercise keeps us active'?",
+      "options": [
+        "A) I am agree with you.",
+        "B) I agree with you completely.",
+        "C) Agree I am.",
+        "D) I agrees you."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 17,
+      "question": "Complete the sentence: 'I don't really _____ waiting in long queues.'",
+      "options": [
+        "A) likes",
+        "B) liked",
+        "C) like",
+        "D) liking"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 18,
+      "question": "Choose the grammatically correct preference sentence:",
+      "options": [
+        "A) He prefers live in a quiet town.",
+        "B) He prefer living in a quiet town.",
+        "C) He preferring living in a quiet town.",
+        "D) He prefers living in a quiet town."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 19,
+      "question": "Which verb means 'to suggest something good based on your own positive experience'?",
+      "options": [
+        "A) Recommend",
+        "B) Refuse",
+        "C) Complain",
+        "D) Hesitate"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 20,
+      "question": "Complete the question: 'Do you _____ city life or village life?'",
+      "options": [
+        "A) prefers",
+        "B) prefer",
+        "C) preferring",
+        "D) preferred"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 21,
+      "question": "Which sentence expresses a strong opinion about healthy eating?",
+      "options": [
+        "A) I strongly believes in eating fresh vegetables.",
+        "B) I am believe in eating fresh vegetables.",
+        "C) I strongly believe that home-cooked meals are healthier.",
+        "D) Strongly opinion I have fresh vegetables."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 22,
+      "question": "Fix the error: 'What does you think about online classes?'",
+      "options": [
+        "A) What is you think about online classes?",
+        "B) What you think about online classes?",
+        "C) What are you thinking yesterday?",
+        "D) What do you think about online classes?"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 23,
+      "question": "Complete the sentence: 'This chair is very _____; I can sit here for hours.'",
+      "options": [
+        "A) comfortable",
+        "B) uncomfortable",
+        "C) boring",
+        "D) delicious"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 24,
+      "question": "How do you ask a friend if they liked the restaurant you visited?",
+      "options": [
+        "A) How you think restaurant?",
+        "B) Did you enjoy the food at that restaurant?",
+        "C) What restaurant likes you?",
+        "D) Why you opinion restaurant?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 25,
+      "question": "Complete the sentence: 'My sister _____ that learning a new language opens great career opportunities.'",
+      "options": [
+        "A) think",
+        "B) thinking",
+        "C) thinks",
+        "D) are think"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 26,
+      "question": "Which response is warm and natural when a colleague shares good news?",
+      "options": [
+        "A) Never tell me.",
+        "B) That's terrible.",
+        "C) I don't think.",
+        "D) That's wonderful! I'm so happy for you."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 27,
+      "question": "Fill in the blank: '_____ is your favourite cuisine—South Indian or Chinese?'",
+      "options": [
+        "A) Which",
+        "B) Who",
+        "C) Whom",
+        "D) Where"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 28,
+      "question": "Choose the right verb form: 'Both of my parents _____ gardening on weekends.'",
+      "options": [
+        "A) enjoys",
+        "B) enjoy",
+        "C) enjoying",
+        "D) is enjoy"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 29,
+      "question": "Which word describes a lecture or movie that fails to hold your interest?",
+      "options": [
+        "A) Helpful",
+        "B) Exciting",
+        "C) Boring",
+        "D) Delicious"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 30,
+      "question": "Complete the friendly transition in conversation: 'I also enjoy cricket. What _____ you?'",
+      "options": [
+        "A) for",
+        "B) with",
+        "C) from",
+        "D) about"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "12": [
+    {
+      "id": 1,
+      "question": "What are you doing right now? Choose the grammatically correct reply:",
+      "options": [
+        "A) I am typing an important email.",
+        "B) I typing an important email.",
+        "C) I is typing an important email.",
+        "D) I are typing an important email."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 2,
+      "question": "Complete the Present Continuous sentence: 'She _____ preparing lunch in the kitchen.'",
+      "options": [
+        "A) are",
+        "B) is",
+        "C) am",
+        "D) be"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 3,
+      "question": "Fill in the blank: 'The children _____ playing cricket in the park right now.'",
+      "options": [
+        "A) is",
+        "B) am",
+        "C) are",
+        "D) was"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 4,
+      "question": "Correct the mistake: 'They waiting outside the gate.'",
+      "options": [
+        "A) They is waiting outside the gate.",
+        "B) They am waiting outside the gate.",
+        "C) They be waiting outside the gate.",
+        "D) They are waiting outside the gate."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 5,
+      "question": "Choose the correctly spelled '-ing' form of 'run':",
+      "options": [
+        "A) running",
+        "B) runing",
+        "C) runying",
+        "D) runsing"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 6,
+      "question": "Choose the correctly spelled '-ing' form of 'sit':",
+      "options": [
+        "A) siting",
+        "B) sitting",
+        "C) sittting",
+        "D) sitsing"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 7,
+      "question": "Fill in the blank: 'Look outside! It _____ raining heavily.'",
+      "options": [
+        "A) are",
+        "B) am",
+        "C) is",
+        "D) be"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 8,
+      "question": "Complete the phone update: 'Please hold on; I _____ opening the file right now.'",
+      "options": [
+        "A) is",
+        "B) are",
+        "C) be",
+        "D) am"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 9,
+      "question": "Which sentence shows an action happening around these days (current temporary period)?",
+      "options": [
+        "A) I am learning Spanish this month.",
+        "B) I learned Spanish last year.",
+        "C) I will learn Spanish next decade.",
+        "D) I spoke Spanish yesterday."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 10,
+      "question": "Fix the error: 'My brother are studying for his exams now.'",
+      "options": [
+        "A) My brother am studying for his exams now.",
+        "B) My brother is studying for his exams now.",
+        "C) My brother studying for his exams now.",
+        "D) My brother be studying for his exams now."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 11,
+      "question": "Choose the right verb form: 'Who _____ speaking on the stage at the moment?'",
+      "options": [
+        "A) are",
+        "B) am",
+        "C) is",
+        "D) do"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 12,
+      "question": "Complete the negative Present Continuous sentence: 'I _____ watching TV right now; I'm reading.'",
+      "options": [
+        "A) not",
+        "B) amn't",
+        "C) don't",
+        "D) am not"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 13,
+      "question": "Fill in the blank: 'Listen! Someone _____ knocking at the front door.'",
+      "options": [
+        "A) is",
+        "B) are",
+        "C) am",
+        "D) were"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 14,
+      "question": "Choose the right verb form: 'We are _____ our project presentation today.'",
+      "options": [
+        "A) finish",
+        "B) finishing",
+        "C) finished",
+        "D) finishes"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 15,
+      "question": "Identify the present-continuous sentence that is grammatically INCORRECT:",
+      "options": [
+        "A) She is reading a novel.",
+        "B) I am drinking tea.",
+        "C) He are washing his car.",
+        "D) They are cleaning the room."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 16,
+      "question": "Complete the question: 'Is your sister _____ dinner right now?'",
+      "options": [
+        "A) cook",
+        "B) cooked",
+        "C) cooks",
+        "D) cooking"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 17,
+      "question": "Choose the short affirmative reply to 'Are they working from home today?'",
+      "options": [
+        "A) Yes, they are.",
+        "B) Yes, they do.",
+        "C) Yes, they working.",
+        "D) Yes, they is."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 18,
+      "question": "Complete the sentence: 'The team is _____ a new office branch this quarter.'",
+      "options": [
+        "A) open",
+        "B) opening",
+        "C) opened",
+        "D) opens"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 19,
+      "question": "Which time expression signals Present Continuous?",
+      "options": [
+        "A) Last month",
+        "B) Two days ago",
+        "C) Right now",
+        "D) Every Sunday"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 20,
+      "question": "Complete the sentence: 'You _____ making very good progress in your speaking.'",
+      "options": [
+        "A) is",
+        "B) am",
+        "C) be",
+        "D) are"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 21,
+      "question": "Fill in the blank: 'He is _____ on the phone with a client.'",
+      "options": [
+        "A) talking",
+        "B) talk",
+        "C) talked",
+        "D) talks"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 22,
+      "question": "Choose the correctly spelled '-ing' form of 'make':",
+      "options": [
+        "A) makeing",
+        "B) making",
+        "C) makking",
+        "D) makesing"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 23,
+      "question": "What polite expression asks someone to wait briefly while you check something?",
+      "options": [
+        "A) Stop forever.",
+        "B) Leave now.",
+        "C) Give me a second.",
+        "D) I already finished."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 24,
+      "question": "Complete the question: 'Where _____ Neha going with her suitcase?'",
+      "options": [
+        "A) are",
+        "B) am",
+        "C) does",
+        "D) is"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 25,
+      "question": "Fix the error: 'I am write a message to my teacher.'",
+      "options": [
+        "A) I am writing a message to my teacher.",
+        "B) I writing a message to my teacher.",
+        "C) I is writing a message to my teacher.",
+        "D) I am wrote a message to my teacher."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 26,
+      "question": "Complete the sentence: 'Why _____ you smiling at your phone?'",
+      "options": [
+        "A) is",
+        "B) are",
+        "C) do",
+        "D) am"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 27,
+      "question": "Fill in the blank: 'Right now, many students _____ attending the live workshop.'",
+      "options": [
+        "A) is",
+        "B) am",
+        "C) are",
+        "D) was"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 28,
+      "question": "Which sentence describes something happening in your room at this exact moment?",
+      "options": [
+        "A) The fan spin fast.",
+        "B) The fan is spin fast.",
+        "C) The fan are spinning fast.",
+        "D) The ceiling fan is spinning quietly."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 29,
+      "question": "Complete the sentence: 'Currently, I _____ working on a software project.'",
       "options": [
         "A) am",
         "B) is",
@@ -116,4236 +3979,13 @@ const HINDI_QUIZ_BANK = {
       "correctIndex": 0
     },
     {
-      "id": 10,
-      "question": "Which article correctly fits: 'I am ____ artist.'?",
-      "questionHindi": "कौन सा आर्टिकल सही है: 'I am ____ artist.'?",
-      "options": [
-        "A) 'a'",
-        "B) 'an'",
-        "C) 'the'",
-        "D) no article needed"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
-      "options": [
-        "A) 'an'",
-        "B) 'the'",
-        "C) 'a'",
-        "D) no article needed"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) 'I'",
-        "B) Me",
-        "C) Am",
-        "D) My"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
-      "options": [
-        "A) My",
-        "B) 'I'",
-        "C) Me",
-        "D) Am"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 14,
-      "question": "Fill in the blank (एक): 'I have ____ passion for learning new languages.'",
-      "questionHindi": "रिक्त स्थान भरें (एक): 'I have ____ passion for learning new languages.'",
-      "options": [
-        "A) 'an'",
-        "B) 'a'",
-        "C) 'the'",
-        "D) my"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) is",
-        "B) are",
-        "C) am",
-        "D) was"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) Please tell your hobby.",
-        "B) Please show your place.",
-        "C) Please meet your goal.",
-        "D) Please introduce yourself."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
-      "options": [
-        "A) I enjoy listening to music in my free time.",
-        "B) My free time is listen music.",
-        "C) I am listening music free time.",
-        "D) I like music in my work time."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 18,
-      "question": "Translate the sentence: 'मेरा मुख्य लक्ष्य अंग्रेजी बोलना सुधारना है।'",
-      "questionHindi": "वाक्य का अनुवाद करें: 'मेरा मुख्य लक्ष्य अंग्रेजी बोलना सुधारना है।'",
-      "options": [
-        "A) My main hobby is learning English.",
-        "B) My primary goal is to improve my English speaking skills.",
-        "C) I am improving my English goal.",
-        "D) My profession is English speaking skills."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
-      "options": [
-        "A) What is your hometown like?",
-        "B) Where do you live now?",
-        "C) Where are you originally from?",
-        "D) Which profession are you from?"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
-      "options": [
-        "A) What is your hometown name?",
-        "B) Where is your hometown located?",
-        "C) How is your hometown city?",
-        "D) What do you like most about your hometown?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) Hobby",
-        "B) Goal",
-        "C) Name",
-        "D) Place"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
-      "options": [
-        "A) Tell your goal",
-        "B) Introduce yourself",
-        "C) Ask a question",
-        "D) Describe your city"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) Introduce",
-        "B) Enjoy",
-        "C) Improve",
-        "D) Speak"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
-      "options": [
-        "A) Country",
-        "B) Profession",
-        "C) Skill",
-        "D) Hometown"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 25,
-      "question": "Select the grammatically correct sentence:",
-      "questionHindi": "व्याकरण की दृष्टि से सही वाक्य चुनें:",
-      "options": [
-        "A) I am a student from Mumbai.",
-        "B) I is a student from Mumbai.",
-        "C) My am a student from Mumbai.",
-        "D) I are a student from Mumbai."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 26,
-      "question": "Select the grammatically correct sentence:",
-      "questionHindi": "व्याकरण की दृष्टि से सही वाक्य चुनें:",
-      "options": [
-        "A) I am an accountant.",
-        "B) I am a accountant.",
-        "C) My name am an accountant.",
-        "D) I is an accountant."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
-      "options": [
-        "A) one",
-        "B) two",
-        "C) 'an'",
-        "D) 'a'"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
-      "options": [
-        "A) My",
-        "B) Me",
-        "C) 'I'",
-        "D) Mine"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
-      "options": [
-        "A) I am introducing you today.",
-        "B) My name is meeting you.",
-        "C) I am happy to see your place.",
-        "D) I am meeting you for the first time."
-      ],
-      "correctIndex": 3
-    },
-    {
       "id": 30,
-      "question": "Translate the sentence describing your two favorite hobbies: 'मेरे दो पसंदीदा शौक खाना पकाना और तैरना हैं।'",
-      "questionHindi": "अपने दो पसंदीदा शौक (two hobbies) बताने वाले वाक्य का अनुवाद करें:",
-      "options": [
-        "A) My two favorite hobbies are cooking and swimming.",
-        "B) I like two hobbies is cook and swim.",
-        "C) My goal is cooking and swimming.",
-        "D) I am hobbies are cooking and swimming."
-      ],
-      "correctIndex": 0
-    }
-  ],
-  "2": [
-    {
-      "id": 1,
-      "question": "He is my father.",
-      "questionHindi": "वह मेरे पिताजी हैं।",
-      "options": [
-        "A) He is my father.",
-        "B) She is my father.",
-        "C) They is my father.",
-        "D) We is my father."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 2,
-      "question": "Choose the correct pronoun for a female classmate: '____ is my classmate.'",
-      "questionHindi": "एक महिला सहपाठी के लिए सही सर्वनाम चुनें: '____ is my classmate.'",
-      "options": [
-        "A) He",
-        "B) They",
-        "C) We",
-        "D) She"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
-      "options": [
-        "A) He is my friend.",
-        "B) They are my friends.",
-        "C) She is my friend.",
-        "D) We is my friends."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 4,
-      "question": "Fill in the blank: 'My brother is kind. ____ is very helpful.'",
-      "questionHindi": "रिक्त स्थान भरें: 'My brother is kind. ____ is very helpful.'",
-      "options": [
-        "A) She",
-        "B) They",
-        "C) We",
-        "D) He"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
-      "options": [
-        "A) She are my mother.",
-        "B) They is my mother.",
-        "C) He is my mother.",
-        "D) She is my mother."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 6,
-      "question": "Complete the sentence: 'We ____ colleagues at the office.'",
-      "questionHindi": "वाक्य पूरा करें: 'We ____ colleagues at the office.'",
-      "options": [
-        "A) are",
-        "B) is",
-        "C) am",
-        "D) be"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 7,
-      "question": "Translate: 'मेरी बहन एक शिक्षिका है।'",
-      "questionHindi": "अनुवाद करें: 'मेरी बहन एक शिक्षिका है।'",
-      "options": [
-        "A) He is a teacher.",
-        "B) She is a teacher.",
-        "C) They are teachers.",
-        "D) We are teachers."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 8,
-      "question": "Choose the correct grammar: '____ are my classmates.'",
-      "questionHindi": "सही व्याकरण चुनें: '____ are my classmates.'",
-      "options": [
-        "A) He",
-        "B) She",
-        "C) It",
-        "D) They"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
-      "options": [
-        "A) She is my friend.",
-        "B) He is my friend.",
-        "C) They are my friends.",
-        "D) We is my friend."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 10,
-      "question": "Which sentence is grammatically correct?",
-      "questionHindi": "कौन सा वाक्य व्याकरण की दृष्टि से सही है?",
-      "options": [
-        "A) They is my sister.",
-        "B) She are my sister.",
-        "C) He is my brother.",
-        "D) We is my brother."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
-      "options": [
-        "A) They are friends.",
-        "B) We are friends.",
-        "C) She is a friend.",
-        "D) He is a friend."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) They",
-        "B) We",
-        "C) He",
-        "D) It"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
-      "options": [
-        "A) She is my colleague.",
-        "B) They are my colleagues.",
-        "C) He is my colleague.",
-        "D) I is my colleague."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 14,
-      "question": "Choose the correct form: 'My sister and I ____ happy.'",
-      "questionHindi": "सही रूप चुनें: 'My sister and I ____ happy.'",
-      "options": [
-        "A) is",
-        "B) are",
-        "C) am",
-        "D) be"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) Friend",
-        "B) Colleague",
-        "C) Classmate",
-        "D) Teacher"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) He is my colleague.",
-        "B) They are my colleagues.",
-        "C) She is my colleague.",
-        "D) We are my colleagues."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
-      "options": [
-        "A) She is my friend.",
-        "B) They are my friend.",
-        "C) He is my friend.",
-        "D) We is my friend."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 18,
-      "question": "Fill in the blank: '____ is my sister, she is a doctor.'",
-      "questionHindi": "रिक्त स्थान भरें: '____ is my sister, she is a doctor.'",
-      "options": [
-        "A) He",
-        "B) They",
-        "C) We",
-        "D) She"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
-      "options": [
-        "A) मित्र",
-        "B) सहकर्मी",
-        "C) भाई",
-        "D) शिक्षिका"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
-      "options": [
-        "A) They",
-        "B) He",
-        "C) She",
-        "D) We"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) He is my brother.",
-        "B) They is my brother.",
-        "C) She are my brother.",
-        "D) We is my brother."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
-      "options": [
-        "A) He is my mother and he is good.",
-        "B) They are my mother and they are good.",
-        "C) She is my mother and she is good.",
-        "D) We are my mother and we are good."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) He is a helpful classmate.",
-        "B) She are a helpful classmate.",
-        "C) They is a helpful classmate.",
-        "D) We is a helpful classmate."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
-      "options": [
-        "A) He",
-        "B) She",
-        "C) They",
-        "D) It"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 25,
-      "question": "What does 'She is my sister' mean in Hindi?",
-      "questionHindi": "'She is my sister' का हिंदी में क्या अर्थ है?",
-      "options": [
-        "A) वह मेरा भाई है।",
-        "B) वह मेरी बहन है।",
-        "C) वे मेरी बहनें हैं।",
-        "D) हम बहनें हैं।"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 26,
-      "question": "Complete the sentence: 'My friend and I ____ classmates.'",
-      "questionHindi": "वाक्य पूरा करें: 'My friend and I ____ classmates.'",
-      "options": [
-        "A) is",
-        "B) am",
-        "C) are",
-        "D) be"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
-      "options": [
-        "A) He",
-        "B) She",
-        "C) They",
-        "D) We"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
-      "options": [
-        "A) He and she is good.",
-        "B) They are good.",
-        "C) She and he is good.",
-        "D) We is good."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
-      "options": [
-        "A) They are my friends.",
-        "B) He are my friends.",
-        "C) She are my friends.",
-        "D) We is my friends."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 30,
-      "question": "Select the correct phrase for 'वे मेरे सहपाठी हैं'.",
-      "questionHindi": "'वे मेरे सहपाठी हैं' के लिए सही वाक्यांश चुनें।",
-      "options": [
-        "A) He is my classmate.",
-        "B) She is my classmate.",
-        "C) They are my classmates.",
-        "D) We is my classmates."
-      ],
-      "correctIndex": 2
-    }
-  ],
-  "3": [
-    {
-      "id": 1,
-      "question": "Choose the correct translation: 'मेरे पास एक पुरानी किताब है।'",
-      "questionHindi": "Choose the correct translation: 'मेरे पास एक पुरानी किताब है।'",
-      "options": [
-        "A) I has an old book.",
-        "B) This have an old book.",
-        "C) That has an old book.",
-        "D) I have an old book."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 2,
-      "question": "Complete the sentence: 'My brother ____ a new bicycle.'",
-      "questionHindi": "वाक्य पूरा करें: 'My brother ____ a new bicycle.'",
-      "options": [
-        "A) have",
-        "B) these",
-        "C) those",
-        "D) has"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
-      "options": [
-        "A) This is my favorite bag.",
-        "B) This are my favorite bags.",
-        "C) This have my bag.",
-        "D) This my bag is."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 4,
-      "question": "Translate: 'ये मेरे माता-पिता हैं।'",
-      "questionHindi": "Translate: 'ये मेरे माता-पिता हैं।'",
-      "options": [
-        "A) That is my parents.",
-        "B) These is my parents.",
-        "C) This are my parents.",
-        "D) These are my parents."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
-      "options": [
-        "A) My sister have a teacher.",
-        "B) My sister has a teacher.",
-        "C) My sister this a teacher.",
-        "D) My sister is a teacher."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 6,
-      "question": "Choose the correct word for 'वह मेरा घर है।'",
-      "questionHindi": "Choose the correct word for 'वह मेरा घर है।'",
-      "options": [
-        "A) This is my home.",
-        "B) These is my home.",
-        "C) Those are my home.",
-        "D) That is my home."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 7,
-      "question": "Fill in the blank: '____ are my friends playing in the garden.'",
-      "questionHindi": "खाली स्थान भरें: '____ are my friends playing in the garden.'",
-      "options": [
-        "A) This",
-        "B) That",
-        "C) Has",
-        "D) Those"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 8,
-      "question": "Identify the correct English translation for 'मेरी बहन के पास एक गुड़िया है।'",
-      "questionHindi": "Identify the correct English translation for 'मेरी बहन के पास एक गुड़िया है।'",
-      "options": [
-        "A) My sister have a doll.",
-        "B) My sister is a doll.",
-        "C) My sister that a doll.",
-        "D) My sister has a doll."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
-      "options": [
-        "A) They has a big house.",
-        "B) They this a big house.",
-        "C) They those a big house.",
-        "D) They have a big house."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 10,
-      "question": "Translate: 'वे मेरी किताबें हैं।'",
-      "questionHindi": "Translate: 'वे मेरी किताबें हैं।'",
-      "options": [
-        "A) Those are my books.",
-        "B) These is my books.",
-        "C) That are my books.",
-        "D) This is my books."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
-      "options": [
-        "A) have",
-        "B) these",
-        "C) has",
-        "D) this"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) That is my favorite room.",
-        "B) These are my favorite rooms.",
-        "C) This is my favorite room.",
-        "D) Those is my favorite room."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
-      "options": [
-        "A) I have a special watch.",
-        "B) I has a special watch.",
-        "C) I that a special watch.",
-        "D) I this a special watch."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 14,
-      "question": "Translate: 'क्या तुम्हारे पास एक पालतू कुत्ता है?'",
-      "questionHindi": "Translate: 'क्या तुम्हारे पास एक पालतू कुत्ता है?'",
-      "options": [
-        "A) Has you a pet dog?",
-        "B) Is you a pet dog?",
-        "C) Have you a pet dog?",
-        "D) That you a pet dog?"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) This",
-        "B) That",
-        "C) Those",
-        "D) Has"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) have",
-        "B) this",
-        "C) has",
-        "D) these"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
-      "options": [
-        "A) These toys are mine.",
-        "B) Those toys are mine.",
-        "C) This toys are mine.",
-        "D) That toys are mine."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 18,
-      "question": "Which sentence correctly describes a family activity?",
-      "questionHindi": "कौन सा वाक्य पारिवारिक गतिविधि का सही वर्णन करता है?",
-      "options": [
-        "A) We has dinner together.",
-        "B) We have dinner together.",
-        "C) We this dinner together.",
-        "D) We those dinner together."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
-      "options": [
-        "A) These",
-        "B) Those",
-        "C) This",
-        "D) Have"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
-      "options": [
-        "A) They has a big house.",
-        "B) They have a big house.",
-        "C) They this a big house.",
-        "D) They those a big house."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) This",
-        "B) That",
-        "C) Those",
-        "D) Has"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
-      "options": [
-        "A) My brother is a doctor.",
-        "B) My brother has a doctor.",
-        "C) My brother this a doctor.",
-        "D) My brother those a doctor."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) That is my pen.",
-        "B) This is my pen.",
-        "C) These are my pens.",
-        "D) Those are my pens."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
-      "options": [
-        "A) has",
-        "B) have",
-        "C) this",
-        "D) that"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 25,
-      "question": "Which sentence describes your belongings?",
-      "questionHindi": "कौन सा वाक्य आपके सामान का वर्णन करता है?",
-      "options": [
-        "A) I have a blue bag.",
-        "B) I has a blue bag.",
-        "C) I this a blue bag.",
-        "D) I that a blue bag."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 26,
-      "question": "Translate: 'वे मेरे दोस्त हैं।'",
-      "questionHindi": "Translate: 'वे मेरे दोस्त हैं।'",
-      "options": [
-        "A) These are my friends.",
-        "B) Those are my friends.",
-        "C) This is my friend.",
-        "D) That is my friend."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
-      "options": [
-        "A) have",
-        "B) has",
-        "C) this",
-        "D) those"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
-      "options": [
-        "A) These",
-        "B) Those",
-        "C) This",
-        "D) Have"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
-      "options": [
-        "A) I has many books.",
-        "B) I have many books.",
-        "C) I this many books.",
-        "D) I those many books."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 30,
-      "question": "Select the correct option for 'वह मेरा भाई है।'",
-      "questionHindi": "Select the correct option for 'वह मेरा भाई है।'",
-      "options": [
-        "A) This is my brother.",
-        "B) That is my brother.",
-        "C) These are my brothers.",
-        "D) Those are my brothers."
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "4": [
-    {
-      "id": 1,
-      "question": "Choose the correct translation: 'मैं तैर सकता हूँ, लेकिन मैं साइकिल नहीं चला सकता।'",
-      "questionHindi": "मैं तैर सकता हूँ, लेकिन मैं साइकिल नहीं चला सकता।",
-      "options": [
-        "A) I could swim, but I can't ride a bike.",
-        "B) I can swim, and I can ride a bike.",
-        "C) I can't swim, but I can ride a bike.",
-        "D) I can swim, but I can't ride a bicycle."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 2,
-      "question": "Which sentence is the most polite way to ask for help?",
-      "questionHindi": "मदद मांगने का सबसे विनम्र तरीका कौन सा है?",
-      "options": [
-        "A) Help me now.",
-        "B) Can you help me?",
-        "C) You help me.",
-        "D) Could you please help me with this?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
-      "options": [
-        "A) Can you explain me in Hindi?",
-        "B) Could you explain Hindi to me?",
-        "C) Can you explain me to Hindi?",
-        "D) Could you explain to me in Hindi?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 4,
-      "question": "Fill in the blank: 'I ______ play the guitar when I was a child, but I can play it perfectly now.'",
-      "questionHindi": "रिक्त स्थान भरें: 'मैं बचपन में गिटार नहीं बजा सकता था, लेकिन अब मैं इसे पूरी तरह बजा सकता हूँ।'",
-      "options": [
-        "A) can",
-        "B) can't",
-        "C) could",
-        "D) couldn't"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
-      "options": [
-        "A) I couldn't come tomorrow.",
-        "B) I can come tomorrow.",
-        "C) I could come tomorrow.",
-        "D) I can't come tomorrow."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 6,
-      "question": "Choose the best response to: 'Could you help me carry these bags?'",
-      "questionHindi": "'क्या आप इन बैगों को ले जाने में मेरी मदद कर सकते हैं?' का सबसे अच्छा उत्तर चुनें।",
-      "options": [
-        "A) Yes, I can't.",
-        "B) No, I can.",
-        "C) I could not.",
-        "D) Sure, I'd be happy to help."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 7,
-      "question": "Identify the correct sentence: 'क्या आप मेरी फाइल चेक कर सकते हैं?'",
-      "questionHindi": "क्या आप मेरी फाइल चेक कर सकते हैं?",
-      "options": [
-        "A) Can you check my file?",
-        "B) Could you checking my file?",
-        "C) Can you checking my file?",
-        "D) Could you check my file?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 8,
-      "question": "Fill in the blank: '______ you please pass the salt?' (Polite request)",
-      "questionHindi": "रिक्त स्थान भरें: 'क्या आप कृपया नमक पास कर सकते हैं?' (विनम्र अनुरोध)",
-      "options": [
-        "A) Can",
-        "B) Should",
-        "C) Could",
-        "D) Must"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
-      "options": [
-        "A) मैं दो भाषाएं बोल सकता हूँ।",
-        "B) मैं दो भाषाएं बोलता था।",
-        "C) मैं दो भाषाएं बोलूँगा।",
-        "D) मैं दो भाषाओं को समझता हूँ।"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 10,
-      "question": "Choose the grammatically correct sentence.",
-      "questionHindi": "व्याकरण की दृष्टि से सही वाक्य चुनें।",
-      "options": [
-        "A) She can to dance well.",
-        "B) She cans dance well.",
-        "C) She can dance well.",
-        "D) She could to dance well."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
-      "options": [
-        "A) I can run fast.",
-        "B) I can't run fast.",
-        "C) I couldn't run fast.",
-        "D) I could run fast."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) She can cook very well.",
-        "B) She could cook very well.",
-        "C) She can't cook very well.",
-        "D) She could not cook very well."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
-      "options": [
-        "A) can",
-        "B) can't",
-        "C) could",
-        "D) couldn't"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 14,
-      "question": "How do you politely decline help?",
-      "questionHindi": "आप विनम्रतापूर्वक मदद के लिए मना कैसे करेंगे?",
-      "options": [
-        "A) No, I can't.",
-        "B) I am busy, go away.",
-        "C) I'm sorry, I'm a bit busy right now.",
-        "D) I can't help you."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) Can you tell me where the station is?",
-        "B) Could you tell me where is the station?",
-        "C) Can you tell me where is the station?",
-        "D) Could you tell where the station is?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) I could play chess.",
-        "B) I can play chess.",
-        "C) I couldn't play chess.",
-        "D) I was able to play chess."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
-      "options": [
-        "A) can",
-        "B) could",
-        "C) can't",
-        "D) couldn't"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 18,
-      "question": "Translate: 'क्या मैं आपकी मदद कर सकता हूँ?'",
-      "questionHindi": "क्या मैं आपकी मदद कर सकता हूँ?",
-      "options": [
-        "A) Can I help you?",
-        "B) Could I help you?",
-        "C) Do I help you?",
-        "D) Could I helped you?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
-      "options": [
-        "A) can",
-        "B) could",
-        "C) can't",
-        "D) couldn't"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
-      "options": [
-        "A) Can you help me?",
-        "B) Could you please help me?",
-        "C) Help me, please.",
-        "D) Will you help me?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) I couldn't drive before, but now I can.",
-        "B) I can't drive before, but now I could.",
-        "C) I can drive before, but now I couldn't.",
-        "D) I couldn't drive before, but now I could."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
-      "options": [
-        "A) I am can paint.",
-        "B) I can painting.",
-        "C) I can paint.",
-        "D) I painting can."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) helping",
-        "B) help",
-        "C) to help",
-        "D) helped"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
-      "options": [
-        "A) मैं तुम्हें सुन सकता हूँ।",
-        "B) मैं तुम्हें नहीं सुन सकता।",
-        "C) क्या तुम मुझे सुन सकते हो?",
-        "D) मैं तुम्हें सुन पाया।"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 25,
-      "question": "Choose the correct sentence structure.",
-      "questionHindi": "सही वाक्य संरचना चुनें।",
-      "options": [
-        "A) Can you speak English?",
-        "B) Can you to speak English?",
-        "C) You can speak English?",
-        "D) Speak you English can?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 26,
-      "question": "Fill in the blank: 'She ______ sing beautifully when she was a teenager.'",
-      "questionHindi": "रिक्त स्थान भरें: 'वह जब किशोरी थी तब बहुत सुंदर गा सकती थी।'",
-      "options": [
-        "A) can",
-        "B) could",
-        "C) can't",
-        "D) is able"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
-      "options": [
-        "A) Can you give me some water?",
-        "B) Could you give me some water?",
-        "C) Can you gave me some water?",
-        "D) Could you gave me some water?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
-      "options": [
-        "A) I can't read this map.",
-        "B) I couldn't read this map.",
-        "C) I can read this map.",
-        "D) I could read this map."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
-      "options": [
-        "A) Yes, I could.",
-        "B) Yes, I can.",
-        "C) No, I can.",
-        "D) Yes, I am."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 30,
-      "question": "Fill in the blank: 'I ______ run fast back then, but now I am too tired.'",
-      "questionHindi": "रिक्त स्थान भरें: 'मैं तब तेज दौड़ सकता था, लेकिन अब मैं बहुत थक गया हूँ।'",
-      "options": [
-        "A) can",
-        "B) could",
-        "C) can't",
-        "D) couldn't"
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "5": [
-    {
-      "id": 1,
-      "question": "Translate: 'I have to finish my project by tomorrow.'",
-      "questionHindi": "अनुवाद करें: 'मुझे कल तक अपना प्रोजेक्ट पूरा करना है।'",
-      "options": [
-        "A) I have to finish my project by tomorrow.",
-        "B) I had to finish my project by tomorrow.",
-        "C) I should finish my project by tomorrow.",
-        "D) I has to finish my project by tomorrow."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 2,
-      "question": "Which sentence correctly describes a past responsibility?",
-      "questionHindi": "कौन सा वाक्य पिछली जिम्मेदारी का सही वर्णन करता है?",
-      "options": [
-        "A) She has to clean the house.",
-        "B) He should clean the room.",
-        "C) I have to cook dinner.",
-        "D) They had to attend the meeting yesterday."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
-      "options": [
-        "A) You have to quit your job.",
-        "B) You should prioritize your tasks.",
-        "C) You has to do everything at once.",
-        "D) You had to ignore your deadlines."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 4,
-      "question": "Choose the correct phrase for: 'उसे आज जल्दी उठना है।'",
-      "questionHindi": "Choose the correct phrase for: 'उसे आज जल्दी उठना है।'",
-      "options": [
-        "A) He has to wake up early today.",
-        "B) He have to wake up early today.",
-        "C) He should wake up early today.",
-        "D) He had to wake up early today."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
-      "options": [
-        "A) has to",
-        "B) should",
-        "C) have to",
-        "D) had to"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 6,
-      "question": "Translate: 'You should take a break if you are tired.'",
-      "questionHindi": "अनुवाद करें: 'यदि आप थक गए हैं तो आपको ब्रेक लेना चाहिए।'",
-      "options": [
-        "A) You should take a break if you are tired.",
-        "B) You have to take a break if you are tired.",
-        "C) You had to take a break if you are tired.",
-        "D) You has to take a break if you are tired."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 7,
-      "question": "Which option correctly uses 'has to'?",
-      "questionHindi": "कौन सा विकल्प 'has to' का सही उपयोग करता है?",
-      "options": [
-        "A) They has to work late.",
-        "B) I has to study today.",
-        "C) We has to go now.",
-        "D) She has to finish her homework."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 8,
-      "question": "If you have multiple deadlines, what should you do?",
-      "questionHindi": "यदि आपके पास कई समय सीमाएं (deadlines) हैं, तो आपको क्या करना चाहिए?",
-      "options": [
-        "A) You have to ignore them.",
-        "B) You should prioritize your duties.",
-        "C) You had to work only on one.",
-        "D) You has to leave early."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
-      "options": [
-        "A) I have to cook food.",
-        "B) I should cook food.",
-        "C) I has to cook food.",
-        "D) I had to cook food yesterday."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 10,
-      "question": "Which sentence gives advice?",
-      "questionHindi": "कौन सा वाक्य सलाह देता है?",
-      "options": [
-        "A) He has to study hard.",
-        "B) You should talk to your manager.",
-        "C) I had to finish the work.",
-        "D) She has to go home."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
-      "options": [
-        "A) has to",
-        "B) had to",
-        "C) have to",
-        "D) should"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) To do all work at once.",
-        "B) To focus on the most important tasks first.",
-        "C) To ignore your deadlines.",
-        "D) To ask someone else to do your work."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
-      "options": [
-        "A) Do you have to go to the office?",
-        "B) Should you go to the office?",
-        "C) Did you have to go to the office yesterday?",
-        "D) Does she have to go to the office?"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 14,
-      "question": "Which grammar form is used for a present obligation for 'He'?",
-      "questionHindi": "'He' के लिए वर्तमान बाध्यता (obligation) के लिए किस व्याकरण रूप का उपयोग किया जाता है?",
-      "options": [
-        "A) have to",
-        "B) has to",
-        "C) had to",
-        "D) should"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) I have to report to work at 9 AM.",
-        "B) I had to report to work yesterday.",
-        "C) I should report to work tomorrow.",
-        "D) I has to report to work last week."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) You have to work harder.",
-        "B) You should take a short break.",
-        "C) You had to finish this yesterday.",
-        "D) You has to ignore the stress."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
-      "options": [
-        "A) We have to help with housework.",
-        "B) We had to help with housework.",
-        "C) We should help with housework.",
-        "D) We has to help with housework."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 18,
-      "question": "Which sentence indicates a completed past duty?",
-      "questionHindi": "कौन सा वाक्य पिछली पूरी की गई जिम्मेदारी को दर्शाता है?",
-      "options": [
-        "A) I should pay the bills.",
-        "B) I have to pay the bills.",
-        "C) I had to pay the bills yesterday.",
-        "D) I has to pay the bills."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
-      "options": [
-        "A) should",
-        "B) had to",
-        "C) has to",
-        "D) have to"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
-      "options": [
-        "A) Does he have to submit the report today?",
-        "B) Did he have to submit the report today?",
-        "C) Should he submit the report today?",
-        "D) Has he to submit the report today?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) Attending a yearly conference.",
-        "B) Writing a weekly report.",
-        "C) Cooking breakfast for the family.",
-        "D) Going on a vacation."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
-      "options": [
-        "A) What you have to do daily?",
-        "B) What do you have to do daily?",
-        "C) What you has to do daily?",
-        "D) What you had to do daily?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) I have to do a lot of work.",
-        "B) I should do a lot of work.",
-        "C) I had to do a lot of work yesterday.",
-        "D) I has to do a lot of work."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
-      "options": [
-        "A) For present duties.",
-        "B) For future duties.",
-        "C) For past obligations.",
-        "D) For giving advice."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 25,
-      "question": "Fill in the blank: 'We _____ wear a uniform at our school.'",
-      "questionHindi": "रिक्त स्थान भरें: 'हमें अपने स्कूल में यूनिफॉर्म पहननी _____ है।'",
-      "options": [
-        "A) have to",
-        "B) should",
-        "C) had to",
-        "D) has to"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 26,
-      "question": "Translate: 'तुम्हें समय का प्रबंधन करना सीखना चाहिए।'",
-      "questionHindi": "Translate: 'तुम्हें समय का प्रबंधन करना सीखना चाहिए।'",
-      "options": [
-        "A) You have to learn time management.",
-        "B) You should learn time management.",
-        "C) You had to learn time management.",
-        "D) You has to learn time management."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
-      "options": [
-        "A) have to",
-        "B) should",
-        "C) had to",
-        "D) has to"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
-      "options": [
-        "A) have to",
-        "B) has to",
-        "C) had to",
-        "D) should"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
-      "options": [
-        "A) She has to fulfill her responsibilities.",
-        "B) She have to fulfill her responsibilities.",
-        "C) She had to fulfill her responsibilities.",
-        "D) She should fulfill her responsibilities."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 30,
-      "question": "Which sentence is grammatically incorrect?",
-      "questionHindi": "कौन सा वाक्य व्याकरण की दृष्टि से गलत है?",
-      "options": [
-        "A) I have to study.",
-        "B) She has to study.",
-        "C) They has to study.",
-        "D) He has to study."
-      ],
-      "correctIndex": 2
-    }
-  ],
-  "6": [
-    {
-      "id": 1,
-      "question": "Choose the most polite way to ask for a glass of water.",
-      "questionHindi": "पानी का एक गिलास माँगने के लिए सबसे विनम्र तरीका चुनें।",
-      "options": [
-        "A) Give me some water.",
-        "B) I want water now.",
-        "C) Bring me water.",
-        "D) I would like a glass of water, please."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 2,
-      "question": "Translate: 'क्या मैं कल आपसे मिल सकता हूँ?'",
-      "questionHindi": "Translate: 'क्या मैं कल आपसे मिल सकता हूँ?'",
-      "options": [
-        "A) May I meet you tomorrow?",
-        "B) Can I meet you tomorrow?",
-        "C) Must I meet you tomorrow?",
-        "D) I will meet you tomorrow."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
-      "options": [
-        "A) I can't come.",
-        "B) No, I am busy.",
-        "C) Don't ask me again.",
-        "D) I would love to, but I have other plans."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 4,
-      "question": "Fill in the blank: 'It _____ rain today, so carry an umbrella.'",
-      "questionHindi": "रिक्त स्थान भरें: 'It _____ rain today, so carry an umbrella.'",
-      "options": [
-        "A) would",
-        "B) like to",
-        "C) would like",
-        "D) may"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
-      "options": [
-        "A) Hey, listen to me.",
-        "B) Stop working and talk to me.",
-        "C) I need you now.",
-        "D) Excuse me, do you have a moment?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 6,
-      "question": "Translate: 'मैं चाय लेना पसंद करूँगा।'",
-      "questionHindi": "Translate: 'मैं चाय लेना पसंद करूँगा।'",
-      "options": [
-        "A) I like to have tea.",
-        "B) I may have tea.",
-        "C) I might have tea.",
-        "D) I would like to have tea."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 7,
-      "question": "Which sentence correctly expresses a future possibility?",
-      "questionHindi": "कौन सा वाक्य भविष्य की संभावना को सही ढंग से व्यक्त करता है?",
-      "options": [
-        "A) I would go to the park.",
-        "B) I would like to the park.",
-        "C) I may to the park.",
-        "D) I might go to the park later."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 8,
-      "question": "How do you politely ask someone to speak more slowly?",
-      "questionHindi": "आप किसी से विनम्रतापूर्वक धीरे बोलने के लिए कैसे कहेंगे?",
-      "options": [
-        "A) Speak slowly.",
-        "B) You are too fast, stop.",
-        "C) I can't understand you.",
-        "D) Could you please speak a little more slowly?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
-      "options": [
-        "A) I am leaving early.",
-        "B) I want to go home now.",
-        "C) You must let me go.",
-        "D) May I leave early today, please?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 10,
-      "question": "Translate: 'शायद वह कल आ सकता है।'",
-      "questionHindi": "Translate: 'शायद वह कल आ सकता है।'",
-      "options": [
-        "A) He would come tomorrow.",
-        "B) He would like to come tomorrow.",
-        "C) He might come tomorrow.",
-        "D) He may comes tomorrow."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
-      "options": [
-        "A) Okay, I will come.",
-        "B) Fine, see you.",
-        "C) I'd love to join you, thank you.",
-        "D) Yes, I will be there."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) Would",
-        "B) Might",
-        "C) May",
-        "D) Like"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
-      "options": [
-        "A) Do you want coffee?",
-        "B) May you have coffee with me?",
-        "C) Would you like to have coffee with me?",
-        "D) You like coffee with me?"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 14,
-      "question": "Which of these is a polite way to ask for a favor?",
-      "questionHindi": "इनमें से मदद माँगने का विनम्र तरीका कौन सा है?",
-      "options": [
-        "A) Do this for me.",
-        "B) I would like you to do this for me.",
-        "C) Could you please do this for me?",
-        "D) You must help me."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) would like",
-        "B) might",
-        "C) may",
-        "D) would"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) Where is the station?",
-        "B) Tell me where the station is.",
-        "C) Excuse me, could you tell me the way to the station?",
-        "D) I need the station."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
-      "options": [
-        "A) I would be late.",
-        "B) I might be late.",
-        "C) I would like to be late.",
-        "D) I may late."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 18,
-      "question": "Which sentence shows a polite wish?",
-      "questionHindi": "कौन सा वाक्य एक विनम्र इच्छा दर्शाता है?",
-      "options": [
-        "A) I want a sandwich.",
-        "B) I would like a sandwich, please.",
-        "C) Give me a sandwich.",
-        "D) I will take a sandwich."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
-      "options": [
-        "A) Would",
-        "B) Might",
-        "C) May",
-        "D) Like"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
-      "options": [
-        "A) What?",
-        "B) Repeat that.",
-        "C) Could you please say that again?",
-        "D) I didn't hear you."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) Would you please give me your pen?",
-        "B) Might you give me your pen?",
-        "C) Do you give me your pen?",
-        "D) Can you give me your pen?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
-      "options": [
-        "A) Can I go?",
-        "B) May I go?",
-        "C) I want to go.",
-        "D) I am going."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) would",
-        "B) might",
-        "C) like",
-        "D) may"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
-      "options": [
-        "A) Hey you,",
-        "B) Could you please,",
-        "C) I want you to,",
-        "D) You must,"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 25,
-      "question": "Translate: 'वह शायद आज रात घर पर हो।'",
-      "questionHindi": "Translate: 'वह शायद आज रात घर पर हो।'",
-      "options": [
-        "A) He might be at home tonight.",
-        "B) He would be at home tonight.",
-        "C) He would like to be at home tonight.",
-        "D) He may at home tonight."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 26,
-      "question": "Which sentence expresses a possibility?",
-      "questionHindi": "कौन सा वाक्य संभावना व्यक्त करता है?",
-      "options": [
-        "A) I would like tea.",
-        "B) I might finish the project today.",
-        "C) I would help you.",
-        "D) I would go home."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
-      "options": [
-        "A) No, I can't.",
-        "B) I'm sorry, but I can't do that right now.",
-        "C) Stop asking.",
-        "D) I don't have time."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
-      "options": [
-        "A) may",
-        "B) might",
-        "C) would",
-        "D) can"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
-      "options": [
-        "A) Would you please speak louder?",
-        "B) Might you speak louder?",
-        "C) Can you speak louder?",
-        "D) Do you speak louder?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 30,
-      "question": "Which phrase is best for making a polite suggestion?",
-      "questionHindi": "विनम्र सुझाव देने के लिए कौन सा वाक्यांश सबसे अच्छा है?",
-      "options": [
-        "A) You should do this.",
-        "B) Would you like to try this?",
-        "C) Do this now.",
-        "D) I want you to do this."
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "7": [
-    {
-      "id": 1,
-      "question": "Which of these is the correct way to ask about someone's profession?",
-      "questionHindi": "किसी के पेशे के बारे में पूछने का सही तरीका कौन सा है?",
-      "options": [
-        "A) Who are you working?",
-        "B) How is your work?",
-        "C) Where is your job?",
-        "D) What do you do for a living?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 2,
-      "question": "Translate: 'आप यह किताब कहाँ से लाए?'",
-      "questionHindi": "आप यह किताब कहाँ से लाए?",
-      "options": [
-        "A) Where you brought this book?",
-        "B) How you bring this book?",
-        "C) Which book you bring?",
-        "D) Where did you bring this book from?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
-      "options": [
-        "A) Why you like my idea?",
-        "B) What do you think about this idea?",
-        "C) When is the idea?",
-        "D) Whose idea is this?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 4,
-      "question": "Choose the correct phrase to ask for directions to the train station.",
-      "questionHindi": "रेलवे स्टेशन का रास्ता पूछने के लिए सही वाक्यांश चुनें।",
-      "options": [
-        "A) Where is the nearest train station?",
-        "B) Who is the train station?",
-        "C) How is the train station?",
-        "D) Why the train station?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
-      "options": [
-        "A) When",
-        "B) Who",
-        "C) Whose",
-        "D) Where"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 6,
-      "question": "Translate: 'आपका पसंदीदा शौक क्या है?'",
-      "questionHindi": "आपका पसंदीदा शौक क्या है?",
-      "options": [
-        "A) How is your hobby?",
-        "B) Where is your hobby?",
-        "C) Who is your hobby?",
-        "D) What is your favorite hobby?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 7,
-      "question": "Which question correctly asks about a meeting time?",
-      "questionHindi": "मीटिंग के समय के बारे में कौन सा प्रश्न सही ढंग से पूछा गया है?",
-      "options": [
-        "A) How the meeting starts?",
-        "B) Whom is the meeting?",
-        "C) What time is the meeting starting?",
-        "D) Why is the meeting?"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 8,
-      "question": "Fill in the blank: '_____ did you talk to at the conference?'",
-      "questionHindi": "रिक्त स्थान भरें: 'कॉन्फ्रेंस में आपने _____ से बात की?'",
-      "options": [
-        "A) What",
-        "B) Which",
-        "C) Whom",
-        "D) How"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
-      "options": [
-        "A) What is the cost of this?",
-        "B) How many is this?",
-        "C) How much does this cost?",
-        "D) Which is the price?"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 10,
-      "question": "Translate: 'यह बैग किसका है?'",
-      "questionHindi": "यह बैग किसका है?",
-      "options": [
-        "A) Who bag is this?",
-        "B) Which bag is this?",
-        "C) Whose bag is this?",
-        "D) What is this bag?"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
-      "options": [
-        "A) Who color do you like?",
-        "B) Where is your color?",
-        "C) Which color do you prefer?",
-        "D) How is your preference?"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) When",
-        "B) Which",
-        "C) Why",
-        "D) Who"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
-      "options": [
-        "A) When you did last night?",
-        "B) What were you doing last night?",
-        "C) Who did you do last night?",
-        "D) How you doing last night?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 14,
-      "question": "How do you ask someone how they are feeling?",
-      "questionHindi": "आप किसी से कैसे पूछेंगे कि वे कैसा महसूस कर रहे हैं?",
-      "options": [
-        "A) What are you feeling?",
-        "B) How are you feeling?",
-        "C) Who are you feeling?",
-        "D) Why are you feeling?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) Where are your plans?",
-        "B) What are your plans for next year?",
-        "C) How are your plans?",
-        "D) Why are your plans?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) What gave you this idea?",
-        "B) Who gave you this idea?",
-        "C) Where gave you this idea?",
-        "D) How gave you this idea?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
-      "options": [
-        "A) When",
-        "B) How",
-        "C) Where",
-        "D) Who"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 18,
-      "question": "Which phrase is appropriate to continue a conversation?",
-      "questionHindi": "बातचीत जारी रखने के लिए कौन सा वाक्यांश उपयुक्त है?",
-      "options": [
-        "A) I don't know.",
-        "B) That's interesting, tell me more.",
-        "C) Goodbye.",
-        "D) Okay."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
-      "options": [
-        "A) How you wake up morning?",
-        "B) What time do you wake up every morning?",
-        "C) When you wake up?",
-        "D) Who wakes up in the morning?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
-      "options": [
-        "A) Which one do you prefer?",
-        "B) Who one do you like?",
-        "C) Where one is better?",
-        "D) How one is good?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) Where",
-        "B) How",
-        "C) Why",
-        "D) Whose"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
-      "options": [
-        "A) Who is the man you were talking to?",
-        "B) Which is the man?",
-        "C) How is the man?",
-        "D) Why is the man?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) Could you please explain that again?",
-        "B) What you said?",
-        "C) Who said that?",
-        "D) Why you said that?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
-      "options": [
-        "A) When does the bus arrive?",
-        "B) When the bus arrives?",
-        "C) When is arrive the bus?",
-        "D) When the bus is arrive?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 25,
-      "question": "Translate: 'आपको यह शहर कैसा लगा?'",
-      "questionHindi": "आपको यह शहर कैसा लगा?",
-      "options": [
-        "A) How did you find this city?",
-        "B) What did you find this city?",
-        "C) Where did you find this city?",
-        "D) Who did you find this city?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 26,
-      "question": "Fill in the blank: '_____ is your favorite author?'",
-      "questionHindi": "रिक्त स्थान भरें: 'आपका पसंदीदा लेखक _____ है?'",
-      "options": [
-        "A) Where",
-        "B) Why",
-        "C) Who",
-        "D) How"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
-      "options": [
-        "A) Why did you choose this course?",
-        "B) How did you choose this course?",
-        "C) Where did you choose this course?",
-        "D) Who did you choose this course?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
-      "options": [
-        "A) How do you spend your free time?",
-        "B) What you spend your free time?",
-        "C) Where you spend your free time?",
-        "D) Why you spend your free time?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
-      "options": [
-        "A) Excuse me, is this seat taken?",
-        "B) Who are you?",
-        "C) Give me your name.",
-        "D) Why are you here?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 30,
-      "question": "Fill in the blank: '_____ of these two shirts should I buy?'",
-      "questionHindi": "रिक्त स्थान भरें: 'इन दो शर्ट में से _____ मुझे खरीदनी चाहिए?'",
-      "options": [
-        "A) Who",
-        "B) Which",
-        "C) Why",
-        "D) How"
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "8": [
-    {
-      "id": 1,
-      "question": "How do you greet your neighbor when stepping out in the morning?",
-      "questionHindi": "सुबह घर से निकलते समय आप अपने पड़ोसी का अभिवादन कैसे करते हैं?",
-      "options": [
-        "A) Go away, I am busy.",
-        "B) What is the time?",
-        "C) Where is the shop?",
-        "D) Good morning, how are you?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 2,
-      "question": "Choose the correct phrase to guide a visitor to the pharmacy.",
-      "questionHindi": "आगंतुक को फार्मेसी (दवा की दुकान) का रास्ता बताने के लिए सही वाक्यांश चुनें।",
-      "options": [
-        "A) Go in straight and turn left.",
-        "B) Go to straight and turn left.",
-        "C) Go at straight and turn left.",
-        "D) Go on straight and turn left."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
-      "options": [
-        "A) Hello, the shop is small.",
-        "B) Hello, how is the shop?",
-        "C) Hello, I am a shopkeeper.",
-        "D) Hello, I want to buy a pen."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 4,
-      "question": "If someone asks the time, which is the polite way to answer?",
-      "questionHindi": "यदि कोई समय पूछता है, तो उत्तर देने का विनम्र तरीका कौन सा है?",
-      "options": [
-        "A) It is exactly at 5 o'clock.",
-        "B) It is in 5 o'clock.",
-        "C) It is to 5 o'clock.",
-        "D) It is 5 o'clock."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
-      "options": [
-        "A) at",
-        "B) in",
-        "C) on",
-        "D) to"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 6,
-      "question": "Select the correct plural form: 'I bought two ___ at the market.'",
-      "questionHindi": "सही बहुवचन रूप चुनें: 'मैंने बाजार से दो ___ खरीदे।'",
-      "options": [
-        "A) apple",
-        "B) apple's",
-        "C) appless",
-        "D) apples"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 7,
-      "question": "Which article is used before 'pharmacy'?",
-      "questionHindi": "'pharmacy' शब्द से पहले किस आर्टिकल (article) का उपयोग किया जाता है?",
-      "options": [
-        "A) 'a'",
-        "B) 'an'",
-        "C) 'the'",
-        "D) none"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 8,
-      "question": "Choose the correct preposition: 'The keys are ___ the table.'",
-      "questionHindi": "सही प्रीपोजिशन चुनें: 'चाबियाँ मेज ___ हैं।'",
-      "options": [
-        "A) at",
-        "B) to",
-        "C) on",
-        "D) for"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
-      "options": [
-        "A) I wake up in 7 o'clock.",
-        "B) I wake up at 7 o'clock.",
-        "C) I wake up on 7 o'clock.",
-        "D) I wake up to 7 o'clock."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 10,
-      "question": "Fill in the blank: 'He is waiting ___ the bus stop.'",
-      "questionHindi": "रिक्त स्थान भरें: 'वह बस स्टॉप ___ इंतजार कर रहा है।'",
-      "options": [
-        "A) in",
-        "B) at",
-        "C) on",
-        "D) to"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
-      "options": [
-        "A) in",
-        "B) 'a'",
-        "C) of",
-        "D) No error"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) She is in home.",
-        "B) She is at home.",
-        "C) She is on home.",
-        "D) She is to home."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
-      "options": [
-        "A) Can you tell me the way to the railway station?",
-        "B) Can you tell me the way at the railway station?",
-        "C) Can you tell me the way in the railway station?",
-        "D) Can you tell me the way on the railway station?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 14,
-      "question": "Complete: 'I have ___ apple in my bag.'",
-      "questionHindi": "पूरा करें: 'मेरे बैग में ___ सेब है।'",
-      "options": [
-        "A) 'a'",
-        "B) 'an'",
-        "C) 'the'",
-        "D) some"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) on",
-        "B) at",
-        "C) in",
-        "D) to"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) I like biscuits at tea.",
-        "B) I like biscuits in tea.",
-        "C) I like biscuits with tea.",
-        "D) I like biscuits for tea."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
-      "options": [
-        "A) Where is the bank?",
-        "B) Where are the bank?",
-        "C) Where at the bank?",
-        "D) Where to the bank?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 18,
-      "question": "Fill the blank: 'I work ___ an office.'",
-      "questionHindi": "रिक्त स्थान भरें: 'मैं एक ऑफिस ___ काम करता हूँ।'",
-      "options": [
-        "A) on",
-        "B) at",
-        "C) in",
-        "D) to"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
-      "options": [
-        "A) He is going to market with me.",
-        "B) He is going to market for me.",
-        "C) He is going to market in me.",
-        "D) He is going to market at me."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
-      "options": [
-        "A) child",
-        "B) children",
-        "C) childs",
-        "D) childrens"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) at",
-        "B) of",
-        "C) in",
-        "D) on"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
-      "options": [
-        "A) This road goes to straight.",
-        "B) This road goes at straight.",
-        "C) This road goes straight.",
-        "D) This road goes in straight."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) 'a'",
-        "B) 'an'",
-        "C) 'the'",
-        "D) none"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
-      "options": [
-        "A) on",
-        "B) at",
-        "C) in",
-        "D) to"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 25,
-      "question": "Translate: 'मेरे पास एक कलम है।'",
-      "questionHindi": "अनुवाद करें: 'मेरे पास एक कलम है।'",
-      "options": [
-        "A) I have a pen.",
-        "B) I have an pen.",
-        "C) I have the pen.",
-        "D) I have pens."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 26,
-      "question": "Which is correct for travel?",
-      "questionHindi": "यात्रा के लिए क्या सही है?",
-      "options": [
-        "A) I travel by train.",
-        "B) I travel on train.",
-        "C) I travel at train.",
-        "D) I travel in train."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
-      "options": [
-        "A) on",
-        "B) at",
-        "C) in",
-        "D) to"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
-      "options": [
-        "A) in",
-        "B) on",
-        "C) at",
-        "D) to"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
-      "options": [
-        "A) Do you have a question?",
-        "B) Do you have the question?",
-        "C) Do you have an question?",
-        "D) Do you have questions?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 30,
-      "question": "Which preposition is correct for 'morning'?",
-      "questionHindi": "'morning' (सुबह) के लिए कौन सा प्रीपोजिशन सही है?",
-      "options": [
-        "A) at",
-        "B) in",
-        "C) on",
-        "D) to"
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "9": [
-    {
-      "id": 1,
-      "question": "What time do you usually wake up to begin your daily routine?",
-      "questionHindi": "आप अपनी दैनिक दिनचर्या (daily routine) शुरू करने के लिए आमतौर पर किस समय उठते हैं?",
-      "options": [
-        "A) What time you usually wake up?",
-        "B) What time does you usually wake up?",
-        "C) What time are you usually wake up?",
-        "D) What time do you usually wake up?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 2,
-      "question": "Which sentence correctly describes a daily routine in the simple present tense?",
-      "questionHindi": "दैनिक दिनचर्या (daily routine) को साधारण वर्तमान काल में सही ढंग से दर्शाने वाला वाक्य कौन सा है?",
-      "options": [
-        "A) He wake up early every morning.",
-        "B) He does wake up early every morning.",
-        "C) He waking up early every morning.",
-        "D) He wakes up early every morning."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
-      "options": [
-        "A) How is your day looks like?",
-        "B) What do your day look like?",
-        "C) How does your day look?",
-        "D) What does your day look like?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 4,
-      "question": "How do you describe your daily morning routine before heading to work?",
-      "questionHindi": "काम पर जाने (head to work) से पहले आप अपनी दैनिक सुबह की दिनचर्या का वर्णन कैसे करते हैं?",
-      "options": [
-        "A) drink",
-        "B) drinking",
-        "C) does drink",
-        "D) drinks"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
-      "options": [
-        "A) I go to work by bus.",
-        "B) I goes to work by bus.",
-        "C) I am go to work by bus.",
-        "D) I do go to work by bus."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 6,
-      "question": "Which sentence is grammatically correct for a regular habit?",
-      "questionHindi": "नियमित आदत के लिए कौन सा वाक्य व्याकरण की दृष्टि से सही है?",
-      "options": [
-        "A) They plays football on Sundays.",
-        "B) They does play football on Sundays.",
-        "C) They playing football on Sundays.",
-        "D) They play football on Sundays."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 7,
-      "question": "Complete the sentence describing a work habit: 'He usually arrives at work on time.'",
-      "questionHindi": "काम की आदत बताने वाले वाक्य को पूरा करें: 'वह आमतौर पर समय पर काम (work) पर पहुँचता है।'",
-      "options": [
-        "A) He don't exercise daily.",
-        "B) He doesn't exercises daily.",
-        "C) He not exercise daily.",
-        "D) He doesn't exercise daily."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 8,
-      "question": "How do you ask someone about their breakfast preference?",
-      "questionHindi": "आप किसी से उनके नाश्ते की पसंद के बारे में कैसे पूछेंगे?",
-      "options": [
-        "A) Do you prefer a quick breakfast?",
-        "B) Are you prefer a quick breakfast?",
-        "C) Does you prefer a quick breakfast?",
-        "D) You prefer a quick breakfast?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
-      "options": [
-        "A) does",
-        "B) doing",
-        "C) do",
-        "D) done"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 10,
-      "question": "Translate: 'क्या वह सप्ताहांत (weekend) पर काम करता है?'",
-      "questionHindi": "क्या वह सप्ताहांत (weekend) पर काम करता है?",
-      "options": [
-        "A) Do he work on weekends?",
-        "B) Is he work on weekends?",
-        "C) Does he work on weekends?",
-        "D) Does he works on weekends?"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
-      "options": [
-        "A) Wake up",
-        "B) Go to work",
-        "C) Begin your day",
-        "D) Have breakfast"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) I am reading books every night.",
-        "B) I reads books every night.",
-        "C) I read books every night.",
-        "D) I do reading books every night."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
-      "options": [
-        "A) go",
-        "B) going",
-        "C) goes",
-        "D) does go"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 14,
-      "question": "Translate: 'मुझे देर से उठना पसंद नहीं है।'",
-      "questionHindi": "मुझे देर से उठना पसंद नहीं है।",
-      "options": [
-        "A) I don't like to wake up late.",
-        "B) I doesn't like to wake up late.",
-        "C) I am not like to wake up late.",
-        "D) I don't likes to wake up late."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) How you commute to work?",
-        "B) How do you commute to work?",
-        "C) How does you commute to work?",
-        "D) How are you commute to work?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) She don't cook food.",
-        "B) She doesn't cooks food.",
-        "C) She doesn't cook food.",
-        "D) She not cook food."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
-      "options": [
-        "A) I relaxes on weekends.",
-        "B) I relax on weekends.",
-        "C) I do relax on weekends.",
-        "D) I am relax on weekends."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 18,
-      "question": "Fill in the blank: Do you _______ yoga in the morning?",
-      "questionHindi": "खाली स्थान भरें: क्या आप सुबह योग करते हैं?",
-      "options": [
-        "A) do",
-        "B) does",
-        "C) doing",
-        "D) did"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
-      "options": [
-        "A) Does they study together?",
-        "B) Do they study together?",
-        "C) Do she study together?",
-        "D) Does they studies together?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
-      "options": [
-        "A) He help me.",
-        "B) He helps me.",
-        "C) He does help me.",
-        "D) He is help me."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) Rarely",
-        "B) Usually",
-        "C) Never",
-        "D) Once"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
-      "options": [
-        "A) We doesn't sleep late.",
-        "B) We don't sleeps late.",
-        "C) We don't sleep late.",
-        "D) We not sleep late."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) What do you eat for breakfast?",
-        "B) What does you eat for breakfast?",
-        "C) What you eat for breakfast?",
-        "D) What are you eat for breakfast?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
-      "options": [
-        "A) check",
-        "B) checks",
-        "C) checking",
-        "D) do check"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 25,
-      "question": "Choose the correct English phrase for 'समय प्रबंधन'.",
-      "questionHindi": "'समय प्रबंधन' के लिए सही अंग्रेजी वाक्यांश चुनें।",
-      "options": [
-        "A) Time management",
-        "B) Time eating",
-        "C) Time working",
-        "D) Time routine"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 26,
-      "question": "Translate: 'मेरी बहन रोज़ व्यायाम करती है।'",
-      "questionHindi": "मेरी बहन रोज़ व्यायाम करती है।",
-      "options": [
-        "A) My sister do exercise daily.",
-        "B) My sister exercise daily.",
-        "C) My sister exercises daily.",
-        "D) My sister does exercises daily."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
-      "options": [
-        "A) What is the first thing you do in the morning?",
-        "B) What do you first in the morning?",
-        "C) What you do first in the morning?",
-        "D) What does you do first in the morning?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
-      "options": [
-        "A) goes",
-        "B) go",
-        "C) going",
-        "D) do go"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
-      "options": [
-        "A) Do you like tea?",
-        "B) Does you like tea?",
-        "C) Are you like tea?",
-        "D) Do you likes tea?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 30,
-      "question": "Which sentence correctly uses 'doesn't'?",
-      "questionHindi": "कौन सा वाक्य 'doesn't' का सही उपयोग करता है?",
-      "options": [
-        "A) She doesn't goes to work.",
-        "B) She doesn't go to work.",
-        "C) She doesn't goes work.",
-        "D) She doesn't to go work."
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "10": [
-    {
-      "id": 1,
-      "question": "Which sentence correctly expresses a preference for working from home?",
-      "questionHindi": "घर से काम करने की प्राथमिकता व्यक्त करने के लिए कौन सा वाक्य सही है?",
-      "options": [
-        "A) I prefers working from home.",
-        "B) I liking work from home.",
-        "C) I prefer to works from home.",
-        "D) I prefer working from home."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 2,
-      "question": "Translate: 'मुझे देर रात तक पढ़ना पसंद है।'",
-      "questionHindi": "Translate: 'मुझे देर रात तक पढ़ना पसंद है।'",
-      "options": [
-        "A) I like study late nights.",
-        "B) I likes to study late nights.",
-        "C) I am like study late.",
-        "D) I like studying late at night."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
-      "options": [
-        "A) believe",
-        "B) believing",
-        "C) is believe",
-        "D) believes"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 4,
-      "question": "Complete the sentence: 'In my ______, early mornings are better for studying.'",
-      "questionHindi": "वाक्य पूरा करें: 'In my ______, early mornings are better for studying.'",
-      "options": [
-        "A) view",
-        "B) think",
-        "C) prefer",
-        "D) like"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
-      "options": [
-        "A) Do you prefer a hybrid schedule?",
-        "B) Does you prefer hybrid schedule?",
-        "C) Are you prefer hybrid schedule?",
-        "D) Do you liking hybrid schedule?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 6,
-      "question": "Which sentence uses the correct grammar for a third-person singular subject?",
-      "questionHindi": "कौन सा वाक्य तीसरे व्यक्ति एकवचन कर्ता के लिए सही व्याकरण का उपयोग करता है?",
-      "options": [
-        "A) He like action movies.",
-        "B) He liking action movies.",
-        "C) He do like action movies.",
-        "D) He likes action movies."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 7,
-      "question": "Choose the correct phrase for: 'मुझे फिल्में देखना पसंद नहीं है।'",
-      "questionHindi": "सही वाक्यांश चुनें: 'मुझे फिल्में देखना पसंद नहीं है।'",
-      "options": [
-        "A) I don't like watch movies.",
-        "B) I not like watching movies.",
-        "C) I doesn't like watching movies.",
-        "D) I don't like watching movies."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 8,
-      "question": "Fill in the blank: 'I ______ reading mystery novels in my free time.'",
-      "questionHindi": "रिक्त स्थान भरें: 'I ______ reading mystery novels in my free time.'",
-      "options": [
-        "A) enjoys",
-        "B) enjoying",
-        "C) enjoy",
-        "D) to enjoy"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
-      "options": [
-        "A) I think smartphones help people connect.",
-        "B) I likes smartphones help.",
-        "C) I am think smartphones connect.",
-        "D) I believes smartphones connecting."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 10,
-      "question": "Translate: 'वह मानती है कि ऑफिस में काम करना बेहतर है।'",
-      "questionHindi": "Translate: 'वह मानती है कि ऑफिस में काम करना बेहतर है。'",
-      "options": [
-        "A) She believe working from office is better.",
-        "B) She is believing office work is better.",
-        "C) She believes working from office is better.",
-        "D) She think working from office better."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
-      "options": [
-        "A) Prefer",
-        "B) Believe",
-        "C) Like",
-        "D) Think"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) like",
-        "B) think",
-        "C) prefer",
-        "D) believe"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
-      "options": [
-        "A) He don't like early mornings.",
-        "B) He doesn't likes early mornings.",
-        "C) He doesn't like early mornings.",
-        "D) He not like early mornings."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 14,
-      "question": "Translate: 'मुझे लगता है कि किताबें सबसे अच्छी साथी हैं।'",
-      "questionHindi": "Translate: 'मुझे लगता है कि किताबें सबसे अच्छी साथी हैं。'",
-      "options": [
-        "A) I think books are the best companions.",
-        "B) I believe books is best companions.",
-        "C) I am thinking books are best.",
-        "D) I likes books are companions."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) like",
-        "B) liking",
-        "C) likes",
-        "D) is like"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) prefer",
-        "B) believe",
-        "C) enjoy",
-        "D) like"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
-      "options": [
-        "A) Do she like watching movies?",
-        "B) Does she likes watching movies?",
-        "C) Does she like watching movies?",
-        "D) Is she like watching movies?"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 18,
-      "question": "Choose the correct phrase for expressing a strong opinion.",
-      "questionHindi": "मजबूत राय व्यक्त करने के लिए सही वाक्यांश चुनें।",
-      "options": [
-        "A) I think",
-        "B) I like",
-        "C) I enjoy",
-        "D) I prefer"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
-      "options": [
-        "A) prefer",
-        "B) prefers",
-        "C) liking",
-        "D) is prefer"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
-      "options": [
-        "A) We don't like working from home.",
-        "B) We doesn't like working from home.",
-        "C) We not like work from home.",
-        "D) We aren't like working from home."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) Believe",
-        "B) Prefer",
-        "C) Like",
-        "D) Think"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
-      "options": [
-        "A) think",
-        "B) thinks",
-        "C) liking",
-        "D) prefer"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) I believe early rising is good.",
-        "B) I thinks early rising is good.",
-        "C) I like early rising is good.",
-        "D) I prefer early rising is good."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
-      "options": [
-        "A) I prefer coffee than tea.",
-        "B) I prefer coffee to tea.",
-        "C) I prefer coffee over tea.",
-        "D) I prefer coffee for tea."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 25,
-      "question": "Which verb form completes: 'He ______ reading in his free time.'",
-      "questionHindi": "कौन सा क्रिया रूप पूरा करता है: 'He ______ reading in his free time.'",
-      "options": [
-        "A) enjoy",
-        "B) enjoys",
-        "C) enjoying",
-        "D) to enjoy"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 26,
-      "question": "Translate: 'क्या आपको सुबह पढ़ना पसंद है?'",
-      "questionHindi": "Translate: 'क्या आपको सुबह पढ़ना पसंद है?'",
-      "options": [
-        "A) Do you like studying in the morning?",
-        "B) Does you like study in the morning?",
-        "C) Are you like studying in the morning?",
-        "D) Do you likes study in the morning?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
-      "options": [
-        "A) believe",
-        "B) view",
-        "C) like",
-        "D) prefer"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
-      "options": [
-        "A) I enjoy late nights.",
-        "B) I like early mornings.",
-        "C) I don't like working from an office.",
-        "D) I prefer hybrid schedules."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
-      "options": [
-        "A) She prefer a hybrid schedule.",
-        "B) She prefers a hybrid schedule.",
-        "C) She is prefer a hybrid schedule.",
-        "D) She liking a hybrid schedule."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 30,
-      "question": "Choose the correct phrase for 'राय देना'.",
-      "questionHindi": "'राय देना' के लिए सही वाक्यांश चुनें।",
-      "options": [
-        "A) In my view",
-        "B) I like",
-        "C) I enjoy",
-        "D) I prefer"
-      ],
-      "correctIndex": 0
-    }
-  ],
-  "11": [
-    {
-      "id": 1,
-      "question": "How do you usually start a conversation with a new colleague?",
-      "questionHindi": "आप आमतौर पर किसी नए सहकर्मी के साथ बातचीत कैसे शुरू करते हैं?",
-      "options": [
-        "A) What is your work?",
-        "B) What do you do for fun?",
-        "C) Where is your desk?",
-        "D) How are you doing?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 2,
-      "question": "Choose the correct sentence to ask about someone's daily routine.",
-      "questionHindi": "किसी की दिनचर्या के बारे में पूछने के लिए सही वाक्य चुनें।",
-      "options": [
-        "A) What you do daily?",
-        "B) Do you daily routine?",
-        "C) How you do daily?",
-        "D) What is your daily routine?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
-      "options": [
-        "A) does",
-        "B) is",
-        "C) are",
-        "D) do"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 4,
-      "question": "Translate: 'क्या आप अक्सर सप्ताहांत पर बाहर जाते हैं?'",
-      "questionHindi": "Translate: 'क्या आप अक्सर सप्ताहांत पर बाहर जाते हैं?'",
-      "options": [
-        "A) Are you often go out on weekends?",
-        "B) Do you often go out on weekends?",
-        "C) Does you often go out on weekends?",
-        "D) Do you go out oftenly on weekends?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
-      "options": [
-        "A) Always",
-        "B) Usually",
-        "C) Often",
-        "D) Rarely"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 6,
-      "question": "Fill in the blank: 'She ____ exercises in the morning.' (वह अक्सर सुबह व्यायाम करती है)",
-      "questionHindi": "रिक्त स्थान भरें: 'She ____ exercises in the morning.' (वह अक्सर सुबह व्यायाम करती है)",
-      "options": [
-        "A) never",
-        "B) always",
-        "C) often",
-        "D) rarely"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 7,
-      "question": "What is the best way to ask about someone's hobbies?",
-      "questionHindi": "किसी के शौक के बारे में पूछने का सबसे अच्छा तरीका क्या है?",
-      "options": [
-        "A) Do you have hobbies?",
-        "B) What do you like to do in your free time?",
-        "C) Why you like hobbies?",
-        "D) Are you having hobbies?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 8,
-      "question": "Choose the correct English translation: 'मैं कभी-कभी किताबे पढ़ता हूँ।'",
-      "questionHindi": "सही अंग्रेजी अनुवाद चुनें: 'मैं कभी-कभी किताबे पढ़ता हूँ।'",
-      "options": [
-        "A) I sometimes read books.",
-        "B) I read sometimes books.",
-        "C) Sometimes I reads books.",
-        "D) I am sometimes reading books."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
-      "options": [
-        "A) Who",
-        "B) What",
-        "C) Where",
-        "D) Are"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 10,
-      "question": "What do you say when someone shares exciting news with you?",
-      "questionHindi": "जब कोई आपके साथ रोमांचक खबर साझा करता है, तो आप क्या कहते हैं?",
-      "options": [
-        "A) That sounds boring.",
-        "B) Oh, really? That's great!",
-        "C) Why did you tell me?",
-        "D) I do not care."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
-      "options": [
-        "A) He do play cricket.",
-        "B) He does plays cricket.",
-        "C) He plays cricket.",
-        "D) He play cricket."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) He rarely comes late.",
-        "B) He is rarely come late.",
-        "C) He does rarely come late.",
-        "D) He never comes late."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
-      "options": [
-        "A) How is your family?",
-        "B) Who is your family?",
-        "C) Do you have a family?",
-        "D) Why your family?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 14,
-      "question": "Which option fits: '____ you play any musical instruments?'",
-      "questionHindi": "कौन सा विकल्प सही है: '____ you play any musical instruments?'",
-      "options": [
-        "A) Does",
-        "B) Is",
-        "C) Do",
-        "D) Are"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) I have to go.",
-        "B) That's interesting, tell me more.",
-        "C) Silence is good.",
-        "D) I don't know."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) What do you usually eat for breakfast?",
-        "B) What you usually eating for breakfast?",
-        "C) Do you usually eat for breakfast?",
-        "D) What usually you eat breakfast?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
-      "options": [
-        "A) Do",
-        "B) Does",
-        "C) Is",
-        "D) Are"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 18,
-      "question": "What is the English for 'स्वस्थ आदतें'?",
-      "questionHindi": "'स्वस्थ आदतें' के लिए अंग्रेजी क्या है?",
-      "options": [
-        "A) Healthy routine",
-        "B) Healthy habits",
-        "C) Happy habits",
-        "D) Health work"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
-      "options": [
-        "A) always",
-        "B) often",
-        "C) never",
-        "D) usually"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
-      "options": [
-        "A) Do you have goals?",
-        "B) What are your main goals for this year?",
-        "C) Are goals important?",
-        "D) Why do you have goals?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) Do you speak Hindi?",
-        "B) Does you speak Hindi?",
-        "C) Are you speak Hindi?",
-        "D) Can you speak Hindi?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
-      "options": [
-        "A) never",
-        "B) rarely",
-        "C) always",
-        "D) sometimes"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) What do you do for a living?",
-        "B) Where do you live?",
-        "C) How is your hobby?",
-        "D) When do you study?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
-      "options": [
-        "A) I am fine, thank you.",
-        "B) I do fine.",
-        "C) I am go to work.",
-        "D) I am eat food."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 25,
-      "question": "Fill in: '____ you like reading books?'",
-      "questionHindi": "रिक्त स्थान भरें: '____ you like reading books?'",
-      "options": [
-        "A) Does",
-        "B) Is",
-        "C) Are",
-        "D) Do"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 26,
-      "question": "What does 'usually' mean in Hindi?",
-      "questionHindi": "'usually' का हिंदी अर्थ क्या है?",
-      "options": [
-        "A) कभी-कभी",
-        "B) हमेशा",
-        "C) आमतौर पर",
-        "D) शायद ही कभी"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
-      "options": [
-        "A) She study every day.",
-        "B) She studies every day.",
-        "C) She is study every day.",
-        "D) Does she study every day?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
-      "options": [
-        "A) How long have you worked here?",
-        "B) Do you like your house?",
-        "C) Why are you here?",
-        "D) Where is the canteen?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
-      "options": [
-        "A) do",
-        "B) does",
-        "C) is",
-        "D) are"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 30,
-      "question": "Which option is correct for a hobby discussion?",
-      "questionHindi": "शौक पर चर्चा के लिए कौन सा विकल्प सही है?",
-      "options": [
-        "A) I like playing football.",
-        "B) I likes playing football.",
-        "C) I am like playing football.",
-        "D) I do like playing football."
-      ],
-      "correctIndex": 0
-    }
-  ],
-  "12": [
-    {
-      "id": 1,
-      "question": "What are you doing right now?",
-      "questionHindi": "आप अभी क्या कर रहे हैं?",
-      "options": [
-        "A) I am studying English.",
-        "B) I study English.",
-        "C) I studied English.",
-        "D) I will study English."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 2,
-      "question": "Choose the correct sentence for: 'वह खाना पका रही है。'",
-      "questionHindi": "सही वाक्य चुनें: 'वह खाना पका रही है。'",
-      "options": [
-        "A) She cook food.",
-        "B) She is cooking food.",
-        "C) She cooks food.",
-        "D) She are cooking food."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
-      "options": [
-        "A) read",
-        "B) reads",
-        "C) is reading",
-        "D) are reading"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 4,
-      "question": "What is your mother doing in the kitchen?",
-      "questionHindi": "आपकी माँ रसोई में क्या कर रही हैं?",
-      "options": [
-        "A) She is making tea.",
-        "B) She makes tea.",
-        "C) She made tea.",
-        "D) She will make tea."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
-      "options": [
-        "A) We are working on our project.",
-        "B) We work on our project.",
-        "C) We is working on our project.",
-        "D) We worked on our project."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 6,
-      "question": "What are the students doing in the classroom?",
-      "questionHindi": "छात्र कक्षा में क्या कर रहे हैं?",
-      "options": [
-        "A) They are listening to the teacher.",
-        "B) They listen to the teacher.",
-        "C) They listened to the teacher.",
-        "D) They is listening to the teacher."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 7,
-      "question": "Select the correct form: 'They _____ playing cricket now.'",
-      "questionHindi": "सही रूप चुनें: 'They _____ playing cricket now.'",
-      "options": [
-        "A) is",
-        "B) am",
-        "C) are",
-        "D) be"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 8,
-      "question": "What is happening outside your house right now?",
-      "questionHindi": "अभी आपके घर के बाहर क्या हो रहा है?",
-      "options": [
-        "A) It rain.",
-        "B) It rains.",
-        "C) It is raining.",
-        "D) It rained."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
-      "options": [
-        "A) I am learning to speak English.",
-        "B) I learn to speak English.",
-        "C) I am learn to speak English.",
-        "D) I learn speaking English."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 10,
-      "question": "My father _____ to the office right now.",
-      "questionHindi": "मेरे पिताजी अभी ऑफिस _____ रहे हैं।",
-      "options": [
-        "A) go",
-        "B) is going",
-        "C) are going",
-        "D) goes"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
-      "options": [
-        "A) is",
-        "B) am",
-        "C) are",
-        "D) do"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) He is sleep.",
-        "B) He is sleeping.",
-        "C) He sleeps.",
-        "D) He slept."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
-      "options": [
-        "A) They are watching TV.",
-        "B) They watch TV.",
-        "C) They is watching TV.",
-        "D) They watched TV."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 14,
-      "question": "Why _____ she crying?",
-      "questionHindi": "वह क्यों रो _____ है?",
-      "options": [
-        "A) are",
-        "B) is",
-        "C) am",
-        "D) do"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) is",
-        "B) are",
-        "C) am",
-        "D) be"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) They fly.",
-        "B) They flew.",
-        "C) They will fly.",
-        "D) They are flying."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
-      "options": [
-        "A) The children are playing now.",
-        "B) The children play now.",
-        "C) The children is playing now.",
-        "D) The children played now."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 18,
-      "question": "_____ it raining in your city?",
-      "questionHindi": "क्या आपके शहर में बारिश _____ रही है?",
-      "options": [
-        "A) Are",
-        "B) Is",
-        "C) Am",
-        "D) Do"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
-      "options": [
-        "A) is doing",
-        "B) am doing",
-        "C) are doing",
-        "D) does"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
-      "options": [
-        "A) He teach.",
-        "B) He teaches.",
-        "C) He taught.",
-        "D) He is teaching."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) I am reading the newspaper.",
-        "B) I read the newspaper.",
-        "C) I am read the newspaper.",
-        "D) I readed the newspaper."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
+      "question": "Choose the right verb form: 'Are you _____ to the audio lesson carefully?'",
       "options": [
         "A) listen",
-        "B) are listening",
-        "C) listens",
-        "D) is listening"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) is",
-        "B) are",
-        "C) am",
-        "D) do"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
-      "options": [
-        "A) write",
-        "B) wrote",
-        "C) written",
-        "D) writing"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 25,
-      "question": "Translate: 'वह अभी सो रही है।'",
-      "questionHindi": "अनुवाद करें: 'वह अभी सो रही है。'",
-      "options": [
-        "A) She is sleeping now.",
-        "B) She sleeps now.",
-        "C) She is sleep now.",
-        "D) She slept now."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 26,
-      "question": "The dog _____ in the garden.",
-      "questionHindi": "कुत्ता बगीचे में _____ रहा है।",
-      "options": [
-        "A) are running",
-        "B) is running",
-        "C) run",
-        "D) runs"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
-      "options": [
-        "A) is",
-        "B) am",
-        "C) are",
-        "D) do"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
-      "options": [
-        "A) do",
-        "B) does",
-        "C) did",
-        "D) doing"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
-      "options": [
-        "A) We are drinking tea.",
-        "B) We drink tea.",
-        "C) We are drink tea.",
-        "D) We drank tea."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 30,
-      "question": "He _____ a new project these days.",
-      "questionHindi": "वह इन दिनों एक नया प्रोजेक्ट _____ रहा है।",
-      "options": [
-        "A) are managing",
-        "B) is managing",
-        "C) manage",
-        "D) manages"
+        "B) listening",
+        "C) listened",
+        "D) listens"
       ],
       "correctIndex": 1
     }
@@ -4353,1085 +3993,995 @@ const HINDI_QUIZ_BANK = {
   "13": [
     {
       "id": 1,
-      "question": "What are you doing tomorrow?",
-      "questionHindi": "आप कल क्या कर रहे हैं?",
+      "question": "Which sentence describes a planned future arrangement using Present Continuous?",
       "options": [
-        "A) What you are doing tomorrow?",
-        "B) What do you doing tomorrow?",
-        "C) What are you do tomorrow?",
-        "D) What are you doing tomorrow?"
+        "A) I slept early yesterday.",
+        "B) I always drink tea.",
+        "C) We are flying to Hyderabad tomorrow morning.",
+        "D) She was reading at 8 PM."
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 2,
-      "question": "Choose the correct translation: 'मैं कल कहीं नहीं जा रहा हूँ।'",
-      "questionHindi": "मैं कल कहीं नहीं जा रहा हूँ।",
+      "question": "Complete the negative Present Continuous sentence: 'I'm _____ going anywhere this weekend.'",
       "options": [
-        "A) I am not go anywhere tomorrow.",
-        "B) I not am going anywhere tomorrow.",
-        "C) I am no going anywhere tomorrow.",
-        "D) I am not going anywhere tomorrow."
+        "A) no",
+        "B) don't",
+        "C) didn't",
+        "D) not"
       ],
       "correctIndex": 3
     },
     {
       "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
+      "question": "When describing a photo where a man stands beside a car, which sentence is correct?",
       "options": [
-        "A) Yes, I attend.",
-        "B) Yes, I am attend.",
-        "C) Yes, I be attending.",
-        "D) Yes, I am attending."
+        "A) A man is standing next to a blue car.",
+        "B) A man standing next to a blue car.",
+        "C) A man are standing next to a blue car.",
+        "D) A man is stand next to a blue car."
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     },
     {
       "id": 4,
-      "question": "Fill in the blank: 'We ____ visiting our relatives this weekend.'",
-      "questionHindi": "हम इस सप्ताहांत अपने रिश्तेदारों से मिलने जा रहे हैं।",
+      "question": "Describe an action in a picture: 'Two girls _____ sitting on a wooden bench.'",
       "options": [
         "A) is",
-        "B) do",
-        "C) be",
-        "D) are"
+        "B) are",
+        "C) am",
+        "D) was"
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
+      "question": "Complete the picture description: 'In the background, a child is _____ a kite.'",
       "options": [
-        "A) He is traveling not to Delhi.",
-        "B) He not is traveling to Delhi.",
-        "C) He does not traveling to Delhi.",
-        "D) He is not traveling to Delhi."
+        "A) fly",
+        "B) flew",
+        "C) flying",
+        "D) flies"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 6,
+      "question": "Complete the negative statement: 'He _____ attending today's seminar because he is unwell.'",
+      "options": [
+        "A) aren't",
+        "B) not",
+        "C) don't",
+        "D) isn't"
       ],
       "correctIndex": 3
     },
     {
-      "id": 6,
-      "question": "Choose the correct question: 'क्या वे कल काम पर नहीं आ रहे हैं?'",
-      "questionHindi": "क्या वे कल काम पर नहीं आ रहे हैं?",
-      "options": [
-        "A) Do they not coming to work tomorrow?",
-        "B) Are they not come to work tomorrow?",
-        "C) Are they not coming to work tomorrow?",
-        "D) Are they no coming to work tomorrow?"
-      ],
-      "correctIndex": 2
-    },
-    {
       "id": 7,
-      "question": "Select the right phrase for 'future arrangements': 'I _____ a doctor's appointment tomorrow.'",
-      "questionHindi": "मैं कल डॉक्टर के पास जा रहा हूँ (अपॉइंटमेंट है)।",
+      "question": "Choose the correct Yes/No question about tomorrow's schedule:",
       "options": [
-        "A) have",
-        "B) am have",
-        "C) am having",
-        "D) is having"
+        "A) Are you meeting the client tomorrow?",
+        "B) Do you meeting the client tomorrow?",
+        "C) You are meeting the client tomorrow?",
+        "D) Is you meeting the client tomorrow?"
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 8,
-      "question": "Which sentence is grammatically correct for a future plan?",
-      "questionHindi": "भविष्य की योजना के लिए कौन सा वाक्य व्याकरणिक रूप से सही है?",
+      "question": "Which short negative reply answers 'Is Amit joining us tonight?'",
       "options": [
-        "A) She meeting her friend tonight.",
-        "B) She is meet her friend tonight.",
-        "C) She is meeting her friend tonight.",
-        "D) She be meeting her friend tonight."
+        "A) No, he don't.",
+        "B) No, he isn't.",
+        "C) No, he aren't.",
+        "D) No, he not."
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
+      "question": "Complete the picture location phrase: '_____ the left side of the photo, two people are talking.'",
       "options": [
-        "A) Do you working on any new project this month?",
-        "B) Are you work on any new project this month?",
-        "C) Are you working on any new project this month?",
-        "D) Is you working on any new project this month?"
+        "A) At",
+        "B) To",
+        "C) On",
+        "D) Under"
       ],
       "correctIndex": 2
     },
     {
       "id": 10,
-      "question": "Complete the short answer: 'Are you leaving for the trip tonight?' - 'No, ____.'",
-      "questionHindi": "क्या आप आज रात ट्रिप के लिए निकल रहे हैं? - 'नहीं, ___।'",
+      "question": "Complete the picture location phrase: 'There is a tall building _____ the background.'",
       "options": [
-        "A) I am",
-        "B) I don't",
-        "C) I am not",
-        "D) I not"
+        "A) on",
+        "B) at",
+        "C) to",
+        "D) in"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
+      "question": "Fix the error: 'They aren't come to the office tomorrow.'",
       "options": [
-        "A) We are not go abroad next month.",
-        "B) We not are going abroad next month.",
-        "C) We are not going abroad next month.",
-        "D) We are no going abroad next month."
+        "A) They aren't coming to the office tomorrow.",
+        "B) They isn't coming to the office tomorrow.",
+        "C) They don't coming to the office tomorrow.",
+        "D) They not coming to the office tomorrow."
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
+      "question": "Complete the WH-question about future plans: 'Who _____ coming with you to the conference?'",
       "options": [
-        "A) Where",
-        "B) Who",
-        "C) Whom",
-        "D) What"
+        "A) are",
+        "B) is",
+        "C) do",
+        "D) am"
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
+      "question": "Describe someone's clothing in a photo: 'The woman is _____ a yellow sari.'",
       "options": [
-        "A) gives",
-        "B) giving",
-        "C) is giving",
-        "D) is give"
+        "A) wear",
+        "B) wore",
+        "C) wearing",
+        "D) wears"
       ],
       "correctIndex": 2
     },
     {
       "id": 14,
-      "question": "Translate: 'Is he participating in the event next week?'",
-      "questionHindi": "क्या वह अगले हफ्ते कार्यक्रम में भाग ले रहा है?",
+      "question": "Complete the future plan: 'We are _____ our grandparents this Sunday.'",
       "options": [
-        "A) Are he participating in the event next week?",
-        "B) Is he participating in the event next week?",
-        "C) Does he participating in the event next week?",
-        "D) Is he participate in the event next week?"
+        "A) visit",
+        "B) visited",
+        "C) visits",
+        "D) visiting"
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
       "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
+      "question": "Fix the short answer mistake: 'Are you leaving now?' -> 'Yes, I leaving.'",
       "options": [
-        "A) I am planning nothing for the weekend.",
-        "B) I am not planning anything for the weekend.",
-        "C) I not am planning for the weekend.",
-        "D) I am not plan for the weekend."
+        "A) Yes, I am.",
+        "B) Yes, I do.",
+        "C) Yes, I are.",
+        "D) Yes, I be."
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     },
     {
       "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
+      "question": "Which sentence describes a scene clearly in Present Continuous?",
       "options": [
-        "A) क्या आप कल अपनी रिपोर्ट खत्म करेंगे?",
-        "B) क्या आप आज अपनी रिपोर्ट खत्म कर रहे हैं?",
-        "C) क्या आप अपनी रिपोर्ट खत्म कर चुके हैं?",
-        "D) क्या आप रिपोर्ट खत्म करना चाहते हैं?"
+        "A) A shopkeeper selling fruits in the street.",
+        "B) A shopkeeper is selling fresh fruits at the corner stall.",
+        "C) A shopkeeper are selling fruits at the stall.",
+        "D) A shopkeeper is sell fruits at the stall."
       ],
       "correctIndex": 1
     },
     {
       "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
+      "question": "Complete the WH-question: 'What are you _____ for dinner tonight?'",
       "options": [
-        "A) not going",
-        "B) are not going",
-        "C) are no going",
-        "D) is not going"
+        "A) cook",
+        "B) cooked",
+        "C) cooking",
+        "D) cooks"
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     {
       "id": 18,
-      "question": "Choose the correct sentence for future arrangement:",
-      "questionHindi": "भविष्य की व्यवस्था के लिए सही वाक्य चुनें:",
+      "question": "Complete the negative future arrangement: 'We _____ hosting any event next week.'",
       "options": [
-        "A) They visiting the museum on Saturday.",
-        "B) They are visiting the museum on Saturday.",
-        "C) They is visiting the museum on Saturday.",
-        "D) They are visit the museum on Saturday."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
-      "options": [
-        "A) What do you do to achieve your goal this month?",
-        "B) What are you doing to achieve your goal this month?",
-        "C) What you are doing to achieve your goal this month?",
-        "D) What are you do to achieve your goal this month?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
-      "options": [
-        "A) make",
-        "B) making",
-        "C) made",
-        "D) to make"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) No, I am not.",
-        "B) No, I am not traveling.",
-        "C) No, I am not traveling tomorrow.",
-        "D) All of the above."
+        "A) isn't",
+        "B) don't",
+        "C) not",
+        "D) aren't"
       ],
       "correctIndex": 3
     },
     {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
+      "id": 19,
+      "question": "Fill in the blank: '_____ she bringing her laptop to tomorrow's workshop?'",
       "options": [
-        "A) Are they move to a new house next week?",
-        "B) Are they moving to a new house next week?",
-        "C) Are they moving to a new house on next week?",
-        "D) Is they moving to a new house next week?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) 'meet' should be 'meeting'",
-        "B) 'am' should be 'do'",
-        "C) 'not' is unnecessary",
-        "D) No error"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
-      "options": [
-        "A) What are you doing tomorrow?",
-        "B) What do you do every day?",
-        "C) Did you go yesterday?",
-        "D) Have you done it?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 25,
-      "question": "Complete the sentence: 'She ____ working late this evening.'",
-      "questionHindi": "वह आज शाम देर तक काम नहीं कर रही है।",
-      "options": [
-        "A) is not",
-        "B) does not",
-        "C) is no",
-        "D) not"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 26,
-      "question": "Choose the correct English for: 'क्या आप इस सप्ताहांत घर पर रह रहे हैं?'",
-      "questionHindi": "क्या आप इस सप्ताहांत घर पर रह रहे हैं?",
-      "options": [
-        "A) Are you staying at home this weekend?",
-        "B) Do you stay at home this weekend?",
-        "C) Are you stay at home this weekend?",
-        "D) Is you staying at home this weekend?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
-      "options": [
-        "A) Are you seeing the doctor tomorrow?",
-        "B) Do you see the doctor tomorrow?",
-        "C) Are you see the doctor tomorrow?",
-        "D) Is you seeing the doctor tomorrow?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
-      "options": [
-        "A) हम कार्यक्रम में भाग नहीं ले रहे हैं।",
-        "B) हम कार्यक्रम में भाग नहीं लेते हैं।",
-        "C) हम कार्यक्रम में भाग नहीं ले सके।",
-        "D) हम कार्यक्रम में भाग नहीं लेंगे।"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
-      "options": [
-        "A) Are",
-        "B) Do",
-        "C) Is",
+        "A) Is",
+        "B) Are",
+        "C) Do",
         "D) Does"
       ],
       "correctIndex": 0
     },
     {
-      "id": 30,
-      "question": "Which sentence is correct?",
-      "questionHindi": "कौन सा वाक्य सही है?",
+      "id": 20,
+      "question": "Which phrase refers to the part of a picture nearest the viewer (the front)?",
       "options": [
-        "A) I am not doing anything special this weekend.",
-        "B) I am not do anything special this weekend.",
-        "C) I not doing anything special this weekend.",
-        "D) I am not done anything special this weekend."
+        "A) In the past",
+        "B) In the foreground",
+        "C) Tomorrow",
+        "D) Yesterday"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 21,
+      "question": "Complete the sentence: 'Everyone in the photo looks cheerful; they are _____ together.'",
+      "options": [
+        "A) laugh",
+        "B) laughed",
+        "C) laughing",
+        "D) laughs"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 22,
+      "question": "Fill in the blank: 'When _____ you travelling to Ahmedabad?'",
+      "options": [
+        "A) is",
+        "B) do",
+        "C) am",
+        "D) are"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 23,
+      "question": "Identify the sentence with a grammatical mistake:",
+      "options": [
+        "A) Why you are carrying two bags?",
+        "B) Who is sitting next to the window?",
+        "C) Which train are they catching tonight?",
+        "D) She isn't working tomorrow."
       ],
       "correctIndex": 0
+    },
+    {
+      "id": 24,
+      "question": "Complete the picture description: 'A dog is _____ peacefully under the tree.'",
+      "options": [
+        "A) sleep",
+        "B) sleeping",
+        "C) slept",
+        "D) sleeps"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 25,
+      "question": "Complete the negative statement: 'My friends _____ coming tonight because of the rain.'",
+      "options": [
+        "A) isn't",
+        "B) doesn't",
+        "C) aren't",
+        "D) not"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 26,
+      "question": "Which phrase means 'eagerly waiting with excitement for a future event'?",
+      "options": [
+        "A) Never mind",
+        "B) Running late",
+        "C) Looking back",
+        "D) Looking forward to it"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 27,
+      "question": "Fill in the blank: 'How are you _____ for your upcoming job interview?'",
+      "options": [
+        "A) preparing",
+        "B) prepare",
+        "C) prepared",
+        "D) prepares"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 28,
+      "question": "Choose the right verb form: 'It looks like the sun is _____ brightly in this photo.'",
+      "options": [
+        "A) shine",
+        "B) shining",
+        "C) shone",
+        "D) shines"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 29,
+      "question": "Complete the reply: 'Are you attending the 4 PM call?' -> 'No, I _____.'",
+      "options": [
+        "A) don't",
+        "B) won't am",
+        "C) 'm not",
+        "D) isn't"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 30,
+      "question": "Which sentence shows an upcoming plan using Present Continuous?",
+      "options": [
+        "A) He goes to Jaipur last year.",
+        "B) He is go to Jaipur tomorrow.",
+        "C) He going to Jaipur next week.",
+        "D) He is travelling to Jaipur next Friday."
+      ],
+      "correctIndex": 3
     }
   ],
   "14": [
     {
       "id": 1,
-      "question": "Translate: 'I went to the market yesterday.'",
-      "questionHindi": "अनुवाद करें: 'मैं कल बाज़ार गया था।'",
+      "question": "Complete the past sentence: 'I _____ to the grocery market yesterday evening.'",
       "options": [
-        "A) I go to the market yesterday.",
-        "B) I am going to the market yesterday.",
-        "C) I will go to the market yesterday.",
-        "D) I went to the market yesterday."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 2,
-      "question": "Choose the correct form: 'She ______ a delicious lunch yesterday.'",
-      "questionHindi": "सही रूप चुनें: 'उसने कल स्वादिष्ट दोपहर का भोजन ______|'",
-      "options": [
-        "A) cook",
-        "B) cooks",
-        "C) cooking",
-        "D) cooked"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
-      "options": [
-        "A) Yesterday",
-        "B) Holiday",
-        "C) Travel",
-        "D) Childhood"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 4,
-      "question": "Translate: 'Did you enjoy the movie last night?'",
-      "questionHindi": "अनुवाद करें: 'क्या आपने कल रात फिल्म का आनंद लिया?'",
-      "options": [
-        "A) Did you enjoy the movie last night?",
-        "B) Do you enjoy the movie last night?",
-        "C) Are you enjoying the movie last night?",
-        "D) Will you enjoy the movie last night?"
+        "A) went",
+        "B) go",
+        "C) gone",
+        "D) going"
       ],
       "correctIndex": 0
     },
     {
-      "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
+      "id": 2,
+      "question": "Choose the correct Simple Past form: 'She _____ a delicious lunch yesterday.'",
       "options": [
-        "A) meet",
-        "B) meets",
-        "C) meeting",
-        "D) met"
+        "A) cook",
+        "B) cooked",
+        "C) cooking",
+        "D) cooks"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 3,
+      "question": "Fill in the blank: 'We _____ a helpful documentary last night.'",
+      "options": [
+        "A) watch",
+        "B) watching",
+        "C) watched",
+        "D) watches"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 4,
+      "question": "Choose the irregular past form (V2) of 'buy': 'He _____ a new laptop two days ago.'",
+      "options": [
+        "A) buyed",
+        "B) buying",
+        "C) buys",
+        "D) bought"
       ],
       "correctIndex": 3
     },
     {
+      "id": 5,
+      "question": "Complete the past sentence: 'They _____ at the hotel around midnight.'",
+      "options": [
+        "A) arrived",
+        "B) arrive",
+        "C) arriving",
+        "D) arrives"
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": 6,
-      "question": "Which verb is the past tense of 'see'?",
-      "questionHindi": "कौन सी क्रिया 'see' का भूतकाल है?",
+      "question": "Choose the irregular past form of 'meet': 'I _____ my former teacher at the bookstore.'",
+      "options": [
+        "A) meeted",
+        "B) met",
+        "C) meeting",
+        "D) meets"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 7,
+      "question": "Correct the mistake: 'Yesterday I goed to the hospital.'",
+      "options": [
+        "A) Yesterday I gone to the hospital.",
+        "B) Yesterday I going to the hospital.",
+        "C) Yesterday I went to the hospital.",
+        "D) Yesterday I was go to the hospital."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 8,
+      "question": "Correct the mistake: 'He eated an apple after breakfast.'",
+      "options": [
+        "A) He eaten an apple.",
+        "B) He eating an apple.",
+        "C) He eat an apple yesterday.",
+        "D) He ate an apple after breakfast."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 9,
+      "question": "Choose the irregular past form of 'drink': 'She _____ warm milk before sleeping.'",
+      "options": [
+        "A) drank",
+        "B) drinked",
+        "C) drunk",
+        "D) drinking"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 10,
+      "question": "Choose the irregular past form of 'write': 'I _____ three emails yesterday morning.'",
+      "options": [
+        "A) writed",
+        "B) wrote",
+        "C) written",
+        "D) writing"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 11,
+      "question": "Fill in the blank: 'We _____ a busy team meeting yesterday afternoon.'",
+      "options": [
+        "A) have",
+        "B) has",
+        "C) had",
+        "D) having"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 12,
+      "question": "Choose the irregular past form of 'speak': 'The manager _____ to all employees about the new goal.'",
+      "options": [
+        "A) speaked",
+        "B) spoken",
+        "C) speaking",
+        "D) spoke"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 13,
+      "question": "Fill in the blank: 'They _____ their festival with family and neighbours.'",
+      "options": [
+        "A) celebrated",
+        "B) celebrate",
+        "C) celebrating",
+        "D) celebrates"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 14,
+      "question": "Choose the past form of 'study': 'She _____ for two hours yesterday evening.'",
+      "options": [
+        "A) studyed",
+        "B) studied",
+        "C) studying",
+        "D) study"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 15,
+      "question": "Complete the past sentence: 'The train _____ the platform ten minutes ago.'",
+      "options": [
+        "A) leaved",
+        "B) leaving",
+        "C) left",
+        "D) leaves"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 16,
+      "question": "Choose the past form of 'see': 'We _____ a rainbow after the rain stopped.'",
       "options": [
         "A) seed",
         "B) seen",
-        "C) seeed",
+        "C) seeing",
         "D) saw"
       ],
       "correctIndex": 3
     },
     {
-      "id": 7,
-      "question": "Translate: 'मैं कल बहुत व्यस्त था।'",
-      "questionHindi": "अनुवाद करें: 'मैं कल बहुत व्यस्त था।'",
-      "options": [
-        "A) I am very busy yesterday.",
-        "B) I were very busy yesterday.",
-        "C) I be very busy yesterday.",
-        "D) I was very busy yesterday."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 8,
-      "question": "Choose the correct sentence for past experience.",
-      "questionHindi": "अतीत के अनुभव के लिए सही वाक्य चुनें।",
-      "options": [
-        "A) I travel to Delhi last year.",
-        "B) I traveled to Delhi last year.",
-        "C) I travels to Delhi last year.",
-        "D) I am traveling to Delhi last year."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
-      "options": [
-        "A) gone",
-        "B) going",
-        "C) went",
-        "D) goed"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 10,
-      "question": "Translate: 'We did not go to school yesterday.'",
-      "questionHindi": "अनुवाद करें: 'हम कल स्कूल नहीं गए थे।'",
-      "options": [
-        "A) We did not go to school yesterday.",
-        "B) We do not go to school yesterday.",
-        "C) We are not going to school yesterday.",
-        "D) We will not go to school yesterday."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
-      "options": [
-        "A) Yesterday",
-        "B) Holiday",
-        "C) Travel",
-        "D) Childhood"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) take",
-        "B) takes",
-        "C) took",
-        "D) taken"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
-      "options": [
-        "A) Do you finish the work yesterday?",
-        "B) Are you finish the work yesterday?",
-        "C) Did you finish the work yesterday?",
-        "D) Will you finish the work yesterday?"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 14,
-      "question": "Which verb is irregular?",
-      "questionHindi": "कौन सी क्रिया अनियमित (irregular) है?",
-      "options": [
-        "A) Walked",
-        "B) Talked",
-        "C) Ate",
-        "D) Played"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) bought",
-        "B) buyed",
-        "C) buys",
-        "D) buying"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) I have tea in the evening.",
-        "B) I had tea in the evening.",
-        "C) I am having tea in the evening.",
-        "D) I will have tea in the evening."
-      ],
-      "correctIndex": 1
-    },
-    {
       "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
+      "question": "Fill in the blank: 'I _____ late this morning because my alarm didn't ring.'",
       "options": [
-        "A) memorable",
-        "B) memory",
-        "C) memorize",
-        "D) memorizing"
+        "A) woke up",
+        "B) wake up",
+        "C) waking up",
+        "D) woken up"
       ],
       "correctIndex": 0
     },
     {
       "id": 18,
-      "question": "Which of these describes a past state?",
-      "questionHindi": "इनमें से कौन सा पिछली स्थिति का वर्णन करता है?",
+      "question": "Which past time expression means 'two days before today'?",
       "options": [
-        "A) I am happy.",
-        "B) I was happy.",
-        "C) I will be happy.",
-        "D) I be happy."
+        "A) Two days next",
+        "B) Two days ago",
+        "C) Two days tomorrow",
+        "D) In two days"
       ],
       "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
+      "question": "Fix the error: 'She buy a new dress last Sunday.'",
       "options": [
-        "A) He tells me a story yesterday.",
-        "B) He tell me a story yesterday.",
-        "C) He told me a story yesterday.",
-        "D) He is telling me a story yesterday."
+        "A) She buys a new dress last Sunday.",
+        "B) She buying a new dress last Sunday.",
+        "C) She bought a new dress last Sunday.",
+        "D) She buyed a new dress last Sunday."
       ],
       "correctIndex": 2
     },
     {
       "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
+      "question": "Complete the sentence: 'Our holiday in Shimla _____ unforgettable!'",
       "options": [
-        "A) go",
-        "B) goes",
-        "C) went",
-        "D) gone"
+        "A) are",
+        "B) were",
+        "C) is",
+        "D) was"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
+      "question": "Fill in the blank: 'All my friends _____ the picnic yesterday.'",
       "options": [
-        "A) readed",
-        "B) read",
-        "C) reads",
-        "D) reading"
+        "A) enjoyed",
+        "B) enjoy",
+        "C) enjoying",
+        "D) enjoys"
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     },
     {
       "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
+      "question": "Choose the irregular past form of 'sleep': 'I _____ deeply for eight hours last night.'",
       "options": [
-        "A) Did you face any problems?",
-        "B) Do you face any problems?",
-        "C) Are you facing any problems?",
-        "D) Will you face any problems?"
+        "A) sleeped",
+        "B) slept",
+        "C) sleeping",
+        "D) sleeps"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     {
       "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
+      "question": "Complete the sentence: 'They _____ back from their business trip on Monday.'",
       "options": [
-        "A) did",
-        "B) do",
-        "C) does",
-        "D) done"
+        "A) returned back",
+        "B) returning",
+        "C) returned",
+        "D) returns"
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
+      "question": "Identify the past-tense sentence that is grammatically INCORRECT:",
       "options": [
-        "A) Tomorrow",
-        "B) Yesterday",
-        "C) Today",
-        "D) Now"
+        "A) I finished my assignment early.",
+        "B) She worked from home yesterday.",
+        "C) We played badminton last evening.",
+        "D) He was go to the gym yesterday."
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
       "id": 25,
-      "question": "Translate: 'मैंने कल रात पिज़्ज़ा खाया।'",
-      "questionHindi": "अनुवाद करें: 'मैंने कल रात पिज़्ज़ा खाया।'",
+      "question": "Fill in the blank: 'The workshop _____ at 9 AM yesterday.'",
       "options": [
-        "A) I eat pizza last night.",
-        "B) I eating pizza last night.",
-        "C) I ate pizza last night.",
-        "D) I will eat pizza last night."
+        "A) started",
+        "B) start",
+        "C) starting",
+        "D) starts"
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 26,
-      "question": "Which verb is regular?",
-      "questionHindi": "कौन सी क्रिया नियमित (regular) है?",
+      "question": "Choose the past form of 'come': 'My cousins _____ to visit us last week.'",
       "options": [
-        "A) Eat",
-        "B) Drink",
-        "C) Cook",
-        "D) Go"
+        "A) comed",
+        "B) came",
+        "C) coming",
+        "D) comes"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 27,
+      "question": "Complete the reaction about yesterday's trip: 'We _____ a wonderful time together!'",
+      "options": [
+        "A) has",
+        "B) having",
+        "C) had",
+        "D) have"
       ],
       "correctIndex": 2
     },
     {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
-      "options": [
-        "A) wrote",
-        "B) writed",
-        "C) writes",
-        "D) writing"
-      ],
-      "correctIndex": 0
-    },
-    {
       "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
+      "question": "Which verb means 'to travel back to a place you visited earlier'?",
       "options": [
-        "A) We visit a museum last year.",
-        "B) We visited a museum last year.",
-        "C) We are visiting a museum last year.",
-        "D) We will visit a museum last year."
+        "A) Leave",
+        "B) Forget",
+        "C) Start",
+        "D) Return"
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
       "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
+      "question": "Complete the sentence: 'I suddenly _____ my neighbour's name this morning.'",
       "options": [
-        "A) is",
-        "B) was",
-        "C) were",
-        "D) are"
+        "A) remembered",
+        "B) remember",
+        "C) remembering",
+        "D) remembers"
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     },
     {
       "id": 30,
-      "question": "Which word represents 'यात्रा'?",
-      "questionHindi": "कौन सा शब्द 'यात्रा' को दर्शाता है?",
+      "question": "Choose the right verb form: 'He _____ his old laptop and bought a new one.'",
       "options": [
-        "A) Travel",
-        "B) Holiday",
-        "C) Yesterday",
-        "D) Childhood"
+        "A) selled",
+        "B) sold",
+        "C) selling",
+        "D) sells"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     }
   ],
   "15": [
     {
       "id": 1,
-      "question": "Choose the correct English translation: 'क्या आपने पिछले सप्ताहांत अपनी पसंदीदा फिल्म देखी?'",
-      "questionHindi": "सही अंग्रेजी अनुवाद चुनें: 'क्या आपने पिछले सप्ताहांत अपनी पसंदीदा फिल्म देखी?'",
+      "question": "Complete the negative past sentence: 'I _____ to college yesterday because of the heavy rain.'",
       "options": [
-        "A) Did you watch your favorite movie last weekend?",
-        "B) Do you watch your favorite movie last weekend?",
-        "C) Have you watch your favorite movie last weekend?",
-        "D) Did you watched your favorite movie last weekend?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 2,
-      "question": "Select the correct option: 'I _____ (नहीं गया) to school yesterday because I was sick.'",
-      "questionHindi": "सही विकल्प चुनें: 'I _____ (नहीं गया) to school yesterday because I was sick.'",
-      "options": [
-        "A) don't go",
-        "B) didn't went",
+        "A) didn't went",
+        "B) don't go",
         "C) didn't go",
-        "D) was not go"
+        "D) not went"
       ],
       "correctIndex": 2
     },
     {
-      "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
+      "id": 2,
+      "question": "Complete the Yes/No question: '_____ you watch that movie last weekend?'",
       "options": [
-        "A) Childhood studies",
-        "B) Childhood memories",
-        "C) Past accomplishments",
-        "D) Exciting journeys"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 4,
-      "question": "Choose the correct short answer: 'Did you enjoy your first day at school?' - 'Yes, _____.'",
-      "questionHindi": "सही संक्षिप्त उत्तर चुनें: 'Did you enjoy your first day at school?' - 'Yes, _____.'",
-      "options": [
-        "A) I do",
-        "B) I enjoyed",
-        "C) I was",
-        "D) I did"
+        "A) Do",
+        "B) Does",
+        "C) Have",
+        "D) Did"
       ],
       "correctIndex": 3
     },
     {
-      "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
+      "id": 3,
+      "question": "Correct the mistake: 'She didn't finished her work on time.'",
       "options": [
-        "A) Where did you go last year?",
-        "B) Where do you go last year?",
-        "C) Where you went last year?",
-        "D) Where did you went last year?"
+        "A) She didn't finish her work on time.",
+        "B) She doesn't finished her work.",
+        "C) She didn't finishing her work.",
+        "D) She not finished her work."
       ],
       "correctIndex": 0
     },
     {
-      "id": 6,
-      "question": "Fill in the blank: 'What _____ (आपने हासिल किया) in your previous job?'",
-      "questionHindi": "रिक्त स्थान भरें: 'What _____ (आपने हासिल किया) in your previous job?'",
+      "id": 4,
+      "question": "Correct the mistake: 'Did you went to Jaipur last month?'",
       "options": [
-        "A) did you accomplish",
-        "B) do you accomplish",
-        "C) did you accomplished",
-        "D) you did accomplish"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 7,
-      "question": "Choose the correct English translation: 'मैंने कल कोई यात्रा नहीं की।'",
-      "questionHindi": "सही अंग्रेजी अनुवाद चुनें: 'मैंने कल कोई यात्रा नहीं की।'",
-      "options": [
-        "A) I do not take any trip yesterday.",
-        "B) I didn't take any trip yesterday.",
-        "C) I didn't took any trip yesterday.",
-        "D) I was not take any trip yesterday."
+        "A) Did you gone to Jaipur?",
+        "B) Did you go to Jaipur last month?",
+        "C) Were you go to Jaipur?",
+        "D) Do you went to Jaipur?"
       ],
       "correctIndex": 1
     },
     {
-      "id": 8,
-      "question": "What is the English equivalent of 'एक यादगार यात्रा'?",
-      "questionHindi": "'एक यादगार यात्रा' का अंग्रेजी पर्याय क्या है?",
+      "id": 5,
+      "question": "Complete the negative sentence: 'We _____ travel anywhere during the holidays.'",
       "options": [
-        "A) A memorable journey",
-        "B) A past achievement",
-        "C) A favorite holiday",
-        "D) A exciting experience"
+        "A) didn't travelled",
+        "B) don't travelled",
+        "C) didn't travel",
+        "D) not travel"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 6,
+      "question": "Complete the short reply: 'Did they enjoy the celebration?' -> 'Yes, they _____.'",
+      "options": [
+        "A) do",
+        "B) enjoyed",
+        "C) were",
+        "D) did"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 7,
+      "question": "Complete the short negative reply: 'Did Ananya call you last night?' -> 'No, she _____.'",
+      "options": [
+        "A) didn't",
+        "B) doesn't",
+        "C) wasn't",
+        "D) not"
       ],
       "correctIndex": 0
     },
     {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
+      "id": 8,
+      "question": "Fill in the blank: 'Where _____ your brother stay in Bengaluru last week?'",
       "options": [
-        "A) she didn't liked",
-        "B) she doesn't",
-        "C) she didn't",
-        "D) she wasn't"
+        "A) does",
+        "B) did",
+        "C) was",
+        "D) has"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 9,
+      "question": "Fix the error: 'Where did you went after the class?'",
+      "options": [
+        "A) Where did you gone?",
+        "B) Where you went?",
+        "C) Where did you go after the class?",
+        "D) Where were you went?"
       ],
       "correctIndex": 2
     },
     {
       "id": 10,
-      "question": "Complete the sentence: 'When _____ (आपने पूरा किया) your graduation project?'",
-      "questionHindi": "वाक्य पूरा करें: 'When _____ (आपने पूरा किया) your graduation project?'",
+      "question": "Complete the question: 'Did she _____ the invitation to everyone?'",
       "options": [
-        "A) did you completed",
-        "B) you did complete",
-        "C) did you complete",
-        "D) have you complete"
+        "A) sent",
+        "B) sends",
+        "C) sending",
+        "D) send"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
+      "question": "Choose the right WH-question asking about reason: '_____ did he leave the job?'",
       "options": [
-        "A) We didn't had much fun on our holiday.",
-        "B) We didn't have much fun on our holiday.",
-        "C) We don't have much fun on our holiday.",
-        "D) We were not have much fun on our holiday."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) Childhood job story",
-        "B) First experience job",
-        "C) Past work memory",
-        "D) First job experience"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
-      "options": [
-        "A) How did you reach there?",
-        "B) How you reached there?",
-        "C) How did you reached there?",
-        "D) How do you reached there?"
+        "A) Why",
+        "B) Who",
+        "C) Whom",
+        "D) Whose"
       ],
       "correctIndex": 0
     },
     {
-      "id": 14,
-      "question": "Fill in the blank: 'Why _____ (उसने आपको फोन नहीं किया) last night?'",
-      "questionHindi": "रिक्त स्थान भरें: 'Why _____ (उसने आपको फोन नहीं किया) last night?'",
+      "id": 12,
+      "question": "Choose the right WH-question asking about method: '_____ did you travel to Goa?'",
       "options": [
-        "A) did he not called you",
-        "B) didn't he call you",
-        "C) he didn't call you",
-        "D) doesn't he call you"
+        "A) Who",
+        "B) How",
+        "C) Whom",
+        "D) Whose"
       ],
       "correctIndex": 1
     },
     {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
+      "id": 13,
+      "question": "Complete the subject question: '_____ helped you repair the bike yesterday?'",
       "options": [
-        "A) Did he spent his childhood in a village?",
-        "B) Did he spend his childhood in a village?",
-        "C) Does he spend his childhood in a village?",
-        "D) Was he spend his childhood in a village?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) they haven't",
-        "B) they doesn't",
-        "C) they didn't",
-        "D) they don't"
+        "A) Whom",
+        "B) Whose",
+        "C) Who",
+        "D) Where"
       ],
       "correctIndex": 2
     },
     {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
+      "id": 14,
+      "question": "Complete the choice question: '_____ book did you borrow from the library?'",
       "options": [
-        "A) Memorable memory",
-        "B) Childhood journey",
-        "C) Past experience",
-        "D) Exciting accomplishment"
+        "A) Who",
+        "B) Whom",
+        "C) Where",
+        "D) Which"
       ],
       "correctIndex": 3
     },
     {
-      "id": 18,
-      "question": "Choose the correct English translation: 'उसने अपना काम समय पर पूरा नहीं किया।'",
-      "questionHindi": "सही अंग्रेजी अनुवाद चुनें: 'उसने अपना काम समय पर पूरा नहीं किया।'",
+      "id": 15,
+      "question": "Complete the ownership question: '_____ car did you drive to the wedding?'",
       "options": [
-        "A) He didn't finish his work on time.",
-        "B) He didn't finished his work on time.",
-        "C) He does not finish his work on time.",
-        "D) He was not finish his work on time."
+        "A) Whose",
+        "B) Who",
+        "C) Whom",
+        "D) When"
       ],
       "correctIndex": 0
     },
     {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
+      "id": 16,
+      "question": "Identify the past question or negative sentence that is grammatically INCORRECT:",
       "options": [
-        "A) Who",
-        "B) Which",
-        "C) Why",
-        "D) Where"
+        "A) Did he arrive on time?",
+        "B) Did she saw the message?",
+        "C) I didn't forget your name.",
+        "D) What did you eat for dinner?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 17,
+      "question": "Fill in the blank: 'He didn't _____ my pen back yesterday.'",
+      "options": [
+        "A) gave",
+        "B) given",
+        "C) give",
+        "D) giving"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 18,
+      "question": "Which verb means 'to take something from someone for a short time and return it later'?",
+      "options": [
+        "A) Forget",
+        "B) Lose",
+        "C) Sell",
+        "D) Borrow"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 19,
+      "question": "Complete the enthusiastic reaction to a past experience: 'It was my _____ time visiting the hills, and I loved it!'",
+      "options": [
+        "A) first",
+        "B) never",
+        "C) always",
+        "D) tomorrow"
       ],
       "correctIndex": 0
     },
     {
       "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
+      "question": "How do you ask someone about their childhood memory?",
       "options": [
-        "A) Do you finish your homework last night?",
-        "B) Did you finish your homework last night?",
-        "C) Did you finished your homework last night?",
-        "D) Were you finish your homework last night?"
+        "A) What is your favourite memory when you child?",
+        "B) What is your favourite childhood memory?",
+        "C) Which memory you favourite childhood?",
+        "D) Who memory childhood?"
       ],
       "correctIndex": 1
     },
     {
       "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
+      "question": "Complete the sentence: 'I _____ something new at yesterday's workshop.'",
       "options": [
-        "A) Previous day",
-        "B) Next weekend",
-        "C) Last weekend",
-        "D) Past holiday"
+        "A) learn",
+        "B) learning",
+        "C) learned",
+        "D) didn't learned"
       ],
       "correctIndex": 2
     },
     {
       "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
+      "question": "Complete the question: 'When _____ the guests arrive at your house?'",
       "options": [
-        "A) I met",
-        "B) I do",
-        "C) I was",
-        "D) I did"
+        "A) do",
+        "B) does",
+        "C) were",
+        "D) did"
       ],
       "correctIndex": 3
     },
     {
       "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
+      "question": "Fix the mistake: 'They didn't attended the meeting yesterday.'",
       "options": [
-        "A) didn't face",
-        "B) didn't faced",
-        "C) don't face",
-        "D) were not face"
+        "A) They didn't attend the meeting yesterday.",
+        "B) They don't attended the meeting.",
+        "C) They didn't attending the meeting.",
+        "D) They wasn't attend the meeting."
       ],
       "correctIndex": 0
     },
     {
       "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
+      "question": "Which noun means 'a joyful party or event to honour something special'?",
       "options": [
-        "A) What you did on your last holiday?",
-        "B) What did you do on your last holiday?",
-        "C) What did you did on your last holiday?",
-        "D) What do you do on your last holiday?"
+        "A) Accident",
+        "B) Celebration",
+        "C) Complaint",
+        "D) Delay"
       ],
       "correctIndex": 1
     },
     {
       "id": 25,
-      "question": "Choose the correct sentence structure for negative simple past:",
-      "questionHindi": "सामान्य भूतकाल के नकारात्मक वाक्य के लिए सही वाक्य संरचना चुनें:",
+      "question": "Complete the question: 'Whom did you _____ for lunch yesterday?'",
       "options": [
-        "A) Subject + did not + verb (past tense)",
-        "B) Subject + do not + verb (base form)",
-        "C) Subject + did not + verb (base form)",
-        "D) Subject + was not + verb (base form)"
+        "A) invited",
+        "B) invites",
+        "C) invite",
+        "D) inviting"
       ],
       "correctIndex": 2
     },
     {
       "id": 26,
-      "question": "What is the translation of 'पसंदीदा बचपन की याद'?",
-      "questionHindi": "'पसंदीदा बचपन की याद' का अनुवाद क्या है?",
+      "question": "Complete the negative past sentence: 'My laptop _____ work properly yesterday morning.'",
       "options": [
-        "A) Memorable childhood work",
-        "B) Exciting past journey",
-        "C) First school accomplishment",
-        "D) Favorite childhood memory"
+        "A) doesn't",
+        "B) wasn't",
+        "C) don't",
+        "D) didn't"
       ],
       "correctIndex": 3
     },
     {
       "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
+      "question": "Which sentence asks correctly about what happened at work yesterday?",
       "options": [
-        "A) Did you attend that conference last month?",
-        "B) Did you attended that conference last month?",
-        "C) Do you attend that conference last month?",
-        "D) Have you attend that conference last month?"
+        "A) What did you do at work yesterday?",
+        "B) What did you did at work yesterday?",
+        "C) What you did at work yesterday?",
+        "D) What do you did yesterday?"
       ],
       "correctIndex": 0
     },
     {
       "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
+      "question": "Fill in the blank: '_____ did you buy that nice backpack from?'",
       "options": [
-        "A) When",
-        "B) Why",
-        "C) What",
-        "D) Where"
+        "A) Who",
+        "B) Where",
+        "C) When",
+        "D) Whom"
       ],
       "correctIndex": 1
     },
     {
       "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
+      "question": "Complete the sentence: 'I didn't _____ your call because my phone was on silent.'",
       "options": [
-        "A) I don't sleep well last night.",
-        "B) I was not sleep well last night.",
-        "C) I didn't sleep well last night.",
-        "D) I didn't slept well last night."
+        "A) heard",
+        "B) hearing",
+        "C) hear",
+        "D) hears"
       ],
       "correctIndex": 2
     },
     {
       "id": 30,
-      "question": "Complete the short answer: 'Did Rahul complete his project on time?' - 'No, _____.'",
-      "questionHindi": "संक्षिप्त उत्तर पूरा करें: 'Did Rahul complete his project on time?' - 'No, _____.'",
+      "question": "Choose the grammatically correct Simple Past question:",
       "options": [
-        "A) he hasn't",
-        "B) he didn't completed",
-        "C) he doesn't",
-        "D) he didn't"
+        "A) Did she finished the report?",
+        "B) Did she finishes the report?",
+        "C) Did she finishing the report?",
+        "D) Did she finish the report?"
       ],
       "correctIndex": 3
     }
@@ -5439,361 +4989,331 @@ const HINDI_QUIZ_BANK = {
   "16": [
     {
       "id": 1,
-      "question": "Which sentence correctly uses sequence words to describe a past event?",
-      "questionHindi": "पिछली घटना का वर्णन करने के लिए कौन सा वाक्य क्रम सूचक शब्दों (sequence words) का सही उपयोग करता है?",
+      "question": "Which sentence uses story linking words in logical order?",
       "options": [
-        "A) First I ate, then I sleep.",
-        "B) First I eat, then I slept.",
-        "C) First I ate, after that I sleep.",
-        "D) First I ate, then I slept."
+        "A) First, I woke up early; then, I packed my bag; finally, I caught the train.",
+        "B) Finally, I woke up; first, I caught the train.",
+        "C) Suddenly, I caught first; then, woke up.",
+        "D) After that, I wake up; first, caught train."
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     },
     {
       "id": 2,
-      "question": "Translate: 'अचानक बारिश होने लगी।' (Suddenly, it started raining.)",
-      "questionHindi": "अनुवाद करें: 'अचानक बारिश होने लगी।'",
+      "question": "Complete the unexpected twist in a story: 'We were walking quietly when, _____, it started pouring rain.'",
       "options": [
-        "A) Suddenly, it starts raining.",
-        "B) Suddenly, it start to rain.",
-        "C) Suddenly, it was rain.",
-        "D) Suddenly, it started raining."
+        "A) finally",
+        "B) suddenly",
+        "C) first",
+        "D) usually"
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
+      "question": "Choose the past verb: 'Luckily, a kind driver _____ and offered us a ride to the station.'",
       "options": [
-        "A) finds",
-        "B) finded",
-        "C) is finding",
-        "D) found"
+        "A) stop",
+        "B) stopping",
+        "C) stopped",
+        "D) stops"
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 4,
-      "question": "Fill in the blank: 'I lost my keys, but ____ I found them in my pocket.' (भाग्यवश)",
-      "questionHindi": "रिक्त स्थान भरें: 'I lost my keys, but ____ I found them in my pocket.'",
-      "options": [
-        "A) luckily",
-        "B) suddenly",
-        "C) first",
-        "D) finally"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
+      "question": "Complete the story beginning: '_____ upon a time, a young artist lived in a small coastal town.'",
       "options": [
         "A) First",
         "B) Suddenly",
-        "C) Then",
-        "D) Finally"
+        "C) Finally",
+        "D) Once"
       ],
       "correctIndex": 3
     },
     {
-      "id": 6,
-      "question": "Translate: 'सबसे पहले हम स्कूल गए, फिर हमने पढ़ाई की।'",
-      "questionHindi": "अनुवाद करें: 'सबसे पहले हम स्कूल गए, फिर हमने पढ़ाई की।'",
+      "id": 5,
+      "question": "Fix the tense error in this story line: 'Then I meet my childhood friend near the cafe.'",
       "options": [
-        "A) First we go to school, then we study.",
-        "B) First we went to school, then we study.",
-        "C) First we go to school, then we studied.",
-        "D) First we went to school, then we studied."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 7,
-      "question": "Which sentence uses the simple past tense correctly?",
-      "questionHindi": "कौन सा वाक्य साधारण भूतकाल (simple past) का सही उपयोग करता है?",
-      "options": [
-        "A) She helped me yesterday.",
-        "B) She help me yesterday.",
-        "C) She helps me yesterday.",
-        "D) She is helping me yesterday."
+        "A) Then I met my childhood friend near the cafe.",
+        "B) Then I meeting my childhood friend.",
+        "C) Then I am meet my childhood friend.",
+        "D) Then I meets my childhood friend."
       ],
       "correctIndex": 0
     },
     {
-      "id": 8,
-      "question": "Choose the best option: '____ I saw a monkey in the garden.' (अचानक)",
-      "questionHindi": "सबसे अच्छा विकल्प चुनें: '____ I saw a monkey in the garden.'",
+      "id": 6,
+      "question": "Complete the positive outcome: 'I dropped my keys in the dark, but _____, a security guard had a torch.'",
       "options": [
-        "A) After that",
-        "B) Finally",
-        "C) Luck",
-        "D) Suddenly"
+        "A) unfortunately",
+        "B) luckily",
+        "C) first",
+        "D) never"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 7,
+      "question": "Complete the ending of a story: 'After three hours of searching, we _____ reached the guest house.'",
+      "options": [
+        "A) first",
+        "B) once",
+        "C) finally",
+        "D) suddenly"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 8,
+      "question": "Which word describes a lucky rescue or saving someone from danger?",
+      "options": [
+        "A) Problem",
+        "B) Accident",
+        "C) Surprise",
+        "D) Rescue"
       ],
       "correctIndex": 3
     },
     {
       "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
+      "question": "Fix the story sentence: 'First, I go to the shop yesterday.'",
       "options": [
-        "A) My friend help me.",
-        "B) My friend helps me.",
-        "C) My friend helped me.",
-        "D) My friend is helping me."
+        "A) First, I went to the shop yesterday.",
+        "B) First, I going to the shop yesterday.",
+        "C) First, I gone to the shop yesterday.",
+        "D) First, I goes to the shop yesterday."
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 10,
-      "question": "Fill in the blank: 'We reached the station. ____, the train arrived.' (उसके बाद)",
-      "questionHindi": "रिक्त स्थान भरें: 'We reached the station. ____, the train arrived.'",
+      "question": "Choose the right linking word for bad luck: 'We reached the airport early; _____, the flight was delayed by two hours.'",
       "options": [
-        "A) First",
-        "B) Suddenly",
-        "C) After that",
-        "D) Luckily"
+        "A) luckily",
+        "B) unfortunately",
+        "C) happily",
+        "D) first"
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
+      "question": "Complete the narrative: 'I _____ my wallet on the bus, so I informed the conductor immediately.'",
       "options": [
-        "A) went, played",
-        "B) go, play",
-        "C) went, play",
-        "D) go, played"
+        "A) lose",
+        "B) losing",
+        "C) lost",
+        "D) losed"
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
+      "question": "Fill in the blank: 'A helpful stranger _____ my phone and called my brother.'",
       "options": [
-        "A) First, we reached home.",
-        "B) Suddenly, we reached home.",
-        "C) Finally, we reached home.",
-        "D) Then, we reached home."
+        "A) find",
+        "B) finding",
+        "C) finds",
+        "D) found"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
+      "question": "Complete the sentence: 'I warmly _____ the shopkeeper for his honesty.'",
       "options": [
-        "A) Finally",
-        "B) Luckily",
-        "C) Then",
-        "D) Suddenly"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 14,
-      "question": "Choose the correct sentence to describe a funny incident.",
-      "questionHindi": "एक मजेदार घटना का वर्णन करने के लिए सही वाक्य चुनें।",
-      "options": [
-        "A) I fall down and everyone laugh.",
-        "B) I fell down and everyone laugh.",
-        "C) I fell down and everyone laughed.",
-        "D) I fall down and everyone laughed."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) luckily",
-        "B) first",
-        "C) then",
-        "D) finally"
+        "A) thanked",
+        "B) thank",
+        "C) thanking",
+        "D) thanks"
       ],
       "correctIndex": 0
     },
     {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
+      "id": 14,
+      "question": "Fix the error: 'Finally I come home at midnight last night.'",
       "options": [
-        "A) He suddenly comes to the room.",
-        "B) He suddenly coming to the room.",
-        "C) He suddenly came to the room.",
-        "D) He sudden came to the room."
+        "A) Finally I coming home at midnight.",
+        "B) Finally I came home at midnight last night.",
+        "C) Finally I comed home at midnight.",
+        "D) Finally I comes home at midnight."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 15,
+      "question": "Which adjective means 'so special and memorable that you will always remember it'?",
+      "options": [
+        "A) Boring",
+        "B) Ordinary",
+        "C) Unforgettable",
+        "D) Forgotten"
       ],
       "correctIndex": 2
     },
     {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
+      "id": 16,
+      "question": "Complete the story sequence: 'First, we checked our tickets. _____, we boarded the train.'",
       "options": [
-        "A) celebrated",
-        "B) celebrate",
-        "C) celebrates",
-        "D) celebrating"
+        "A) Tomorrow",
+        "B) Never",
+        "C) Usually",
+        "D) After that"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 17,
+      "question": "Which word means 'an exciting, unusual journey or experience'?",
+      "options": [
+        "A) Adventure",
+        "B) Schedule",
+        "C) Receipt",
+        "D) Deadline"
       ],
       "correctIndex": 0
     },
     {
       "id": 18,
-      "question": "Choose the correct sequence to tell a story.",
-      "questionHindi": "कहानी सुनाने के लिए सही क्रम चुनें।",
+      "question": "Fill in the blank: 'While hiking up the hill, we _____ a wonderful view of the valley.'",
       "options": [
-        "A) First, Then, Finally",
-        "B) Finally, First, Then",
-        "C) Then, First, Finally",
-        "D) First, Finally, Then"
+        "A) see",
+        "B) saw",
+        "C) seeing",
+        "D) seen"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
+      "question": "Identify the sentence with a tense error in storytelling:",
       "options": [
-        "A) I lose my watch.",
-        "B) I lost my watch.",
-        "C) I am losing my watch.",
-        "D) I loose my watch."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
-      "options": [
-        "A) Finally",
-        "B) First",
-        "C) Suddenly",
-        "D) Luckily"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) I went to school daily.",
-        "B) I usually eat breakfast.",
-        "C) Suddenly, the lights went out.",
-        "D) I like to play cricket."
+        "A) One day, I visited my village.",
+        "B) Suddenly, a monkey jumped onto the wall.",
+        "C) After that, everybody laughs loudly yesterday.",
+        "D) Finally, we returned home safely."
       ],
       "correctIndex": 2
     },
     {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
+      "id": 20,
+      "question": "Complete the sentence: 'At first we felt nervous, but soon everyone _____ comfortable.'",
       "options": [
-        "A) After that, we eat food.",
-        "B) After that, we ate food.",
-        "C) After that, we eating food.",
-        "D) After that, we eaten food."
+        "A) feel",
+        "B) feeling",
+        "C) feels",
+        "D) felt"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 21,
+      "question": "Which word means 'the answer or way out of a difficult situation'?",
+      "options": [
+        "A) Solution",
+        "B) Accident",
+        "C) Trouble",
+        "D) Surprise"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 22,
+      "question": "Fill in the blank: 'When the power came back on, we all _____ with relief.'",
+      "options": [
+        "A) smile",
+        "B) smiled",
+        "C) smiling",
+        "D) smiles"
       ],
       "correctIndex": 1
     },
     {
       "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
+      "question": "Complete the story reaction: 'That trip truly _____ the best day of my summer!'",
       "options": [
-        "A) seed",
-        "B) saw",
-        "C) seen",
-        "D) seeing"
+        "A) become",
+        "B) becoming",
+        "C) became",
+        "D) becomes"
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     {
       "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
+      "question": "Fix the error: 'Suddenly I see a deer crossing the forest road yesterday.'",
       "options": [
-        "A) finally",
-        "B) first",
-        "C) suddenly",
-        "D) luckily"
+        "A) Suddenly I seeing a deer yesterday.",
+        "B) Suddenly I seen a deer yesterday.",
+        "C) Suddenly I am see a deer yesterday.",
+        "D) Suddenly I saw a deer crossing the forest road yesterday."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 25,
+      "question": "Complete the story line: '_____ I realised that I had left my umbrella at the cafe.'",
+      "options": [
+        "A) Suddenly",
+        "B) Always",
+        "C) Tomorrow",
+        "D) Rarely"
       ],
       "correctIndex": 0
     },
     {
-      "id": 25,
-      "question": "Which word implies a lucky situation?",
-      "questionHindi": "कौन सा शब्द सौभाग्यपूर्ण स्थिति को दर्शाता है?",
-      "options": [
-        "A) Suddenly",
-        "B) Luckily",
-        "C) First",
-        "D) Then"
-      ],
-      "correctIndex": 1
-    },
-    {
       "id": 26,
-      "question": "Translate: 'वह बहुत खुश था।'",
-      "questionHindi": "अनुवाद करें: 'वह बहुत खुश था।'",
+      "question": "What is the past form (V2) of the verb 'realise'?",
       "options": [
-        "A) He is very happy.",
-        "B) He was very happy.",
-        "C) He were very happy.",
-        "D) He been very happy."
+        "A) realising",
+        "B) realised",
+        "C) realises",
+        "D) realise"
       ],
       "correctIndex": 1
     },
     {
       "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
+      "question": "Complete the opening line of a personal anecdote: 'One _____, my friends and I decided to cycle to the river.'",
       "options": [
-        "A) We went to the beach, then we swam.",
-        "B) We go to the beach, then we swim.",
-        "C) We went to the beach, then we swimming.",
-        "D) We go to the beach, then we swam."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
-      "options": [
-        "A) first",
+        "A) finally",
         "B) suddenly",
-        "C) finally",
-        "D) after that"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
-      "options": [
-        "A) telled",
-        "B) tells",
-        "C) told",
-        "D) telling"
+        "C) day",
+        "D) luckily"
       ],
       "correctIndex": 2
     },
     {
-      "id": 30,
-      "question": "Translate: 'अंत में मुझे मेरी चाबियाँ मिल गईं।'",
-      "questionHindi": "अनुवाद करें: 'अंत में मुझे मेरी चाबियाँ मिल गईं।'",
+      "id": 28,
+      "question": "Which phrase naturally asks a friend to tell you about an unexpected event?",
       "options": [
-        "A) Finally I find my keys.",
-        "B) Finally I found my keys.",
-        "C) Finally I am finding my keys.",
-        "D) Finally I was find my keys."
+        "A) Tell story fast.",
+        "B) What happen tomorrow?",
+        "C) Why you memory?",
+        "D) Really? What happened next?"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 29,
+      "question": "Fill in the blank: 'Everything ended happily; it was a great _____ to our trip.'",
+      "options": [
+        "A) ending",
+        "B) problem",
+        "C) accident",
+        "D) stranger"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 30,
+      "question": "Choose the grammatically correct story sentence:",
+      "options": [
+        "A) First we lost our way, then we ask a policeman.",
+        "B) First we lost our way, and then a policeman guided us to the station.",
+        "C) First we lose our way, finally we reaches home.",
+        "D) First we losing our way, after that we happy."
       ],
       "correctIndex": 1
     }
@@ -5801,1447 +5321,1327 @@ const HINDI_QUIZ_BANK = {
   "17": [
     {
       "id": 1,
-      "question": "What were you doing when the rain started heavily yesterday?",
-      "questionHindi": "कल जब जोर से बारिश शुरू हुई, तो आप क्या कर रहे थे?",
+      "question": "Complete the interrupted action sentence: 'I _____ reading a book when the lights went out.'",
       "options": [
-        "A) What you were doing when rain started?",
-        "B) What was you doing when the rain started?",
-        "C) What you did when the rain was starting?",
-        "D) What were you doing when the rain started?"
+        "A) were",
+        "B) am",
+        "C) was",
+        "D) are"
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 2,
-      "question": "Choose the correct translation: 'मैं कल रात पढ़ाई कर रहा था जब बिजली चली गई।'",
-      "questionHindi": "Choose the correct translation: 'मैं कल रात पढ़ाई कर रहा था जब बिजली चली गई।'",
+      "question": "Fill in the blank: 'They _____ having dinner when their guests arrived.'",
       "options": [
-        "A) I studied when the power was going out.",
-        "B) I were studying when the power went out.",
-        "C) I was study when the power went out.",
-        "D) I was studying when the power went out."
+        "A) was",
+        "B) are",
+        "C) am",
+        "D) were"
       ],
       "correctIndex": 3
     },
     {
       "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
+      "question": "Choose the grammatically correct Past Continuous sentence:",
       "options": [
-        "A) cook",
-        "B) were cooking",
-        "C) am cooking",
-        "D) was cooking"
+        "A) She was cooking rice when the phone rang.",
+        "B) She were cooking rice when the phone rang.",
+        "C) She was cook rice when the phone rang.",
+        "D) She is cooking rice when the phone rang."
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     },
     {
       "id": 4,
-      "question": "What were you working on this time last week?",
-      "questionHindi": "पिछले सप्ताह इस समय आप किस काम पर काम कर रहे थे?",
+      "question": "Complete the simultaneous actions: 'While my father was watering the plants, my mother _____ making tea.'",
       "options": [
-        "A) What did you work this time last week?",
-        "B) What were you work this time last week?",
-        "C) What was you working on this time last week?",
-        "D) What were you working on this time last week?"
+        "A) were",
+        "B) was",
+        "C) is",
+        "D) be"
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
+      "question": "Correct the mistake: 'They was playing cricket in the evening.'",
       "options": [
-        "A) is playing",
-        "B) were playing",
-        "C) play",
-        "D) was playing"
+        "A) They is playing cricket.",
+        "B) They was play cricket.",
+        "C) They were playing cricket in the evening.",
+        "D) They are playing cricket yesterday."
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 6,
-      "question": "What were your family members doing when you returned home yesterday?",
-      "questionHindi": "कल जब आप घर लौटे, तो आपके परिवार के सदस्य क्या कर रहे थे?",
+      "question": "Correct the mistake: 'I was study for my test when you knocked.'",
       "options": [
-        "A) What your family members did when you returned?",
-        "B) What was your family members doing when you returned?",
-        "C) What did your family members doing when you returned?",
-        "D) What were your family members doing when you returned?"
+        "A) I were studying when you knocked.",
+        "B) I was studied when you knocked.",
+        "C) I am studying when you knocked.",
+        "D) I was studying for my test when you knocked."
       ],
       "correctIndex": 3
     },
     {
       "id": 7,
-      "question": "Translate: 'वह सड़क पार कर रहा था जब उसने एक दुर्घटना देखी।'",
-      "questionHindi": "Translate: 'वह सड़क पार कर रहा था जब उसने एक दुर्घटना देखी।'",
+      "question": "Complete the question: 'What _____ you doing yesterday at 9 PM?'",
       "options": [
-        "A) He crossed the road when he was seeing an accident.",
-        "B) He were crossing the road when he saw an accident.",
-        "C) He was crossing the road when he saw an accident.",
-        "D) He was cross the road when he saw an accident."
+        "A) were",
+        "B) was",
+        "C) did",
+        "D) are"
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 8,
-      "question": "What were you thinking about before you joined this speaking session?",
-      "questionHindi": "इस स्पीकिंग सेशन में शामिल होने से पहले आप क्या सोच रहे थे?",
+      "question": "Complete the sentence: 'While we were _____ to Jaipur, it suddenly started to hail.'",
       "options": [
-        "A) What you was thinking before you joined?",
-        "B) What did you think before you joined?",
-        "C) What were you thinking before you joined?",
-        "D) What was you thinking before you joined?"
+        "A) drive",
+        "B) driving",
+        "C) drove",
+        "D) drives"
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
+      "question": "Choose the right verb: 'He was _____ on the phone when the bus arrived.'",
       "options": [
-        "A) was watching",
-        "B) were watch",
-        "C) were watching",
-        "D) watching"
+        "A) talk",
+        "B) talked",
+        "C) talking",
+        "D) talks"
       ],
       "correctIndex": 2
     },
     {
       "id": 10,
-      "question": "Which sentence is grammatically correct?",
-      "questionHindi": "कौन सा वाक्य व्याकरण की दृष्टि से सही है?",
+      "question": "Complete the sentence: 'My friend called me _____ I was preparing dinner.'",
       "options": [
-        "A) We was talking when the teacher walked in.",
-        "B) We were talk when the teacher walked in.",
-        "C) We were talking when the teacher walked in.",
-        "D) We was talk when the teacher walked in."
+        "A) tomorrow",
+        "B) ago",
+        "C) always",
+        "D) while"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
+      "question": "Fix the error: 'She were cleaning her desk at 5 PM.'",
       "options": [
-        "A) The boss came when I were working in the office.",
-        "B) The boss came when I was working in the office.",
-        "C) The boss was coming when I worked in the office.",
-        "D) The boss come when I was working in the office."
+        "A) She was cleaning her desk at 5 PM.",
+        "B) She were clean her desk at 5 PM.",
+        "C) She is cleaning her desk yesterday.",
+        "D) She was cleaned her desk at 5 PM."
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     },
     {
       "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
+      "question": "Complete the negative Past Continuous sentence: 'I _____ using my phone during the lecture.'",
       "options": [
-        "A) was",
-        "B) were",
-        "C) did",
-        "D) are"
+        "A) weren't",
+        "B) wasn't",
+        "C) didn't",
+        "D) am not"
       ],
       "correctIndex": 1
     },
     {
       "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
+      "question": "Complete the Yes/No question: '_____ it raining when you left the office?'",
       "options": [
-        "A) were waiting",
-        "B) was waiting",
-        "C) waited",
-        "D) am waiting"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 14,
-      "question": "Translate: 'कल शाम आप क्या कर रहे थे?'",
-      "questionHindi": "Translate: 'कल शाम आप क्या कर रहे थे?'",
-      "options": [
-        "A) What you were doing yesterday evening?",
-        "B) What was you doing yesterday evening?",
-        "C) What were you doing yesterday evening?",
-        "D) What did you doing yesterday evening?"
+        "A) Were",
+        "B) Did",
+        "C) Was",
+        "D) Is"
       ],
       "correctIndex": 2
     },
     {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
+      "id": 14,
+      "question": "Complete the short reply: 'Were they waiting at the gate?' -> 'Yes, they _____.'",
       "options": [
-        "A) The teacher explained when the student was laughing.",
-        "B) The teacher was explaining when the student laughed.",
-        "C) The teacher was explain when the student was laughing.",
-        "D) The teacher explain when the student laughed."
+        "A) was",
+        "B) did",
+        "C) are",
+        "D) were"
       ],
-      "correctIndex": 1
+      "correctIndex": 3
+    },
+    {
+      "id": 15,
+      "question": "Which phrase introduces a sudden interruption smoothly: 'We were talking outside; _____, we heard a loud sound.'?",
+      "options": [
+        "A) all of a sudden",
+        "B) every day",
+        "C) next month",
+        "D) since morning"
+      ],
+      "correctIndex": 0
     },
     {
       "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
+      "question": "Identify the past-continuous sentence that is grammatically INCORRECT:",
       "options": [
-        "A) were driving",
-        "B) was driving",
-        "C) is driving",
-        "D) drove"
+        "A) I was listening to music at 7 PM.",
+        "B) He was drive slowly in the fog.",
+        "C) We were watching the match together.",
+        "D) She was writing notes during class."
       ],
       "correctIndex": 1
     },
     {
       "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
+      "question": "Fill in the blank: 'The children were _____ quietly when the teacher walked in.'",
       "options": [
-        "A) was playing",
-        "B) were playing",
-        "C) played",
-        "D) are playing"
+        "A) draw",
+        "B) drew",
+        "C) drawing",
+        "D) draws"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 18,
+      "question": "Which word means 'happening without any warning or when nobody expected it'?",
+      "options": [
+        "A) Scheduled",
+        "B) Usual",
+        "C) Planned",
+        "D) Unexpected"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 19,
+      "question": "Complete the dialogue: 'What happened during your commute?' -> 'While I _____ waiting for an auto, I met my cousin.'",
+      "options": [
+        "A) was",
+        "B) were",
+        "C) am",
+        "D) did"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 20,
+      "question": "Choose the right verb form: 'What were your parents _____ when you reached home?'",
+      "options": [
+        "A) do",
+        "B) doing",
+        "C) did",
+        "D) does"
       ],
       "correctIndex": 1
     },
     {
-      "id": 18,
-      "question": "Translate: 'हम यात्रा के दौरान गाना सुन रहे थे।'",
-      "questionHindi": "Translate: 'हम यात्रा के दौरान गाना सुन रहे थे।'",
+      "id": 21,
+      "question": "Fix the tense error: 'While I studied, my sister was called me.'",
       "options": [
-        "A) We were listening to music during the journey.",
-        "B) We was listening to music during the journey.",
-        "C) We were listen to music during the journey.",
-        "D) We listened to music during the journey."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
-      "options": [
-        "A) were",
-        "B) did",
-        "C) was",
-        "D) is"
+        "A) While I was study, my sister called me.",
+        "B) While I studying, my sister called me.",
+        "C) While I was studying, my sister called me.",
+        "D) While I studied, my sister calling me."
       ],
       "correctIndex": 2
-    },
-    {
-      "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
-      "options": [
-        "A) was studying",
-        "B) studied",
-        "C) study",
-        "D) was study"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) My phone was ringing when I was sleeping.",
-        "B) My phone rang when I was sleeping.",
-        "C) My phone was ring when I was sleeping.",
-        "D) My phone were ringing when I was sleep."
-      ],
-      "correctIndex": 0
     },
     {
       "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
+      "question": "Fill in the blank: 'We got stuck in heavy _____ while driving to the airport.'",
       "options": [
-        "A) They was",
-        "B) playing",
-        "C) while",
-        "D) was raining"
+        "A) moment",
+        "B) noise",
+        "C) electricity",
+        "D) traffic"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 23,
+      "question": "Complete the negative question: 'Why _____ she answering her phone at 6 PM?'",
+      "options": [
+        "A) wasn't",
+        "B) weren't",
+        "C) didn't",
+        "D) isn't"
       ],
       "correctIndex": 0
     },
     {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) did",
-        "B) done",
-        "C) doing",
-        "D) do"
-      ],
-      "correctIndex": 2
-    },
-    {
       "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
+      "question": "Choose the right verb: 'The dog started barking when someone was _____ at the door.'",
       "options": [
-        "A) we was eating",
-        "B) we were eating",
-        "C) we were eat",
-        "D) we are eating"
+        "A) knock",
+        "B) knocking",
+        "C) knocked",
+        "D) knocks"
       ],
       "correctIndex": 1
     },
     {
       "id": 25,
-      "question": "Which sentence describes an ongoing past action interrupted by an event?",
-      "questionHindi": "कौन सा वाक्य एक जारी अतीत की क्रिया का वर्णन करता है जो एक घटना से बाधित हुई थी?",
+      "question": "Complete the sentence: 'At 4 PM yesterday, I was _____ an interview online.'",
       "options": [
-        "A) I went to the store.",
-        "B) I was reading when the bell rang.",
-        "C) I read a book yesterday.",
-        "D) I am reading right now."
+        "A) attend",
+        "B) attended",
+        "C) attending",
+        "D) attends"
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     {
       "id": 26,
-      "question": "Translate: 'वह खाना बना रही थी जब मेहमान आए।'",
-      "questionHindi": "Translate: 'वह खाना बना रही थी जब मेहमान आए।'",
+      "question": "Which phrase means 'at that exact point in time in the past'?",
       "options": [
-        "A) She was cooking when the guests arrived.",
-        "B) She cooked when the guests were arriving.",
-        "C) She were cooking when the guests arrived.",
-        "D) She was cook when the guests arrived."
+        "A) Soon",
+        "B) Next week",
+        "C) Every day",
+        "D) At that moment"
       ],
-      "correctIndex": 0
+      "correctIndex": 3
     },
     {
       "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
+      "question": "Complete the sentence: 'My brother dropped a plate while he _____ carrying it to the table.'",
       "options": [
-        "A) was speaking",
-        "B) were speaking",
-        "C) spoke",
-        "D) is speaking"
+        "A) was",
+        "B) were",
+        "C) is",
+        "D) did"
       ],
       "correctIndex": 0
     },
     {
       "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
+      "question": "Which word means 'an event or person that stops an ongoing activity temporarily'?",
       "options": [
-        "A) What you were doing when you heard?",
-        "B) What was you doing when you heard?",
-        "C) What were you doing when you heard?",
-        "D) What did you doing when you heard?"
+        "A) Routine",
+        "B) Interruption",
+        "C) Continuation",
+        "D) Decision"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 29,
+      "question": "Fix the error: 'They were watch a cricket match when the electricity went off.'",
+      "options": [
+        "A) They was watching a cricket match.",
+        "B) They were watched a cricket match.",
+        "C) They were watching a cricket match when the electricity went off.",
+        "D) They are watching a cricket match yesterday."
       ],
       "correctIndex": 2
     },
     {
-      "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
-      "options": [
-        "A) was walking",
-        "B) were walking",
-        "C) walked",
-        "D) walk"
-      ],
-      "correctIndex": 0
-    },
-    {
       "id": 30,
-      "question": "Translate: 'वे कल शाम क्रिकेट खेल रहे थे।'",
-      "questionHindi": "Translate: 'वे कल शाम क्रिकेट खेल रहे थे।'",
+      "question": "Choose the grammatically correct Past Continuous negative answer: 'Was he sleeping at 10 AM?' -> 'No, he _____.'",
       "options": [
-        "A) They were playing cricket yesterday evening.",
-        "B) They was playing cricket yesterday evening.",
-        "C) They played cricket yesterday evening.",
-        "D) They were play cricket yesterday evening."
+        "A) didn't",
+        "B) weren't",
+        "C) isn't",
+        "D) wasn't"
       ],
-      "correctIndex": 0
+      "correctIndex": 3
     }
   ],
   "18": [
     {
       "id": 1,
-      "question": "Choose the correct translation: 'मैंने कभी हवाई जहाज़ से यात्रा नहीं की है।' (I have never...)",
-      "questionHindi": "अनुवाद करें: 'मैंने कभी हवाई जहाज़ से यात्रा नहीं की है।' (I have never traveled by plane)",
+      "question": "Complete the life experience sentence: 'I have _____ visited Mount Abu.'",
       "options": [
-        "A) I completed my graduation recently.",
-        "B) I have completing my graduation.",
-        "C) I am recently completed my graduation.",
-        "D) I have recently completed my graduation."
+        "A) never",
+        "B) ever",
+        "C) yesterday",
+        "D) ago"
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     },
     {
       "id": 2,
-      "question": "Complete the question about life experience: 'Have you ever visited a foreign country?'",
-      "questionHindi": "जीवन के अनुभव (life experience) के बारे में प्रश्न पूरा करें: 'क्या आप कभी विदेश गए हैं?'",
+      "question": "Complete the question: 'Have you _____ given a speech in front of a large crowd?'",
       "options": [
-        "A) I win three awards so far.",
-        "B) I had won three awards so far.",
-        "C) I am winning three awards so far.",
-        "D) I have won three awards so far."
+        "A) never",
+        "B) ever",
+        "C) yet",
+        "D) yesterday"
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 3,
-      "question": "Which sentence uses the present perfect tense to express an achievement so far?",
-      "questionHindi": "अब तक की उपलब्धि (achievement so far) व्यक्त करने के लिए प्रेजेंट परफेक्ट काल का सही वाक्य कौन सा है?",
-      "options": [
-        "A) Did you ever work in a big company?",
-        "B) Have you worked ever in a big company?",
-        "C) Are you ever worked in a big company?",
-        "D) Have you ever worked in a big company?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 4,
-      "question": "Translate: 'मैंने अपने जीवन में अब तक बहुत कुछ सीखा है।' (I have learned so far)",
-      "questionHindi": "अनुवाद करें: 'मैंने अपने जीवन में अब तक बहुत कुछ सीखा है।' (learned so far)",
-      "options": [
-        "A) has",
-        "B) am",
-        "C) do",
-        "D) have"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 5,
-      "question": "Which question asks about someone's career experience using 'Have you ever'?",
-      "questionHindi": "करियर के अनुभव (career experience) के बारे में 'Have you ever' का प्रयोग कर पूछा जाने वाला प्रश्न कौन सा है?",
-      "options": [
-        "A) Small daily task",
-        "B) A heavy stone",
-        "C) A college degree",
-        "D) A significant stage or event in life"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 6,
-      "question": "Translate: 'मैंने पिछले पांच वर्षों में बहुत कुछ सीखा है।'",
-      "questionHindi": "मैंने पिछले पांच वर्षों में बहुत कुछ सीखा है।",
-      "options": [
-        "A) I learned a lot in the last five years.",
-        "B) I am learning a lot in the last five years.",
-        "C) I have been learning a lot since five years.",
-        "D) I have learned a lot in the last five years."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 7,
-      "question": "Which sentence indicates a completed action with present relevance?",
-      "questionHindi": "कौन सा वाक्य वर्तमान प्रासंगिकता के साथ पूर्ण कार्य को दर्शाता है?",
-      "options": [
-        "A) She already finished her project.",
-        "B) She finishes her project already.",
-        "C) She has already finished her project.",
-        "D) She is already finishing her project."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 8,
-      "question": "Translate: 'क्या आपने हाल ही में कोई नया कौशल सीखा है?'",
-      "questionHindi": "क्या आपने हाल ही में कोई नया कौशल सीखा है?",
-      "options": [
-        "A) Did you recently learn any new skill?",
-        "B) Have you learn any new skill recently?",
-        "C) Have you recently learned any new skill?",
-        "D) Do you recently learn any new skill?"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
-      "options": [
-        "A) Life road",
-        "B) Life path",
-        "C) Life journey",
-        "D) Life walk"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 10,
-      "question": "Fill in the blank: 'She ______ already received her certification for the course.'",
-      "questionHindi": "रिक्त स्थान भरें: 'She ______ already received her certification for the course.'",
+      "question": "Fill in the blank: 'She _____ completed her postgraduate diploma in marketing.'",
       "options": [
         "A) have",
-        "B) is",
-        "C) has",
-        "D) did"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
-      "options": [
-        "A) I did not achieve my goal so far.",
-        "B) I am not achieving my goal so far.",
-        "C) I have not achieved my goal so far.",
-        "D) I have not achieve my goal so far."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) have",
-        "B) had",
+        "B) having",
         "C) has",
         "D) is"
       ],
       "correctIndex": 2
     },
     {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
+      "id": 4,
+      "question": "Correct the mistake: 'I have saw that movie twice.'",
       "options": [
-        "A) Did you ever go abroad?",
-        "B) Are you ever going abroad?",
-        "C) Have you ever gone abroad?",
-        "D) Do you ever go abroad?"
+        "A) I have see that movie twice.",
+        "B) I has seen that movie twice.",
+        "C) I am seen that movie twice.",
+        "D) I have seen that movie twice."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 5,
+      "question": "Correct the mistake: 'He have won several debate competitions.'",
+      "options": [
+        "A) He has won several debate competitions.",
+        "B) He has win several debate competitions.",
+        "C) He have win several debate competitions.",
+        "D) He is won several debate competitions."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 6,
+      "question": "Which sentence uses the Present Perfect Tense accurately?",
+      "options": [
+        "A) We have went to Goa.",
+        "B) We have travelled to three states this year.",
+        "C) We has travelled to three states.",
+        "D) We have travel to three states."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 7,
+      "question": "What is the past participle (V3) form of 'write'?",
+      "options": [
+        "A) wrote",
+        "B) writing",
+        "C) written",
+        "D) writes"
       ],
       "correctIndex": 2
     },
     {
-      "id": 14,
-      "question": "Choose the correct sentence regarding a recent achievement.",
-      "questionHindi": "हालिया उपलब्धि के संबंध में सही वाक्य चुनें।",
+      "id": 8,
+      "question": "What is the past participle (V3) form of 'speak'?",
       "options": [
-        "A) I have promoted recently.",
-        "B) I have been promoted recently.",
-        "C) I promoted recently.",
-        "D) I am promoted recently."
+        "A) spoke",
+        "B) speaking",
+        "C) speaked",
+        "D) spoken"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 9,
+      "question": "Fix the time-word clash: 'I have finished my graduation in 2021.'",
+      "options": [
+        "A) I finished my graduation in 2021.",
+        "B) I has finished my graduation in 2021.",
+        "C) I have finish my graduation in 2021.",
+        "D) I finishing my graduation in 2021."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 10,
+      "question": "Complete the milestone statement: 'My confidence _____ grown tremendously since I started practising.'",
+      "options": [
+        "A) have",
+        "B) has",
+        "C) are",
+        "D) were"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 11,
+      "question": "Complete the career summary: 'So far, I have _____ two professional certificates.'",
+      "options": [
+        "A) earn",
+        "B) earning",
+        "C) earned",
+        "D) earns"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 12,
+      "question": "Which word means 'knowledge or skill gained by actually doing a job or activity'?",
+      "options": [
+        "A) Mistake",
+        "B) Delay",
+        "C) Excuse",
+        "D) Experience"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 13,
+      "question": "Complete the sentence: 'They _____ never attended an international webinar before.'",
+      "options": [
+        "A) have",
+        "B) has",
+        "C) are",
+        "D) do"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 14,
+      "question": "Choose the short reply to 'Have you ever worked in customer support?'",
+      "options": [
+        "A) Yes, I did worked.",
+        "B) Yes, I have.",
+        "C) Yes, I am.",
+        "D) Yes, I do."
       ],
       "correctIndex": 1
     },
     {
       "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
+      "question": "Which word means 'moving up to a more senior job position'?",
       "options": [
-        "A) He has taken many important decisions in his career.",
-        "B) He took many important decisions in his career.",
-        "C) He have taken many important decisions in his career.",
-        "D) He is taking many important decisions in his career."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) has",
-        "B) are",
-        "C) have",
-        "D) did"
+        "A) Graduation",
+        "B) Vacation",
+        "C) Promotion",
+        "D) Silence"
       ],
       "correctIndex": 2
     },
     {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
+      "id": 16,
+      "question": "Fix the error: 'She has wrote a very clear report.'",
       "options": [
-        "A) I dedicated my whole life to education.",
-        "B) I have dedicated my whole life to education.",
-        "C) I have dedicating my whole life to education.",
-        "D) I am dedicating my whole life to education."
+        "A) She has write a clear report.",
+        "B) She have written a clear report.",
+        "C) She is written a clear report.",
+        "D) She has written a very clear report."
       ],
-      "correctIndex": 1
+      "correctIndex": 3
+    },
+    {
+      "id": 17,
+      "question": "Complete the sentence: 'I've always _____ to improve my public speaking skills.'",
+      "options": [
+        "A) wanted",
+        "B) want",
+        "C) wanting",
+        "D) wants"
+      ],
+      "correctIndex": 0
     },
     {
       "id": 18,
-      "question": "Identify the correct grammar: 'I have ______ my work.'",
-      "questionHindi": "सही व्याकरण पहचानें: 'I have ______ my work.'",
+      "question": "Fill in the blank: 'Learning communication skills has _____ my career outlook.'",
       "options": [
-        "A) finish",
-        "B) finished",
-        "C) finishing",
-        "D) finishes"
+        "A) change",
+        "B) changed",
+        "C) changing",
+        "D) changes"
       ],
       "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
+      "question": "Identify the sentence that contains a grammatical error:",
       "options": [
-        "A) Have you submitted your report yet?",
-        "B) Did you submit your report yet?",
-        "C) Are you submitting your report yet?",
-        "D) Have you submit your report yet?"
+        "A) He has learned five new skills.",
+        "B) Have you ever met a famous author?",
+        "C) I have visited Jaipur last winter.",
+        "D) She has never flown on an airplane."
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
+      "question": "Complete the negative Present Perfect sentence: 'He _____ decided which city to move to.'",
       "options": [
-        "A) I have completed two projects so far.",
-        "B) I completed so far two projects.",
-        "C) So far I have complete two projects.",
-        "D) I have so far complete two projects."
+        "A) haven't",
+        "B) didn't",
+        "C) doesn't",
+        "D) hasn't"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 21,
+      "question": "Which word means 'the ability to guide and motivate a group of people'?",
+      "options": [
+        "A) Leadership",
+        "B) Hesitation",
+        "C) Luggage",
+        "D) Complaint"
       ],
       "correctIndex": 0
     },
     {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) He shifted to Mumbai recently.",
-        "B) He has shifted to Mumbai recently.",
-        "C) He is shifted to Mumbai recently.",
-        "D) He have shifted to Mumbai recently."
-      ],
-      "correctIndex": 1
-    },
-    {
       "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
+      "question": "Complete the question: 'What is the biggest goal you have _____ in your life?'",
       "options": [
-        "A) has",
-        "B) have",
-        "C) had",
-        "D) are"
+        "A) achieve",
+        "B) achieved",
+        "C) achieving",
+        "D) achieves"
       ],
       "correctIndex": 1
     },
     {
       "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
+      "question": "Choose the right verb form: 'We have _____ many helpful colleagues over the years.'",
       "options": [
-        "A) My perspective has changed.",
-        "B) My perspective changed.",
-        "C) My perspective is change.",
-        "D) My perspective have changed."
+        "A) meet",
+        "B) meeting",
+        "C) met",
+        "D) meets"
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
+      "question": "Complete the sentence: 'Have your parents _____ travelled outside India?'",
       "options": [
-        "A) I have ever traveled to Delhi.",
-        "B) I have never traveled to Delhi.",
-        "C) I never have traveled to Delhi.",
-        "D) I am never traveled to Delhi."
+        "A) never",
+        "B) yet",
+        "C) still",
+        "D) ever"
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
       "id": 25,
-      "question": "Translate: 'क्या आपने कभी किसी बड़ी उपलब्धि का अनुभव किया है?'",
-      "questionHindi": "क्या आपने कभी किसी बड़ी उपलब्धि का अनुभव किया है?",
+      "question": "What is the past participle (V3) form of 'give'?",
       "options": [
-        "A) Have you ever experienced a major achievement?",
-        "B) Did you ever experience a major achievement?",
-        "C) Have you experience a major achievement?",
-        "D) Are you ever experience a major achievement?"
+        "A) given",
+        "B) gave",
+        "C) giving",
+        "D) gives"
       ],
       "correctIndex": 0
     },
     {
       "id": 26,
-      "question": "Fill in the blank: 'She ______ just finished her graduation.'",
-      "questionHindi": "रिक्त स्थान भरें: 'She ______ just finished her graduation.'",
+      "question": "Complete the reflection: 'I am still _____, and every day brings new progress.'",
       "options": [
-        "A) have",
-        "B) has",
-        "C) is",
-        "D) did"
+        "A) learned",
+        "B) learning",
+        "C) learns",
+        "D) learn"
       ],
       "correctIndex": 1
     },
     {
       "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
+      "question": "Fill in the blank: 'This course has _____ me a lot of confidence.'",
       "options": [
-        "A) He has obtained many certificates so far.",
-        "B) He obtained many certificates so far.",
-        "C) He have obtained many certificates so far.",
-        "D) He is obtaining many certificates so far."
+        "A) give",
+        "B) gave",
+        "C) given",
+        "D) giving"
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
+      "question": "How do you ask someone about their past experience using Present Perfect?",
       "options": [
-        "A) I already have finished the task.",
-        "B) I have already finished the task.",
-        "C) I have finished already the task.",
-        "D) Already I have finished the task."
+        "A) Have you ever works in sales?",
+        "B) Did you ever worked in sales?",
+        "C) Has you ever worked in sales?",
+        "D) Have you ever worked in sales?"
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
       "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
+      "question": "Complete the sentence: 'She has _____ started working at a multinational company.'",
       "options": [
-        "A) I have seen many ups and downs in my life.",
-        "B) I saw many ups and downs in my life.",
-        "C) I have see many ups and downs in my life.",
-        "D) I am seeing many ups and downs in my life."
+        "A) recently",
+        "B) yesterday",
+        "C) ago",
+        "D) tomorrow"
       ],
       "correctIndex": 0
     },
     {
       "id": 30,
-      "question": "Choose the best way to ask about career growth.",
-      "questionHindi": "करियर विकास के बारे में पूछने का सबसे अच्छा तरीका चुनें।",
+      "question": "Fix the mistake: 'They have went to attend a training workshop.'",
       "options": [
-        "A) How has your career grown so far?",
-        "B) How your career grow so far?",
-        "C) How is your career grown so far?",
-        "D) How have your career grown so far?"
+        "A) They has gone to attend a workshop.",
+        "B) They have gone to attend a training workshop.",
+        "C) They have going to attend a workshop.",
+        "D) They had went to attend a workshop."
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     }
   ],
   "19": [
     {
       "id": 1,
-      "question": "Choose the correct English translation: 'मैंने अभी-अभी अपनी रिपोर्ट जमा की है।'",
-      "questionHindi": "सही अंग्रेजी अनुवाद चुनें: 'मैंने अभी-अभी अपनी रिपोर्ट जमा की है।'",
-      "options": [
-        "A) I have just submitted my report.",
-        "B) I submit my report recently.",
-        "C) I already submitted my report.",
-        "D) I still have submitted my report."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 2,
-      "question": "Choose the correct English translation: 'क्या आपने अभी तक परियोजना पूरी नहीं की है?'",
-      "questionHindi": "सही अंग्रेजी अनुवाद चुनें: 'क्या आपने अभी तक परियोजना पूरी नहीं की है?'",
-      "options": [
-        "A) Have you finish the project yet?",
-        "B) Have you not finished the project yet?",
-        "C) Did you finished the project already?",
-        "D) Have you just not finish the project?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
-      "options": [
-        "A) अभी तक",
-        "B) हाल ही में",
-        "C) पहले ही",
-        "D) अभी-अभी"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 4,
-      "question": "Fill in the blank: 'She has ______ sent the email to the manager.' (वह पहले ही मैनेजर को ईमेल भेज चुकी है।)",
-      "questionHindi": "रिक्त स्थान भरें: 'She has ______ sent the email to the manager.' (वह पहले ही मैनेजर को ईमेल भेज चुकी है।)",
-      "options": [
-        "A) yet",
-        "B) still",
-        "C) ever",
-        "D) already"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
-      "options": [
-        "A) Have you read any interesting book recently?",
-        "B) Did you read any interesting book yet?",
-        "C) Are you reading any interesting book just?",
-        "D) Have you read any interesting book still?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 6,
-      "question": "Complete the sentence based on the Hindi prompt (मैंने इस सप्ताह का अपना काम पूरा कर लिया है): 'I ______ completed my work for this week.'",
-      "questionHindi": "हिंदी संकेत के आधार पर वाक्य पूरा करें: 'I ______ completed my work for this week.'",
-      "options": [
-        "A) was",
-        "B) have",
-        "C) has",
-        "D) did"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 7,
-      "question": "Which English phrase translates to 'अभी तक नहीं'?",
-      "questionHindi": "किस अंग्रेजी मुहावरे/शब्द का अर्थ 'अभी तक नहीं' होता है?",
-      "options": [
-        "A) Just now",
-        "B) Already done",
-        "C) Not yet",
-        "D) Recently finished"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 8,
-      "question": "Choose the correct English translation: 'उसने अभी तक अपना असाइनमेंट शुरू नहीं किया है।'",
-      "questionHindi": "सही अंग्रेजी अनुवाद चुनें: 'उसने अभी तक अपना असाइनमेंट शुरू नहीं किया है।'",
-      "options": [
-        "A) He has already started his assignment.",
-        "B) He did not started his assignment yet.",
-        "C) He has just started his assignment.",
-        "D) He has not started his assignment yet."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
-      "options": [
-        "A) We have recently visited a new cafe in the city.",
-        "B) We visit a new cafe in the city yet.",
-        "C) We had just visit a new cafe in the city.",
-        "D) We are recently visiting a new cafe in the city."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 10,
-      "question": "Fill in the blank: 'What have you accomplished so far ______ week?' (आपने इस सप्ताह अब तक क्या हासिल किया है?)",
-      "questionHindi": "रिक्त स्थान भरें: 'What have you accomplished so far ______ week?'",
-      "options": [
-        "A) in",
-        "B) this",
-        "C) last",
-        "D) next"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
+      "question": "Complete the sentence for something that happened a moment ago: 'I have _____ submitted the application.'",
       "options": [
         "A) yet",
         "B) still",
         "C) just",
-        "D) ever"
+        "D) ago"
       ],
       "correctIndex": 2
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) Already",
-        "B) Yet",
-        "C) Still",
-        "D) Recently"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
-      "options": [
-        "A) Has the team received the new office update?",
-        "B) Is the team receive the new office update?",
-        "C) Did the team receiving the new office update?",
-        "D) Has the team receive the new office update yet?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 14,
-      "question": "Choose the correct sentence using Present Perfect tense:",
-      "questionHindi": "प्रेजेंट परफेक्ट टेंस का सही उपयोग करने वाला वाक्य चुनें:",
-      "options": [
-        "A) They have finish their homework just.",
-        "B) They have just finished their homework.",
-        "C) They are just finish their homework.",
-        "D) They finished already their homework."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) have",
-        "B) is",
-        "C) has",
-        "D) does"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) My mother cooks lunch recently.",
-        "B) My mother has cooked lunch yet.",
-        "C) My mother is cooking lunch already.",
-        "D) My mother has just cooked lunch."
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
-      "options": [
-        "A) How many chapters have you revised so far?",
-        "B) How many chapters do you revised so far?",
-        "C) How many chapters are you revise yet?",
-        "D) How many chapters have you revise recently?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 18,
-      "question": "Fill in the blank: 'We have ______ achieved our sales target for this month.' (हमने इस महीने के लिए अपना बिक्री लक्ष्य पहले ही हासिल कर लिया है।)",
-      "questionHindi": "रिक्त स्थान भरें: 'We have ______ achieved our sales target for this month.'",
-      "options": [
-        "A) yet",
-        "B) already",
-        "C) still",
-        "D) ever"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
-      "options": [
-        "A) He looks for his file and did not find it.",
-        "B) He is finding his file and has found it already.",
-        "C) He is still looking for his file and has not found it yet.",
-        "D) He has looked for his file and just found it."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
-      "options": [
-        "A) yet",
-        "B) still",
-        "C) just now",
-        "D) already"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) I have recently made good progress in my studies.",
-        "B) I am recently making good progress in my studies.",
-        "C) I make good progress in my studies yet.",
-        "D) I have make good progress in my studies already."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
-      "options": [
-        "A) I didn't received any message yet.",
-        "B) I have not received any message yet.",
-        "C) I am not receiving any message already.",
-        "D) I has not received any message recently."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) Is the boss approve the new project?",
-        "B) Did the boss approved the new project yet?",
-        "C) Has the boss approved the new project?",
-        "D) Has the boss approving the new project?"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
-      "options": [
-        "A) still",
-        "B) already",
-        "C) yet",
-        "D) recently"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 25,
-      "question": "Choose the correct English translation: 'मेरे भाई ने अभी-अभी अपनी परीक्षा समाप्त की है।'",
-      "questionHindi": "सही अंग्रेजी अनुवाद चुनें: 'मेरे भाई ने अभी-अभी अपनी परीक्षा समाप्त की है।'",
-      "options": [
-        "A) My brother has just finished his exam.",
-        "B) My brother finished his exam yet.",
-        "C) My brother has already finish his exam.",
-        "D) My brother is just finishing his exam."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 26,
-      "question": "What is the correct English equivalent for 'अभी भी' in negative or ongoing context?",
-      "questionHindi": "नकारात्मक या जारी संदर्भ में 'अभी भी' का सही अंग्रेजी विकल्प क्या है?",
-      "options": [
-        "A) Just",
-        "B) Still",
-        "C) Recently",
-        "D) Already"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
-      "options": [
-        "A) has",
-        "B) are",
-        "C) have",
-        "D) did"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
-      "options": [
-        "A) Do you visit any new place this week?",
-        "B) Are you visiting any new place this week?",
-        "C) Did you visited any new place this week?",
-        "D) Have you visited any new place this week?"
-      ],
-      "correctIndex": 3
-    },
-    {
-      "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
-      "options": [
-        "A) My family has already planned our weekend trip.",
-        "B) My family have plan our weekend trip recently.",
-        "C) My family is already planned our weekend trip.",
-        "D) My family has plan our weekend trip yet."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 30,
-      "question": "Complete the sentence with the correct phrase: 'I feel good because I ______ all my today's tasks.' (मुझे अच्छा लग रहा है क्योंकि मैंने आज के अपने सभी कार्य पूरे कर लिए हैं।)",
-      "questionHindi": "सही वाक्यांश के साथ वाक्य पूरा करें: 'I feel good because I ______ all my today's tasks.'",
-      "options": [
-        "A) am completing",
-        "B) have completed",
-        "C) complete yet",
-        "D) was complete"
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "20": [
-    {
-      "id": 1,
-      "question": "Translate the following sentence into English: 'मैं अगले साल एक नई कार खरीदने जा रहा हूँ।'",
-      "questionHindi": "निम्नलिखित वाक्य का अंग्रेजी में अनुवाद करें: 'मैं अगले साल एक नई कार खरीदने जा रहा हूँ।'",
-      "options": [
-        "A) I bought a new car next year.",
-        "B) I will buying a new car next year.",
-        "C) I go to buy a new car next year.",
-        "D) I am going to buy a new car next year."
-      ],
-      "correctIndex": 3
     },
     {
       "id": 2,
-      "question": "Which sentence correctly uses the structure 'am/is/are going to + V1' to talk about future plans?",
-      "questionHindi": "भविष्य की योजनाओं के बारे में बात करने के लिए कौन सा वाक्य 'am/is/are going to + V1' संरचना का सही उपयोग करता है?",
+      "question": "Complete the negative update: 'We haven't received the confirmation email _____.'",
       "options": [
-        "A) She is going starting a business soon.",
-        "B) She going to start a business soon.",
-        "C) She is go to start a business soon.",
-        "D) She is going to start a business soon."
+        "A) already",
+        "B) just",
+        "C) recently",
+        "D) yet"
       ],
       "correctIndex": 3
     },
     {
       "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
+      "question": "Complete the positive early-completion sentence: 'He has _____ cleaned his room.'",
       "options": [
-        "A) She was going to start her own business.",
-        "B) She is start her own business.",
-        "C) She will going to start her own business.",
-        "D) She is going to start her own business."
+        "A) already",
+        "B) yet",
+        "C) still",
+        "D) never yesterday"
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     },
     {
       "id": 4,
-      "question": "Complete the sentence: 'What are your long-term career ______ for the next three to five years?' (दीर्घकालिक करियर की आकांक्षाएं)",
-      "questionHindi": "वाक्य को पूरा करें: 'What are your long-term career ______ for the next three to five years?' (दीर्घकालिक करियर की आकांक्षाएं)",
+      "question": "Complete the question: 'Have you spoken to the client _____?'",
       "options": [
-        "A) hobbies",
-        "B) past events",
-        "C) memories",
-        "D) aspirations"
+        "A) already yesterday",
+        "B) yet",
+        "C) just tomorrow",
+        "D) still"
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
+      "question": "Complete the ongoing-delay sentence: 'She _____ hasn't replied to my message.'",
       "options": [
-        "A) Past memories",
-        "B) Current activities",
-        "C) Daily routines",
-        "D) Future plans"
+        "A) already",
+        "B) yet",
+        "C) still",
+        "D) just"
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 6,
-      "question": "Translate: 'वे इस गर्मी में विदेश यात्रा करने जा रहे हैं।'",
-      "questionHindi": "अनुवाद करें: 'वे इस गर्मी में विदेश यात्रा करने जा रहे हैं।'",
+      "question": "Fix the mistake: 'I have just ate lunch.'",
       "options": [
-        "A) They are traveling abroad last summer.",
-        "B) They go to travel abroad this summer.",
-        "C) They were going to travel abroad this summer.",
-        "D) They are going to travel abroad this summer."
+        "A) I have just eat lunch.",
+        "B) I has just eaten lunch.",
+        "C) I am just eaten lunch.",
+        "D) I have just eaten lunch."
       ],
       "correctIndex": 3
     },
     {
       "id": 7,
-      "question": "Fill in the blank with the correct form: 'I ______ to improve my spoken English after this course.' (मैं सुधार करने जा रहा हूँ)",
-      "questionHindi": "सही रूप से रिक्त स्थान भरें: 'I ______ to improve my spoken English after this course.' (मैं सुधार करने जा रहा हूँ)",
+      "question": "Fix the mistake: 'Has she finish the assignment yet?'",
       "options": [
-        "A) going",
-        "B) will going",
-        "C) am going",
-        "D) is going"
+        "A) Has she finished the assignment yet?",
+        "B) Have she finished the assignment yet?",
+        "C) Did she finished the assignment yet?",
+        "D) Has she finishing the assignment yet?"
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 8,
-      "question": "What is the English meaning of 'लक्ष्य'? (e.g., career ______)",
-      "questionHindi": "'लक्ष्य' का अंग्रेजी अर्थ क्या है? (जैसे, करियर ______)",
+      "question": "Complete the sentence: 'The team has _____ updated the website design this week.'",
       "options": [
-        "A) Past",
-        "B) Failures",
-        "C) Goals",
-        "D) Doubts"
+        "A) yet",
+        "B) recently",
+        "C) still",
+        "D) yesterday"
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
+      "question": "What is the past participle (V3) form of 'send'?",
       "options": [
-        "A) How did you plan to use your English once you complete this course?",
-        "B) How are you use your English once you complete this course?",
-        "C) How do you plan to continue using your English once you complete this course?",
-        "D) How do you using your English once you complete this course?"
+        "A) sended",
+        "B) sending",
+        "C) sent",
+        "D) sends"
       ],
       "correctIndex": 2
     },
     {
       "id": 10,
-      "question": "Choose the correct sentence in English: 'हम अगले महीने एक नया घर शिफ्ट करने जा रहे हैं।'",
-      "questionHindi": "अंग्रेजी में सही वाक्य चुनें: 'हम अगले महीने एक नया घर शिफ्ट करने जा रहे हैं।'",
+      "question": "What is the past participle (V3) form of 'receive'?",
       "options": [
-        "A) We were going to shift to a new house next month.",
-        "B) We are going shifting to a new house next month.",
-        "C) We are going to shift to a new house next month.",
-        "D) We going to shift to a new house next month."
+        "A) receive",
+        "B) receiving",
+        "C) receives",
+        "D) received"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
+      "question": "Choose the grammatically correct Present Perfect update:",
       "options": [
-        "A) did",
-        "B) were",
-        "C) would",
-        "D) are"
+        "A) They have already booked the train tickets.",
+        "B) They have already book the train tickets.",
+        "C) They has already booked the train tickets.",
+        "D) They have already booked yesterday."
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
+      "question": "Complete the work reply: 'Did you check the invoice?' -> 'Yes, I've _____ checked it!'",
       "options": [
-        "A) मैं प्रतियोगी परीक्षाओं की तैयारी कर रहा था।",
-        "B) मैं प्रतियोगी परीक्षाओं की तैयारी करने जा रहा हूँ।",
-        "C) मैंने प्रतियोगी परीक्षाओं की तैयारी कर ली है।",
-        "D) मैं प्रतियोगी परीक्षाओं की तैयारी नहीं करूँगा।"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
-      "options": [
-        "A) pursued",
-        "B) pursuing",
-        "C) pursue",
-        "D) pursues"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 14,
-      "question": "Translate: 'वह डॉक्टर बनने जा रहा है।'",
-      "questionHindi": "अनुवाद करें: 'वह डॉक्टर बनने जा रहा है।'",
-      "options": [
-        "A) He is going to become a doctor.",
-        "B) He is become a doctor.",
-        "C) He going to become a doctor.",
-        "D) He will becoming a doctor."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) Intention",
-        "B) Hesitation",
-        "C) Attitude",
-        "D) History"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) yesterday",
-        "B) someday",
-        "C) last week",
+        "A) yet",
+        "B) already",
+        "C) still",
         "D) ago"
       ],
       "correctIndex": 1
     },
     {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
+      "id": 13,
+      "question": "Complete the polite status update: 'I'm sorry, the parcel hasn't arrived _____.'",
       "options": [
-        "A) My parents is going to visit us next week.",
-        "B) My parents are going to visit us next week.",
-        "C) My parents am going to visit us next week.",
-        "D) My parents going to visit us next week."
+        "A) just",
+        "B) already",
+        "C) yet",
+        "D) recently"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 14,
+      "question": "Fix the time-word mistake: 'We have completed the project yesterday.'",
+      "options": [
+        "A) We have complete the project yesterday.",
+        "B) We has completed the project yesterday.",
+        "C) We are completed the project yesterday.",
+        "D) We completed the project yesterday."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 15,
+      "question": "Complete the sentence: 'My brother has just _____ from Pune.'",
+      "options": [
+        "A) returned",
+        "B) return",
+        "C) returning",
+        "D) returns"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 16,
+      "question": "Choose the correct short negative reply to 'Has the manager signed the letter yet?'",
+      "options": [
+        "A) No, he didn't.",
+        "B) No, he hasn't.",
+        "C) No, he isn't.",
+        "D) No, he doesn't."
       ],
       "correctIndex": 1
+    },
+    {
+      "id": 17,
+      "question": "Fill in the blank: 'Have they _____ the hotel room for Friday?'",
+      "options": [
+        "A) confirm",
+        "B) confirming",
+        "C) confirmed",
+        "D) confirms"
+      ],
+      "correctIndex": 2
     },
     {
       "id": 18,
-      "question": "Translate: 'आप भविष्य में कहाँ रहने जा रहे हैं?'",
-      "questionHindi": "अनुवाद करें: 'आप भविष्य में कहाँ रहने जा रहे हैं?'",
+      "question": "Identify the 'already / yet / just' sentence that is grammatically INCORRECT:",
       "options": [
-        "A) Where were you going to live in the future?",
-        "B) Where are you going to live in the future?",
-        "C) Where you are going to live in the future?",
-        "D) Where do you going to live in the future?"
+        "A) She has just left the office.",
+        "B) I still haven't heard back from him.",
+        "C) Have you updated your resume yet?",
+        "D) He have already sent the file."
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
       "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
+      "question": "Complete the sentence: 'I _____ haven't found my house keys.'",
       "options": [
-        "A) attract",
-        "B) attracted",
-        "C) attracting",
-        "D) attracts"
+        "A) still",
+        "B) yet",
+        "C) just",
+        "D) already"
       ],
       "correctIndex": 0
     },
     {
       "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
+      "question": "Fill in the blank: 'Has Rahul _____ you the meeting link yet?'",
       "options": [
-        "A) Public duties",
-        "B) Company rules",
-        "C) Personal goals",
-        "D) Family history"
+        "A) send",
+        "B) sent",
+        "C) sending",
+        "D) sends"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 21,
+      "question": "What does 'just now' indicate when reporting an activity?",
+      "options": [
+        "A) Next month",
+        "B) Next year",
+        "C) A very short time ago",
+        "D) Every Sunday"
       ],
       "correctIndex": 2
     },
     {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
+      "id": 22,
+      "question": "Complete the sentence: 'We have _____ started a new speaking club.'",
       "options": [
-        "A) I am going to open my own company.",
-        "B) I was going to open my own company.",
-        "C) I am open my own company.",
-        "D) I going to open my own company."
+        "A) yet",
+        "B) still",
+        "C) ago",
+        "D) recently"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 23,
+      "question": "Choose the right verb form: 'The train has just _____ at Platform 4.'",
+      "options": [
+        "A) arrived",
+        "B) arrive",
+        "C) arriving",
+        "D) arrives"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 24,
+      "question": "Fix the error: 'She still haven't called me back.'",
+      "options": [
+        "A) She still haven't call me back.",
+        "B) She still hasn't called me back.",
+        "C) She yet hasn't called me back.",
+        "D) She still didn't called me back."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 25,
+      "question": "Complete the status message: 'Great news—the client has _____ approved our design!'",
+      "options": [
+        "A) yet",
+        "B) still",
+        "C) already",
+        "D) ago"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 26,
+      "question": "Which verb means 'to hand in a completed form, report, or assignment officially'?",
+      "options": [
+        "A) Wait",
+        "B) Delay",
+        "C) Forget",
+        "D) Submit"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 27,
+      "question": "Complete the question: '_____ you completed your homework yet?'",
+      "options": [
+        "A) Have",
+        "B) Has",
+        "C) Did",
+        "D) Are"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 28,
+      "question": "Complete the negative sentence: 'I haven't _____ dinner yet because I worked late.'",
+      "options": [
+        "A) eat",
+        "B) eaten",
+        "C) ate",
+        "D) eating"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 29,
+      "question": "Which short phrase politely tells someone you finished a task completely?",
+      "options": [
+        "A) Not yet.",
+        "B) Still not.",
+        "C) Yes, that's done.",
+        "D) Maybe tomorrow."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 30,
+      "question": "Complete the sentence: 'He has already _____ his coffee, so let's leave.'",
+      "options": [
+        "A) finish",
+        "B) finishing",
+        "C) finishes",
+        "D) finished"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "20": [
+    {
+      "id": 1,
+      "question": "Complete the future plan: 'I _____ going to buy a new car next year.'",
+      "options": [
+        "A) am",
+        "B) is",
+        "C) are",
+        "D) be"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 2,
+      "question": "Which sentence uses 'am/is/are going to + V1' correctly?",
+      "options": [
+        "A) She are going to open a bakery.",
+        "B) She is going to open a bakery.",
+        "C) She going to open a bakery.",
+        "D) She is going to opens a bakery."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 3,
+      "question": "Fill in the blank: 'They _____ going to move to Bengaluru next month.'",
+      "options": [
+        "A) is",
+        "B) am",
+        "C) are",
+        "D) be"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 4,
+      "question": "Correct the mistake: 'He going to start a clothing shop.'",
+      "options": [
+        "A) He are going to start a shop.",
+        "B) He am going to start a shop.",
+        "C) He going to starts a shop.",
+        "D) He is going to start a clothing shop."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 5,
+      "question": "Correct the mistake: 'I am going to learns Spanish soon.'",
+      "options": [
+        "A) I am going to learn Spanish soon.",
+        "B) I am going to learning Spanish soon.",
+        "C) I am going to learned Spanish soon.",
+        "D) I going to learn Spanish soon."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 6,
+      "question": "Choose the base verb after 'going to': 'We are going to _____ a new training course.'",
+      "options": [
+        "A) joined",
+        "B) join",
+        "C) joining",
+        "D) joins"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 7,
+      "question": "Complete the question: 'What _____ you going to do after finishing college?'",
+      "options": [
+        "A) is",
+        "B) do",
+        "C) are",
+        "D) will"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 8,
+      "question": "Complete the negative future plan: 'I'm _____ going to spend money carelessly this month.'",
+      "options": [
+        "A) no",
+        "B) don't",
+        "C) won't",
+        "D) not"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 9,
+      "question": "Fill in the blank: 'My sister is going to _____ for a management job in Mumbai.'",
+      "options": [
+        "A) apply",
+        "B) applied",
+        "C) applying",
+        "D) applies"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 10,
+      "question": "Which sentence expresses a personal goal clearly?",
+      "options": [
+        "A) My goal is build my business.",
+        "B) My plan is to launch an online store next year.",
+        "C) My plan are to launch a store.",
+        "D) Planning my store next year is."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 11,
+      "question": "Complete the sentence: 'Amit _____ going to visit his uncle this Sunday.'",
+      "options": [
+        "A) are",
+        "B) am",
+        "C) is",
+        "D) be"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 12,
+      "question": "Fix the error: 'We is going to renovate our house.'",
+      "options": [
+        "A) We am going to renovate our house.",
+        "B) We going to renovate our house.",
+        "C) We are going renovate our house.",
+        "D) We are going to renovate our house."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 13,
+      "question": "Complete the question: '_____ she going to attend the seminar tomorrow?'",
+      "options": [
+        "A) Is",
+        "B) Are",
+        "C) Does",
+        "D) Do"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 14,
+      "question": "Choose the right short reply to 'Are they going to travel by train?'",
+      "options": [
+        "A) Yes, they will be.",
+        "B) Yes, they are.",
+        "C) Yes, they do.",
+        "D) Yes, they going."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 15,
+      "question": "Which future time phrase refers to the upcoming 12-month cycle starting next year?",
+      "options": [
+        "A) Yesterday",
+        "B) Two weeks ago",
+        "C) Next year",
+        "D) Last evening"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 16,
+      "question": "Complete the sentence: 'I am going to _____ 20% of my salary every month.'",
+      "options": [
+        "A) saved",
+        "B) saving",
+        "C) saves",
+        "D) save"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 17,
+      "question": "Which verb means 'to succeed in reaching a target after hard work'?",
+      "options": [
+        "A) Achieve",
+        "B) Cancel",
+        "C) Hesitate",
+        "D) Forget"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 18,
+      "question": "Complete the sentence: 'She is planning _____ her computer skills this summer.'",
+      "options": [
+        "A) upgrade",
+        "B) to upgrade",
+        "C) upgrading",
+        "D) upgraded"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 19,
+      "question": "Identify the 'going to' future sentence that is grammatically INCORRECT:",
+      "options": [
+        "A) I'm going to wake up early tomorrow.",
+        "B) They are going to celebrate Diwali together.",
+        "C) She is going to cooks dinner tonight.",
+        "D) We are going to meet the director next week."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 20,
+      "question": "Complete the excited statement: 'We can't _____ to see the mountains on our holiday!'",
+      "options": [
+        "A) waiting",
+        "B) waited",
+        "C) waits",
+        "D) wait"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 21,
+      "question": "Fill in the blank: 'Where are you going to _____ during your trip to Shimla?'",
+      "options": [
+        "A) stay",
+        "B) stayed",
+        "C) staying",
+        "D) stays"
       ],
       "correctIndex": 0
     },
     {
       "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
+      "question": "Complete the sentence: 'He isn't _____ to quit his current job until he gets a new offer.'",
       "options": [
-        "A) for",
-        "B) at",
-        "C) by",
-        "D) from"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) is going",
-        "B) are going",
-        "C) am going",
-        "D) was going"
+        "A) go",
+        "B) going",
+        "C) goes",
+        "D) went"
       ],
       "correctIndex": 1
     },
     {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
+      "id": 23,
+      "question": "Which word means 'formal schooling, college study, and training'?",
       "options": [
-        "A) I am going to learn a new skill.",
-        "B) I am learn a new skill.",
-        "C) I was going to learn a new skill.",
-        "D) I will going to learn a new skill."
+        "A) Vacation",
+        "B) Traffic",
+        "C) Education",
+        "D) Receipt"
       ],
-      "correctIndex": 0
+      "correctIndex": 2
+    },
+    {
+      "id": 24,
+      "question": "Complete the sentence: 'In the _____, I hope to lead my own design studio.'",
+      "options": [
+        "A) yesterday",
+        "B) past",
+        "C) ago",
+        "D) future"
+      ],
+      "correctIndex": 3
     },
     {
       "id": 25,
-      "question": "What is the English word for 'सपना / आकांक्षा'?",
-      "questionHindi": "'सपना / आकांक्षा' के लिए अंग्रेजी शब्द क्या है?",
+      "question": "Choose the right verb: 'They are going to _____ a meeting with the marketing team soon.'",
       "options": [
-        "A) Dream",
-        "B) Fact",
-        "C) Reality",
-        "D) Truth"
+        "A) hold",
+        "B) held",
+        "C) holding",
+        "D) holds"
       ],
       "correctIndex": 0
     },
     {
       "id": 26,
-      "question": "Complete the sentence with correct verb form: 'She is going to ______ a new house near the beach.' (बनाना)",
-      "questionHindi": "सही क्रिया रूप के साथ वाक्य पूरा करें: 'She is going to ______ a new house near the beach.' (बनाना)",
+      "question": "Complete the question: 'When is your cousin going to _____?'",
       "options": [
-        "A) built",
-        "B) building",
-        "C) build",
-        "D) builds"
+        "A) arrived",
+        "B) arrive",
+        "C) arriving",
+        "D) arrives"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 27,
+      "question": "Which sentence shows an intention already decided before speaking?",
+      "options": [
+        "A) I studied English yesterday.",
+        "B) I was sleeping at 9 PM.",
+        "C) I'm going to join a fitness class next week.",
+        "D) Have you visited Goa?"
       ],
       "correctIndex": 2
     },
     {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
+      "id": 28,
+      "question": "Fill in the blank: 'My friend and I are _____ start a small podcast.'",
       "options": [
-        "A) We will go to have a meeting next week.",
-        "B) We are going to have a meeting next week.",
-        "C) We were going to have a meeting next week.",
-        "D) We going to have a meeting next week."
+        "A) go to",
+        "B) will to",
+        "C) went to",
+        "D) going to"
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
-      "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
+      "id": 29,
+      "question": "Fix the error: 'Are you go to invite your neighbours?'",
       "options": [
-        "A) Are you going to change your job?",
-        "B) Do you going to change your job?",
-        "C) Were you going to change your job?",
-        "D) Will you going to change your job?"
+        "A) Are you going to invite your neighbours?",
+        "B) Is you going to invite your neighbours?",
+        "C) Do you going to invite your neighbours?",
+        "D) You going to invite your neighbours?"
       ],
       "correctIndex": 0
     },
     {
-      "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
-      "options": [
-        "A) mistakes",
-        "B) dreams",
-        "C) duties",
-        "D) routine"
-      ],
-      "correctIndex": 1
-    },
-    {
       "id": 30,
-      "question": "Translate: 'वह अगले साल शादी करने जा रही है।'",
-      "questionHindi": "अनुवाद करें: 'वह अगले साल शादी करने जा रही है।'",
+      "question": "Complete the sentence: 'She is going to _____ hard so she clears the interview.'",
       "options": [
-        "A) She is get married next year.",
-        "B) She is going to get married next year.",
-        "C) She going to get married next year.",
-        "D) She will going to get married next year."
+        "A) practised",
+        "B) practise",
+        "C) practising",
+        "D) practises"
       ],
       "correctIndex": 1
     }
@@ -7249,361 +6649,331 @@ const HINDI_QUIZ_BANK = {
   "21": [
     {
       "id": 1,
-      "question": "Choose the correct English translation for: 'मैं तुम्हारी मदद करूँगा।'",
-      "questionHindi": "इस वाक्य का सही अंग्रेजी अनुवाद चुनें: 'मैं तुम्हारी मदद करूँगा।'",
+      "question": "Complete the promise to a friend: 'Don't worry, I _____ help you prepare for the exam.'",
       "options": [
-        "A) I will help you.",
-        "B) I helped you.",
-        "C) I am help you.",
-        "D) I would helped you."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 2,
-      "question": "What is the correct English translation for: 'मौसम कल साफ़ रहेगा।'?",
-      "questionHindi": "इस वाक्य का सही अंग्रेजी अनुवाद क्या है: 'मौसम कल साफ़ रहेगा।'?",
-      "options": [
-        "A) The weather is clear tomorrow.",
-        "B) The weather will be clear tomorrow.",
-        "C) The weather was clear tomorrow.",
-        "D) The weather will clearing tomorrow."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
-      "options": [
-        "A) He does not break his promise.",
-        "B) He did not break his promise.",
-        "C) He won't break his promise.",
-        "D) He will not breaking his promise."
+        "A) will to",
+        "B) am will",
+        "C) will",
+        "D) wills"
       ],
       "correctIndex": 2
     },
     {
-      "id": 4,
-      "question": "Select the correct sentence for making a promise about self-improvement:",
-      "questionHindi": "आत्म-सुधार के बारे में वादा करने के लिए सही वाक्य चुनें:",
+      "id": 2,
+      "question": "Complete the weather prediction: 'The sky is completely blue; tomorrow _____ be sunny and clear.'",
       "options": [
-        "A) I am read more books next month.",
-        "B) I will read every day to improve my skills.",
-        "C) I read every day to improve my skills.",
-        "D) I will reading every day for improve."
+        "A) will to",
+        "B) going",
+        "C) is will",
+        "D) will"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 3,
+      "question": "Choose the right verb after 'will': 'Artificial intelligence will _____ how many offices work.'",
+      "options": [
+        "A) change",
+        "B) changes",
+        "C) changing",
+        "D) changed"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 4,
+      "question": "Complete the negative prediction: 'It _____ rain tonight because there are no clouds.'",
+      "options": [
+        "A) willn't",
+        "B) won't",
+        "C) doesn't will",
+        "D) not will"
       ],
       "correctIndex": 1
     },
     {
       "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
+      "question": "Complete the question asking for a promise: '_____ you arrive on time tomorrow morning?'",
       "options": [
-        "A) I carry those heavy bags for you.",
-        "B) I am carrying those heavy bags for you.",
-        "C) I will carry those heavy bags for you.",
-        "D) I carried those heavy bags for you."
+        "A) Do",
+        "B) Are",
+        "C) Will",
+        "D) Have"
       ],
       "correctIndex": 2
     },
     {
       "id": 6,
-      "question": "Choose the correct English translation for: 'कृत्रिम बुद्धिमत्ता (AI) हमारे काम करने के तरीके को बदल देगी।'",
-      "questionHindi": "इस वाक्य का सही अंग्रेजी अनुवाद चुनें: 'कृत्रिम बुद्धिमत्ता (AI) हमारे काम करने के तरीके को बदल देगी।'",
+      "question": "Correct the mistake: 'He will calls you after lunch.'",
       "options": [
-        "A) Artificial intelligence changes how we work.",
-        "B) Artificial intelligence changed how we work.",
-        "C) Artificial intelligence will transforming how we work.",
-        "D) Artificial intelligence will transform the way we work."
+        "A) He will to call you after lunch.",
+        "B) He will calling you after lunch.",
+        "C) He is will call you after lunch.",
+        "D) He will call you after lunch."
       ],
       "correctIndex": 3
     },
     {
       "id": 7,
-      "question": "Complete the sentence with the correct grammar: 'I promise I _____ (not / reveal) your secret.'",
-      "questionHindi": "सही व्याकरण से वाक्य पूरा करें: 'I promise I _____ (not / reveal) your secret.'",
+      "question": "Correct the mistake: 'She will to succeed in her career.'",
       "options": [
-        "A) won't reveal",
-        "B) not reveal",
-        "C) don't reveal",
-        "D) didn't reveal"
+        "A) She will succeed in her career.",
+        "B) She will succeeds in her career.",
+        "C) She will succeeding in her career.",
+        "D) She is will succeed in her career."
       ],
       "correctIndex": 0
     },
     {
       "id": 8,
-      "question": "What is the correct English translation for: 'अगले दशक में तकनीक बहुत तेज़ी से बदलेगी।'",
-      "questionHindi": "इस वाक्य का सही अंग्रेजी अनुवाद क्या है: 'अगले दशक में तकनीक बहुत तेज़ी से बदलेगी।'?",
+      "question": "Fix the error: 'They will came to the function next Sunday.'",
       "options": [
-        "A) Technology changed very fast in the next decade.",
-        "B) Technology will change rapidly in the next decade.",
-        "C) Technology is change rapidly in the next decade.",
-        "D) Technology changes rapidly in the next decade."
+        "A) They will coming next Sunday.",
+        "B) They will come to the function next Sunday.",
+        "C) They will comes next Sunday.",
+        "D) They will to come next Sunday."
       ],
       "correctIndex": 1
     },
     {
       "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
+      "question": "Which sentence shows an instant offer made at the moment?",
       "options": [
-        "A) Future promises",
-        "B) Past decisions",
-        "C) Future predictions",
-        "D) Present commitments"
+        "A) Your bag looks heavy yesterday.",
+        "B) I carried your bag last week.",
+        "C) Your bag looks heavy—I'll carry it for you.",
+        "D) I will carrying your bag."
       ],
       "correctIndex": 2
     },
     {
       "id": 10,
-      "question": "Choose the correct English translation for: 'क्या तुम समय पर आओगे?'",
-      "questionHindi": "इस वाक्य का सही अंग्रेजी अनुवाद चुनें: 'क्या तुम समय पर आओगे?'",
+      "question": "Complete the instant decision: 'It's quite dark in this room. I _____ turn on the light.'",
       "options": [
-        "A) Do you come on time?",
-        "B) Are you come on time?",
-        "C) Did you come on time?",
-        "D) Will you come on time?"
+        "A) will to",
+        "B) am will",
+        "C) will turning",
+        "D) 'll"
       ],
       "correctIndex": 3
     },
     {
       "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
+      "question": "Complete the confident prediction: 'I'm sure our team _____ win the match.'",
       "options": [
-        "A) will always support",
-        "B) always supported",
-        "C) am always support",
-        "D) will always supporting"
+        "A) will",
+        "B) will to",
+        "C) is will",
+        "D) wills"
       ],
       "correctIndex": 0
     },
     {
       "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
+      "question": "Choose the short negative reply to 'Will you be late?'",
       "options": [
-        "A) Electric vehicles are more popular in the future.",
-        "B) Electric vehicles will become more popular in the future.",
-        "C) Electric vehicles became more popular in the future.",
-        "D) Electric vehicles will becoming more popular in the future."
+        "A) No, I don't.",
+        "B) No, I won't.",
+        "C) No, I amn't.",
+        "D) No, I willn't."
       ],
       "correctIndex": 1
     },
     {
       "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
+      "question": "Choose the short affirmative reply to 'Will Priya send the email soon?'",
       "options": [
-        "A) Don't worry, I drop you at the station.",
-        "B) Don't worry, I dropped you at the station.",
-        "C) Don't worry, I will drop you at the station.",
-        "D) Don't worry, I am drop you at the station."
+        "A) Yes, she does.",
+        "B) Yes, she is.",
+        "C) Yes, she will.",
+        "D) Yes, she sends."
       ],
       "correctIndex": 2
     },
     {
       "id": 14,
-      "question": "Identify the offer made in response to an instant need:",
-      "questionHindi": "तत्काल आवश्यकता के उत्तर में दिए गए प्रस्ताव (offer) को पहचानें:",
+      "question": "Which phrase warmly reassures an anxious teammate?",
       "options": [
-        "A) I am busy right now.",
-        "B) I cooked dinner yesterday.",
-        "C) I usually get up at 6 AM.",
-        "D) The phone is ringing. I will answer it!"
+        "A) You won't make it.",
+        "B) Stop worrying, go home.",
+        "C) Never try again.",
+        "D) Don't worry, everything will be fine."
       ],
       "correctIndex": 3
     },
     {
       "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
+      "question": "Complete the promise: 'I _____ always stand by my family.'",
       "options": [
-        "A) Commitment",
-        "B) Prediction",
-        "C) Decision",
-        "D) Transportation"
+        "A) will",
+        "B) am will",
+        "C) will to",
+        "D) willing"
       ],
       "correctIndex": 0
     },
     {
       "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
+      "question": "Which word means 'believing and relying on someone to keep their word'?",
       "options": [
-        "A) Scientists discover something new soon.",
-        "B) Scientists will make a new discovery soon.",
-        "C) Scientists made a new discovery soon.",
-        "D) Scientists are make a new discovery soon."
+        "A) Doubt",
+        "B) Trust",
+        "C) Delay",
+        "D) Fear"
       ],
       "correctIndex": 1
     },
     {
       "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
+      "question": "Complete the polite offer in the office: 'Leave those files with me; I'll _____ care of them.'",
       "options": [
-        "A) traveled",
-        "B) traveling",
-        "C) will travel",
-        "D) are travel"
+        "A) took",
+        "B) taking",
+        "C) take",
+        "D) takes"
       ],
       "correctIndex": 2
     },
     {
       "id": 18,
-      "question": "What is the English translation for: 'आज रात बारिश नहीं होगी।'",
-      "questionHindi": "इस वाक्य का सही अंग्रेजी अनुवाद क्या है: 'आज रात बारिश नहीं होगी।'?",
+      "question": "Identify the future 'will' sentence that is grammatically INCORRECT:",
       "options": [
-        "A) It is not raining tonight.",
-        "B) It doesn't rain tonight.",
-        "C) It didn't rain tonight.",
-        "D) It won't rain tonight."
+        "A) We will meet again soon.",
+        "B) I think technology will keep advancing.",
+        "C) She won't forget your birthday.",
+        "D) He will helping us tomorrow."
       ],
       "correctIndex": 3
     },
     {
       "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
+      "question": "Complete the prediction: 'In the next ten years, electric vehicles _____ become very common.'",
       "options": [
-        "A) will close",
-        "B) closed",
-        "C) am close",
-        "D) close"
+        "A) will",
+        "B) are will",
+        "C) will to",
+        "D) wills"
       ],
       "correctIndex": 0
     },
     {
       "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
+      "question": "Complete the instant decision at a restaurant: 'Everything looks great. I _____ have the vegetable pulao.'",
       "options": [
-        "A) I work hard to achieve my goals.",
-        "B) I will work hard to achieve my goals.",
-        "C) I worked hard to achieve my goals.",
-        "D) I am work hard to achieve my goals."
+        "A) am will",
+        "B) 'll",
+        "C) will to",
+        "D) having"
       ],
       "correctIndex": 1
     },
     {
       "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
+      "question": "Fill in the blank: 'I hope you _____ have a safe and pleasant journey.'",
       "options": [
-        "A) लंबा विचार",
-        "B) पुरानी यादें",
-        "C) तत्काल निर्णय",
-        "D) भविष्य का वादा"
+        "A) will to",
+        "B) wills",
+        "C) will",
+        "D) are will"
       ],
       "correctIndex": 2
     },
     {
       "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
+      "question": "Which verb means 'to wish for something positive to happen in the future'?",
       "options": [
-        "A) I ate lunch at 1 PM.",
-        "B) She will study medicine next year.",
-        "C) They are walking in the garden.",
-        "D) New technology will create many new jobs in the future."
+        "A) Cancel",
+        "B) Refuse",
+        "C) Doubt",
+        "D) Hope"
       ],
       "correctIndex": 3
     },
     {
       "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
+      "question": "Complete the promise: 'Trust me, I _____ let you down.'",
       "options": [
-        "A) won't forget",
-        "B) not will forget",
-        "C) will not forgetting",
-        "D) don't forget"
+        "A) won't",
+        "B) willn't",
+        "C) don't will",
+        "D) am not will"
       ],
       "correctIndex": 0
     },
     {
       "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
+      "question": "Choose the right verb: 'The train will _____ at Platform 2 in ten minutes.'",
       "options": [
-        "A) Autonomous cars made transportation safer.",
-        "B) Autonomous cars will make transportation safer.",
-        "C) Autonomous cars making transportation safer.",
-        "D) Autonomous cars are make transportation safer."
+        "A) arrived",
+        "B) arrive",
+        "C) arriving",
+        "D) arrives"
       ],
       "correctIndex": 1
     },
     {
       "id": 25,
-      "question": "What is the correct translation for: 'मैं आपको निराश नहीं करूँगा, यह मेरा वादा है।'",
-      "questionHindi": "सही अनुवाद क्या है: 'मैं आपको निराश नहीं करूँगा, यह मेरा वादा है।'?",
+      "question": "Which sentence asks politely for a prediction?",
       "options": [
-        "A) I do not let you down, that is my promise.",
-        "B) I am not letting you down, that is my promise.",
-        "C) I won't let you down, that is my promise.",
-        "D) I didn't let you down, that is my promise."
+        "A) What you think happen next year?",
+        "B) What do you think will happens next year?",
+        "C) What do you think will happen in the next five years?",
+        "D) What will happening next year?"
       ],
       "correctIndex": 2
     },
     {
       "id": 26,
-      "question": "Choose the correct verb form for making a future prediction: 'Do you think it _____ (be) hot tomorrow?'",
-      "questionHindi": "भविष्य की भविष्यवाणी करने के लिए सही क्रिया रूप चुनें: 'Do you think it _____ (be) hot tomorrow?'",
+      "question": "Complete the reassuring phrase: 'Keep practising every day and you'll _____ the improvement yourself!'",
       "options": [
-        "A) is",
-        "B) was",
-        "C) being",
-        "D) will be"
+        "A) saw",
+        "B) seen",
+        "C) seeing",
+        "D) see"
       ],
       "correctIndex": 3
     },
     {
       "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
+      "question": "Fix the error: 'My business will grows steadily this year.'",
       "options": [
-        "A) I will meet you tomorrow morning.",
-        "B) I met you tomorrow morning.",
-        "C) I am meet you tomorrow morning.",
-        "D) I meet you tomorrow morning."
+        "A) My business will grow steadily this year.",
+        "B) My business will growing steadily.",
+        "C) My business will to grow steadily.",
+        "D) My business is will grow steadily."
       ],
       "correctIndex": 0
     },
     {
       "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
+      "question": "Complete the offer when a phone rings: 'Stay seated, I'll _____ it.'",
       "options": [
-        "A) I ate unhealthy food yesterday.",
-        "B) I will exercise daily to stay healthy.",
-        "C) I am exercising right now.",
-        "D) I exercise every morning."
+        "A) answered",
+        "B) answer",
+        "C) answering",
+        "D) answers"
       ],
       "correctIndex": 1
     },
     {
       "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
+      "question": "Which word means 'the person or team that comes in first place'?",
       "options": [
-        "A) Do robots replace doctors in the future?",
-        "B) Are robots replace doctors in the future?",
-        "C) Will robots replace doctors in the future?",
-        "D) Did robots replace doctors in the future?"
+        "A) Waiter",
+        "B) Mistake",
+        "C) Winner",
+        "D) Strangers"
       ],
       "correctIndex": 2
     },
     {
       "id": 30,
-      "question": "Complete the sentence: 'Don't worry about the bill, I _____ (pay) for it.'",
-      "questionHindi": "वाक्य पूरा करें: 'Don't worry about the bill, I _____ (pay) for it.'",
+      "question": "Complete the encouraging statement: 'With steady effort, you will _____ your goal.'",
       "options": [
-        "A) paid",
-        "B) am paying",
-        "C) pay",
-        "D) will pay"
+        "A) achieved",
+        "B) achieving",
+        "C) achieves",
+        "D) achieve"
       ],
       "correctIndex": 3
     }
@@ -7611,3257 +6981,2987 @@ const HINDI_QUIZ_BANK = {
   "22": [
     {
       "id": 1,
-      "question": "What will you be doing this time tomorrow afternoon?",
-      "questionHindi": "कल दोपहर इस समय आप क्या कर रहे होंगे?",
+      "question": "Complete the Future Continuous sentence: 'This time next month, I _____ learning advanced English.'",
       "options": [
-        "A) What you will do?",
-        "B) What will you do?",
-        "C) What are you doing?",
-        "D) What will you be doing?"
+        "A) will be",
+        "B) will",
+        "C) am be",
+        "D) will being"
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     },
     {
       "id": 2,
-      "question": "Choose the correct translation: 'मैं अगले महीने इस समय अंग्रेजी सीख रहा होऊँगा।'",
-      "questionHindi": "मैं अगले महीने इस समय अंग्रेजी सीख रहा होऊँगा।",
+      "question": "Fill in the blank: 'At 3 PM tomorrow, our team will be _____ the annual budget.'",
       "options": [
-        "A) I will learn English next month.",
-        "B) I am learning English next month.",
-        "C) I will have learned English next month.",
-        "D) I will be learning English this time next month."
+        "A) discuss",
+        "B) discussing",
+        "C) discussed",
+        "D) discusses"
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
+      "question": "Choose the grammatically correct Future Continuous sentence:",
       "options": [
-        "A) Where will you live and work?",
-        "B) Where are you living and working?",
-        "C) Where have you lived and worked?",
-        "D) Where will you be living and working?"
+        "A) Tomorrow morning at 9, she will driving to Pune.",
+        "B) Tomorrow morning at 9, she will be drive to Pune.",
+        "C) Tomorrow morning at 9, she will be driving to Pune.",
+        "D) Tomorrow morning at 9, she will be drove to Pune."
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 4,
-      "question": "Complete the sentence: 'This time tomorrow, my father __________ in a meeting.'",
-      "questionHindi": "कल इस समय, मेरे पिताजी एक मीटिंग में _________ होंगे।",
+      "question": "Complete the negative Future Continuous sentence: 'We _____ working from the office tomorrow because it's a holiday.'",
       "options": [
-        "A) will sit",
-        "B) is sitting",
-        "C) will have sat",
-        "D) will be sitting"
+        "A) won't",
+        "B) not will be",
+        "C) will be no",
+        "D) won't be"
       ],
       "correctIndex": 3
     },
     {
       "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
+      "question": "Correct the mistake: 'He will working on his presentation tonight.'",
       "options": [
-        "A) I will study tomorrow.",
-        "B) I study tomorrow.",
-        "C) I have been studying tomorrow.",
-        "D) I will be studying tomorrow morning."
+        "A) He will be working on his presentation tonight.",
+        "B) He will be work on his presentation tonight.",
+        "C) He is will working on his presentation.",
+        "D) He will worked on his presentation."
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     },
     {
       "id": 6,
-      "question": "Translate: 'मेरे दोस्त कल शाम फुटबॉल खेल रहे होंगे।'",
-      "questionHindi": "मेरे दोस्त कल शाम फुटबॉल खेल रहे होंगे।",
+      "question": "Correct the mistake: 'They will be wait for us at the airport.'",
       "options": [
-        "A) My friends will play football tomorrow evening.",
-        "B) My friends are playing football tomorrow evening.",
-        "C) My friends have been playing football tomorrow evening.",
-        "D) My friends will be playing football tomorrow evening."
+        "A) They will waiting for us at the airport.",
+        "B) They will be waiting for us at the airport.",
+        "C) They will be waited for us.",
+        "D) They are will be waiting for us."
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 7,
-      "question": "What is the correct form for 'will be + verb-ing'?",
-      "questionHindi": "'will be + verb-ing' के लिए सही रूप क्या है?",
+      "question": "Complete the Yes/No question: 'Will you _____ attending the workshop this Saturday?'",
       "options": [
-        "A) He will be go to work.",
-        "B) He will be gone to work.",
-        "C) He will be going to work.",
-        "D) He will be goes to work."
+        "A) being",
+        "B) are",
+        "C) be",
+        "D) is"
       ],
       "correctIndex": 2
     },
     {
       "id": 8,
-      "question": "Fill in the blank: 'While you are enjoying your weekend, I __________ on my project.'",
-      "questionHindi": "जब आप अपना वीकेंड एन्जॉय कर रहे होंगे, मैं अपने प्रोजेक्ट पर _________ रहा होऊँगा।",
+      "question": "Complete the short reply: 'Will your colleagues be joining us for dinner?' -> 'Yes, they _____.'",
       "options": [
-        "A) will work",
-        "B) am working",
-        "C) will be working",
-        "D) have worked"
+        "A) do",
+        "B) are",
+        "C) be",
+        "D) will"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
+      "question": "Complete the WH-question: 'What will you be _____ at this time tomorrow afternoon?'",
       "options": [
-        "A) They will attend a meeting.",
-        "B) They are attending a meeting.",
-        "C) They will be attending a meeting.",
-        "D) They attend a meeting."
+        "A) doing",
+        "B) do",
+        "C) did",
+        "D) does"
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 10,
-      "question": "Translate: 'वह कल इस समय यात्रा कर रही होगी।'",
-      "questionHindi": "वह कल इस समय यात्रा कर रही होगी।",
+      "question": "Fill in the blank: '_____ will you be staying when you visit Bengaluru next week?'",
       "options": [
-        "A) She will travel at this time tomorrow.",
-        "B) She is traveling at this time tomorrow.",
-        "C) She will be traveling at this time tomorrow.",
-        "D) She has been traveling at this time tomorrow."
+        "A) Who",
+        "B) Where",
+        "C) Whom",
+        "D) Whose"
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
+      "question": "Choose the right verb: 'In five years, many people will be _____ electric cars.'",
       "options": [
-        "A) Next year this time",
-        "B) In the next year",
-        "C) This time next year",
-        "D) At the next year"
+        "A) drive",
+        "B) drove",
+        "C) driving",
+        "D) drives"
       ],
       "correctIndex": 2
     },
     {
       "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
+      "question": "Complete the negative Future Continuous statement: 'She _____ be taking phone calls during her flight.'",
       "options": [
-        "A) will prepare",
-        "B) are preparing",
-        "C) will be preparing",
-        "D) have prepared"
+        "A) doesn't",
+        "B) isn't",
+        "C) didn't",
+        "D) won't"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
+      "question": "Which sentence describes a future ongoing activity clearly?",
       "options": [
-        "A) They will have lunch tomorrow afternoon.",
-        "B) They will be having lunch tomorrow afternoon.",
-        "C) They are having lunch tomorrow afternoon.",
-        "D) They will be eat lunch tomorrow afternoon."
+        "A) This time next week, we will be relaxing by the beach.",
+        "B) This time next week, we relaxed by the beach.",
+        "C) This time next week, we will be relax by the beach.",
+        "D) This time next week, we are relax by the beach."
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     },
     {
       "id": 14,
-      "question": "Select the correct structure for a future continuous question.",
-      "questionHindi": "भविष्य के निरंतर प्रश्न (future continuous question) के लिए सही संरचना चुनें।",
+      "question": "Complete the sentence: 'At 8 PM tonight, my family will be _____ dinner together.'",
       "options": [
-        "A) Will you be study?",
-        "B) Will you be studying?",
-        "C) Will you studying?",
-        "D) Are you be studying?"
+        "A) have",
+        "B) having",
+        "C) had",
+        "D) has"
       ],
       "correctIndex": 1
     },
     {
       "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
+      "question": "Which word means 'a large formal meeting of people from the same profession or industry'?",
       "options": [
-        "A) will sit",
-        "B) will be sitting",
-        "C) am sitting",
-        "D) have been sitting"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) I will be waiting for you.",
-        "B) I will waiting for you.",
-        "C) I will be wait for you.",
-        "D) I will be waited for you."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
-      "options": [
-        "A) Will you work tomorrow morning?",
-        "B) Are you working tomorrow morning?",
-        "C) Will you be working tomorrow morning?",
-        "D) Do you work tomorrow morning?"
+        "A) Vacation",
+        "B) Breakfast",
+        "C) Conference",
+        "D) Hesitation"
       ],
       "correctIndex": 2
     },
     {
-      "id": 18,
-      "question": "What skill will you be practicing this time next month?",
-      "questionHindi": "अगले महीने इस समय आप कौन सा कौशल (skill) अभ्यास कर रहे होंगे?",
+      "id": 16,
+      "question": "Identify the future-continuous sentence that is grammatically INCORRECT:",
       "options": [
-        "A) I will practice coding.",
-        "B) I will be practicing coding.",
-        "C) I am practicing coding.",
-        "D) I practice coding."
+        "A) I'll be studying from 7 to 9 tonight.",
+        "B) Will she be travelling by train?",
+        "C) We won't be using this hall tomorrow.",
+        "D) He will be writes his report at noon."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 17,
+      "question": "Complete the question: '_____ team will be presenting first tomorrow?'",
+      "options": [
+        "A) Which",
+        "B) Who",
+        "C) Whom",
+        "D) Where"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 18,
+      "question": "Fill in the blank: 'Don't call at 11 AM; I _____ be leading a client call.'",
+      "options": [
+        "A) am",
+        "B) will",
+        "C) have",
+        "D) was"
       ],
       "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
+      "question": "Complete the sentence: 'Who will be _____ the new interns next Monday?'",
       "options": [
-        "A) will be cleaning",
-        "B) will clean",
-        "C) is cleaning",
-        "D) will have cleaned"
+        "A) train",
+        "B) trained",
+        "C) training",
+        "D) trains"
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
+      "question": "Choose the right short negative reply: 'Will Amit be coming to the gym tonight?' -> 'No, he _____.'",
       "options": [
-        "A) We will be watching a movie tomorrow night.",
-        "B) We will watch a movie tomorrow night.",
-        "C) We are watching a movie tomorrow night.",
-        "D) We will have watched a movie tomorrow night."
+        "A) isn't",
+        "B) doesn't",
+        "C) hasn't",
+        "D) won't"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 21,
+      "question": "Complete the time phrase: '_____ tomorrow, our flight will be landing in Mumbai.'",
+      "options": [
+        "A) At this time",
+        "B) Two days ago",
+        "C) Last night",
+        "D) Since yesterday"
       ],
       "correctIndex": 0
     },
     {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
+      "id": 22,
+      "question": "Fill in the blank: 'My cousin will be _____ for her entrance test all weekend.'",
       "options": [
-        "A) He won't be study.",
-        "B) He will not be studying.",
-        "C) He isn't studying.",
-        "D) He won't study."
+        "A) prepare",
+        "B) preparing",
+        "C) prepared",
+        "D) prepares"
       ],
       "correctIndex": 1
     },
     {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
-      "options": [
-        "A) will be flying",
-        "B) will fly",
-        "C) am flying",
-        "D) will have flown"
-      ],
-      "correctIndex": 0
-    },
-    {
       "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
+      "question": "Fix the error: 'Will you travelling with your colleagues tomorrow?'",
       "options": [
-        "A) I will eat.",
-        "B) I am eating.",
-        "C) I will be eating.",
-        "D) I ate."
+        "A) Will you travel be with your colleagues?",
+        "B) Are you will travelling tomorrow?",
+        "C) Will you be travelling with your colleagues tomorrow?",
+        "D) Will you be travelled tomorrow?"
       ],
       "correctIndex": 2
     },
     {
       "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
+      "question": "Which word means 'a holiday period away from work or college'?",
       "options": [
-        "A) Will they be playing tomorrow?",
-        "B) Will they play tomorrow?",
-        "C) Are they playing tomorrow?",
-        "D) Do they play tomorrow?"
+        "A) Deadline",
+        "B) Assignment",
+        "C) Meeting",
+        "D) Vacation"
       ],
-      "correctIndex": 0
+      "correctIndex": 3
     },
     {
       "id": 25,
-      "question": "Fill in the blank: 'She __________ her presentation at 2 PM tomorrow.'",
-      "questionHindi": "वह कल दोपहर 2 बजे अपनी प्रेजेंटेशन _________ रही होगी।",
+      "question": "Complete the sentence: 'Next year, you'll be _____ English confidently in daily meetings.'",
       "options": [
-        "A) will be giving",
-        "B) will give",
-        "C) is giving",
-        "D) will have given"
+        "A) using",
+        "B) use",
+        "C) used",
+        "D) uses"
       ],
       "correctIndex": 0
     },
     {
       "id": 26,
-      "question": "Select the option that shows a future schedule.",
-      "questionHindi": "वह विकल्प चुनें जो भविष्य के कार्यक्रम को दर्शाता है।",
+      "question": "Fill in the blank: 'Whose laptop will you be _____ during the workshop?'",
       "options": [
-        "A) I will be meeting the manager tomorrow.",
-        "B) I meet the manager tomorrow.",
-        "C) I met the manager tomorrow.",
-        "D) I have met the manager tomorrow."
+        "A) borrow",
+        "B) borrowing",
+        "C) borrowed",
+        "D) borrows"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     {
       "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
+      "question": "Complete the sentence: 'By then, everyone will be _____ ready for the celebration.'",
       "options": [
-        "A) They will have breakfast.",
-        "B) They will be having breakfast.",
-        "C) They are having breakfast.",
-        "D) They have breakfast."
+        "A) get",
+        "B) got",
+        "C) getting",
+        "D) gets"
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     {
       "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
+      "question": "Choose the right verb: 'The manager won't be _____ from the branch office tomorrow.'",
       "options": [
-        "A) I won't work tomorrow night.",
-        "B) I will not be working tomorrow night.",
-        "C) I am not working tomorrow night.",
-        "D) I haven't worked tomorrow night."
+        "A) work",
+        "B) worked",
+        "C) works",
+        "D) working"
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
       "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
+      "question": "Complete the question: 'How long will they be _____ in Goa?'",
       "options": [
-        "A) They will be sleep.",
-        "B) They will be sleeping.",
-        "C) They will be slept.",
-        "D) They will be sleeps."
+        "A) staying",
+        "B) stay",
+        "C) stayed",
+        "D) stays"
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     },
     {
       "id": 30,
-      "question": "Complete the sentence: 'At this time tomorrow, we __________ on the beach.'",
-      "questionHindi": "कल इस समय, हम समुद्र तट पर _________ रहे होंगे।",
+      "question": "Which sentence politely states you are unavailable tomorrow afternoon?",
       "options": [
-        "A) will be relaxing",
-        "B) will relax",
-        "C) are relaxing",
-        "D) will have relaxed"
+        "A) I won't available tomorrow.",
+        "B) I won't be attending tomorrow afternoon's session because I'll be travelling.",
+        "C) I not will be attending tomorrow.",
+        "D) I willn't be attending tomorrow."
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     }
   ],
   "23": [
     {
       "id": 1,
-      "question": "How long have you been learning English?",
-      "questionHindi": "आप कितनी देर से अंग्रेजी सीख रहे हैं?",
+      "question": "Fill in the blank: 'I have been practising yoga _____ three months.'",
       "options": [
-        "A) How long you are learning English?",
-        "B) How long do you learn English?",
-        "C) How long you learn English?",
-        "D) How long have you been learning English?"
+        "A) since",
+        "B) from",
+        "C) for",
+        "D) ago"
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 2,
-      "question": "I have been practicing yoga ________ three months.",
-      "questionHindi": "मैं तीन महीनों से योग का अभ्यास कर रहा हूँ।",
+      "question": "Fill in the blank: 'Riya has been learning guitar _____ 2022.'",
       "options": [
-        "A) since",
-        "B) at",
+        "A) for",
+        "B) from",
         "C) during",
-        "D) for"
+        "D) since"
       ],
       "correctIndex": 3
     },
     {
       "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
+      "question": "Complete the question: 'How long _____ you been studying English?'",
       "options": [
-        "A) have been",
-        "B) is",
-        "C) was",
-        "D) has been"
+        "A) have",
+        "B) has",
+        "C) are",
+        "D) did"
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     },
     {
       "id": 4,
-      "question": "Choose the correct translation: 'मैं पिछले दो हफ्तों से व्यायाम कर रहा हूँ।'",
-      "questionHindi": "मैं पिछले दो हफ्तों से व्यायाम कर रहा हूँ।",
+      "question": "Complete the sentence: 'He _____ been working on this software project since January.'",
       "options": [
-        "A) I am exercising for two weeks.",
-        "B) I have been exercising since two weeks.",
-        "C) I exercise for two weeks.",
-        "D) I have been exercising for two weeks."
+        "A) have",
+        "B) has",
+        "C) is",
+        "D) was"
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
+      "question": "Which time expression takes 'for'?",
       "options": [
-        "A) What you focus lately?",
-        "B) What are you focus lately?",
-        "C) What have you been focusing on lately?",
-        "D) What do you been focusing on?"
+        "A) 9 AM",
+        "B) Last Friday",
+        "C) Forty minutes",
+        "D) March"
       ],
       "correctIndex": 2
     },
     {
       "id": 6,
-      "question": "They ________ (study) for their exams since morning.",
-      "questionHindi": "वे सुबह से अपनी परीक्षाओं के लिए पढ़ रहे हैं।",
+      "question": "Which time expression takes 'since'?",
       "options": [
-        "A) has been studying",
-        "B) are studying",
-        "C) have been studying",
-        "D) have study"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 7,
-      "question": "I have been working at this company ________ 2020.",
-      "questionHindi": "मैं 2020 से इस कंपनी में काम कर रहा हूँ।",
-      "options": [
-        "A) for",
-        "B) until",
-        "C) since",
-        "D) to"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 8,
-      "question": "Choose the correct phrase: 'अपनी प्रगति के बारे में बताना'",
-      "questionHindi": "अपनी प्रगति के बारे में बताना",
-      "options": [
-        "A) Talking my progress",
-        "B) Talk progress",
-        "C) Talk about my progress",
-        "D) Talked to progress"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
-      "options": [
-        "A) Have he been following?",
-        "B) Has he been following?",
-        "C) Is he follow?",
-        "D) Does he been following?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 10,
-      "question": "We have been ________ (learn) new skills for our professional growth.",
-      "questionHindi": "हम अपने पेशेवर विकास के लिए नए कौशल सीख रहे हैं।",
-      "options": [
-        "A) learn",
-        "B) learned",
-        "C) learning",
-        "D) learns"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
-      "options": [
-        "A) I am try to improve my mistakes.",
-        "B) I have been trying to improve my mistakes.",
-        "C) I have been try to improve my mistakes.",
-        "D) I try to improve my mistakes."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) do",
-        "B) has",
-        "C) are",
-        "D) have"
+        "A) Five weeks",
+        "B) Two hours",
+        "C) Six months",
+        "D) Childhood"
       ],
       "correctIndex": 3
     },
     {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
+      "id": 7,
+      "question": "Correct the mistake: 'I have been wait for the metro for twenty minutes.'",
       "options": [
-        "A) She has been work for long.",
-        "B) She has been working for long.",
-        "C) She has working for long.",
-        "D) She have been working for long."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 14,
-      "question": "I ________ (not/feel) well for the past few days.",
-      "questionHindi": "मैं पिछले कुछ दिनों से अच्छा महसूस नहीं कर रहा हूँ।",
-      "options": [
-        "A) have not been feeling",
-        "B) has not been feeling",
-        "C) am not feel",
-        "D) have not feel"
+        "A) I have been waiting for the metro for twenty minutes.",
+        "B) I have waiting for the metro.",
+        "C) I has been waiting for the metro.",
+        "D) I have been waited for the metro."
       ],
       "correctIndex": 0
     },
     {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
+      "id": 8,
+      "question": "Correct the mistake: 'She has been living in Surat since four years.'",
       "options": [
-        "A) Short term plans",
-        "B) Immediate tasks",
-        "C) Long-term objectives",
-        "D) Daily habits"
+        "A) She has been live in Surat for four years.",
+        "B) She has been living in Surat for four years.",
+        "C) She have been living in Surat for four years.",
+        "D) She is living in Surat since four years."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 9,
+      "question": "Complete the negative Present Perfect Continuous sentence: 'It _____ been raining since noon—it's sunny now.'",
+      "options": [
+        "A) haven't",
+        "B) isn't",
+        "C) hasn't",
+        "D) didn't"
       ],
       "correctIndex": 2
     },
     {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
+      "id": 10,
+      "question": "Complete the sentence: 'We have been _____ for the civil services exam since last July.'",
       "options": [
-        "A) since",
-        "B) for",
-        "C) at",
-        "D) in"
+        "A) prepare",
+        "B) prepared",
+        "C) prepares",
+        "D) preparing"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 11,
+      "question": "Complete the question: '_____ your brother been exercising regularly lately?'",
+      "options": [
+        "A) Has",
+        "B) Have",
+        "C) Does",
+        "D) Is"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 12,
+      "question": "Choose the correct short answer: 'Have you been reading this book since morning?' -> 'Yes, I _____.'",
+      "options": [
+        "A) am",
+        "B) have",
+        "C) do",
+        "D) did"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 13,
+      "question": "Fix the error: 'They have been lived here for ten years.'",
+      "options": [
+        "A) They has been living here for ten years.",
+        "B) They have living here for ten years.",
+        "C) They have been living here for ten years.",
+        "D) They are been living here for ten years."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 14,
+      "question": "Complete the sentence: 'My speaking skills have been improving _____.'",
+      "options": [
+        "A) tomorrow",
+        "B) yesterday",
+        "C) never",
+        "D) day by day"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 15,
+      "question": "Which sentence describes a continuous activity from past until now?",
+      "options": [
+        "A) My father has been running his business for fifteen years.",
+        "B) My father ran his business yesterday.",
+        "C) My father will run his business tomorrow.",
+        "D) My father has ran his business for fifteen years."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 16,
+      "question": "Complete the WH-question: 'Since _____ have you been attending this academy?'",
+      "options": [
+        "A) who",
+        "B) when",
+        "C) whom",
+        "D) which"
       ],
       "correctIndex": 1
     },
     {
       "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
+      "question": "Identify the present-perfect-continuous sentence that contains a grammatical error:",
       "options": [
-        "A) do",
-        "B) did",
-        "C) doing",
-        "D) done"
+        "A) She has been teaching here since 2019.",
+        "B) We haven't been sleeping well lately.",
+        "C) I have been study English for two months.",
+        "D) How long have you been waiting?"
       ],
       "correctIndex": 2
     },
     {
       "id": 18,
-      "question": "Choose the correct translation: 'वह सुबह से काम कर रहा है।'",
-      "questionHindi": "वह सुबह से काम कर रहा है।",
+      "question": "Fill in the blank: 'He hasn't been _____ well recently because of work stress.'",
       "options": [
-        "A) He has been working since morning.",
-        "B) He has been working for morning.",
-        "C) He is working since morning.",
-        "D) He works since morning."
+        "A) feel",
+        "B) felt",
+        "C) feels",
+        "D) feeling"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 19,
+      "question": "Which word means 'slow, steady forward growth or getting better over time'?",
+      "options": [
+        "A) Improvement",
+        "B) Interruption",
+        "C) Complaint",
+        "D) Accident"
       ],
       "correctIndex": 0
     },
     {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
-      "options": [
-        "A) try",
-        "B) tries",
-        "C) trying",
-        "D) tried"
-      ],
-      "correctIndex": 2
-    },
-    {
       "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
+      "question": "Complete the question: 'Who has been _____ you with your pronunciation practice?'",
       "options": [
-        "A) for",
-        "B) since",
-        "C) during",
-        "D) always"
+        "A) help",
+        "B) helping",
+        "C) helped",
+        "D) helps"
       ],
       "correctIndex": 1
     },
     {
       "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
+      "question": "Fill in the blank: 'They haven't been _____ the morning team meetings this week.'",
       "options": [
-        "A) exercise",
-        "B) exercises",
-        "C) exercised",
-        "D) exercising"
+        "A) attend",
+        "B) attended",
+        "C) attending",
+        "D) attends"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 22,
+      "question": "Complete the sentence: 'I have been feeling much more confident _____.'",
+      "options": [
+        "A) yesterday",
+        "B) tomorrow",
+        "C) ago",
+        "D) lately"
       ],
       "correctIndex": 3
     },
     {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
-      "options": [
-        "A) Have you been focusing on your studies?",
-        "B) Are you focus on your studies?",
-        "C) Do you been focus on studies?",
-        "D) Have you focus on studies?"
-      ],
-      "correctIndex": 0
-    },
-    {
       "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
+      "question": "Fix the mistake: 'He has been working for 8 AM this morning.'",
       "options": [
-        "A) has been reading",
-        "B) have been reading",
-        "C) is reading",
-        "D) was reading"
+        "A) He has been working since 8 AM this morning.",
+        "B) He have been working since 8 AM.",
+        "C) He has working since 8 AM.",
+        "D) He has been work since 8 AM."
       ],
       "correctIndex": 0
     },
     {
       "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
+      "question": "Complete the question: 'Which course has Priya been _____?'",
       "options": [
-        "A) been",
-        "B) be",
-        "C) being",
-        "D) is"
+        "A) take",
+        "B) taking",
+        "C) took",
+        "D) takes"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     {
       "id": 25,
-      "question": "I have been working on my communication skills ________ last month.",
-      "questionHindi": "मैं पिछले महीने से अपने संचार कौशल पर काम कर रहा हूँ।",
+      "question": "Choose the right negative short answer: 'Has it been raining all day?' -> 'No, it _____.'",
       "options": [
-        "A) for",
-        "B) since",
-        "C) during",
-        "D) at"
+        "A) isn't",
+        "B) haven't",
+        "C) hasn't",
+        "D) didn't"
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     {
       "id": 26,
-      "question": "Choose the correct translation: 'मैं अपनी फिटनेस दिनचर्या का पालन कर रहा हूँ।'",
-      "questionHindi": "मैं अपनी फिटनेस दिनचर्या का पालन कर रहा हूँ।",
+      "question": "Which phrase means 'making steady progress in small steps over time'?",
       "options": [
-        "A) I have been following my fitness routine.",
-        "B) I follow my fitness routine.",
-        "C) I am follow my fitness routine.",
-        "D) I have been follow my fitness routine."
+        "A) All of a sudden",
+        "B) Never again",
+        "C) Yesterday night",
+        "D) Little by little"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 27,
+      "question": "Fill in the blank: 'We have been talking about this plan _____ two hours.'",
+      "options": [
+        "A) for",
+        "B) since",
+        "C) from",
+        "D) until"
       ],
       "correctIndex": 0
     },
     {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
-      "options": [
-        "A) Has",
-        "B) Have",
-        "C) Are",
-        "D) Do"
-      ],
-      "correctIndex": 1
-    },
-    {
       "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
+      "question": "Complete the sentence: 'She has been _____ a journal every night since January.'",
       "options": [
-        "A) overcome",
-        "B) overcoming",
-        "C) overcomes",
-        "D) overcame"
+        "A) write",
+        "B) writing",
+        "C) wrote",
+        "D) writes"
       ],
       "correctIndex": 1
     },
     {
       "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
+      "question": "Which word means 'getting ready carefully for a future exam, speech, or event'?",
       "options": [
-        "A) Ongoing activities",
-        "B) Past activities",
-        "C) Short activities",
-        "D) Future activities"
+        "A) Vacation",
+        "B) Traffic",
+        "C) Preparation",
+        "D) Receipt"
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 30,
-      "question": "He ________ (practice) his presentation skills for weeks.",
-      "questionHindi": "वह हफ्तों से अपने प्रेजेंटेशन कौशल का अभ्यास कर रहा है।",
+      "question": "Complete the sentence: 'What have you been _____ on during your free weekends?'",
       "options": [
-        "A) has been practicing",
-        "B) have been practicing",
-        "C) is practicing",
-        "D) was practicing"
+        "A) focus",
+        "B) focused",
+        "C) focuses",
+        "D) focusing"
       ],
-      "correctIndex": 0
+      "correctIndex": 3
     }
   ],
   "24": [
     {
       "id": 1,
-      "question": "How do you politely ask a shop assistant for a larger size?",
-      "questionHindi": "आप विनम्रतापूर्वक दुकान सहायक से बड़े आकार के लिए कैसे पूछेंगे?",
+      "question": "How do you politely ask a store clerk for a bigger shirt size?",
       "options": [
-        "A) Give me a big one.",
-        "B) I want big size.",
-        "C) Can I have this in a larger size?",
-        "D) Make it bigger."
+        "A) Could you check if you have this in a larger size?",
+        "B) Big shirt give.",
+        "C) This small, bring big.",
+        "D) Size large want now."
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 2,
-      "question": "Choose the best way to ask about seasonal discounts.",
-      "questionHindi": "मौसमी छूट के बारे में पूछने का सबसे अच्छा तरीका चुनें।",
+      "question": "How do you politely ask if a store has seasonal promotions?",
       "options": [
-        "A) Is there any discount?",
-        "B) Give me discount.",
-        "C) Are there any seasonal discounts available?",
-        "D) Discount is there?"
+        "A) Give cheap price.",
+        "B) Are there any discounts or special offers on this item?",
+        "C) Cut money fast.",
+        "D) Discount compulsory."
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
+      "question": "What do you say when you want to browse without buying right away?",
       "options": [
-        "A) I try this?",
-        "B) Try this shirt now.",
-        "C) Can I try this on?",
-        "D) Is this for trying?"
+        "A) Don't disturb me.",
+        "B) Go away.",
+        "C) Thank you, I'm just browsing for now.",
+        "D) I not buying anything ever."
       ],
       "correctIndex": 2
     },
     {
       "id": 4,
-      "question": "Translate: 'क्या आपके पास यह जूता दूसरे रंग में उपलब्ध है?'",
-      "questionHindi": "क्या आपके पास यह जूता दूसरे रंग में उपलब्ध है?",
+      "question": "How do you politely ask where the fitting room is located?",
       "options": [
-        "A) This shoe is another color?",
-        "B) Give me another color shoe.",
-        "C) Do you have this shoe in another color?",
-        "D) Is this shoe color available?"
+        "A) Changing room where?",
+        "B) Show dress room.",
+        "C) Where I wear this?",
+        "D) Excuse me, where are the trial rooms?"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
+      "question": "Which sentence politely asks to exchange a faulty product?",
       "options": [
-        "A) What is the cost?",
-        "B) Tell me the price.",
-        "C) How much does this cost?",
-        "D) Is this expensive?"
+        "A) I bought this yesterday, and it's damaged. Could I exchange it, please?",
+        "B) Broken item take back now.",
+        "C) Why you give broken item?",
+        "D) Change this fast."
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 6,
-      "question": "Fill in the blank: 'Could you please _____ this item for me?' (regarding an exchange)",
-      "questionHindi": "खाली स्थान भरें: 'क्या आप कृपया मेरे लिए इस वस्तु को _____ कर सकते हैं?' (बदलने के संदर्भ में)",
+      "question": "Complete the checkout question: 'Do you accept _____ cards or UPI here?'",
       "options": [
-        "A) change",
-        "B) return",
-        "C) exchange",
-        "D) take"
+        "A) menu",
+        "B) credit",
+        "C) passport",
+        "D) luggage"
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 7,
-      "question": "Translate: 'मैं इसे वापस करना चाहता हूँ क्योंकि यह फिट नहीं है।'",
-      "questionHindi": "मैं इसे वापस करना चाहता हूँ क्योंकि यह फिट नहीं है।",
+      "question": "How do you ask about the warranty on an electronic item?",
       "options": [
-        "A) I am returning this as it is not fit.",
-        "B) Please take this back, no fit.",
-        "C) I want to return this because it doesn't fit.",
-        "D) It doesn't fit, take it back."
+        "A) Guarantee how long?",
+        "B) Break then what?",
+        "C) Does this laptop come with a one-year warranty?",
+        "D) Warranty give me."
       ],
       "correctIndex": 2
     },
     {
       "id": 8,
-      "question": "Which phrase is used to ask for the payment counter?",
-      "questionHindi": "भुगतान काउंटर के बारे में पूछने के लिए किस वाक्यांश का उपयोग किया जाता है?",
+      "question": "Complete the shopping dialogue: Shopkeeper: 'Which colour do you prefer?' Customer: 'Do you have it _____ white?'",
       "options": [
-        "A) Where to pay?",
-        "B) Give money where?",
-        "C) Where is the billing counter?",
-        "D) Counter is where?"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
-      "options": [
-        "A) Is this item available?",
-        "B) Do you have this item?",
-        "C) Is this in stock?",
-        "D) All of the above."
+        "A) on",
+        "B) at",
+        "C) for",
+        "D) in"
       ],
       "correctIndex": 3
     },
     {
-      "id": 10,
-      "question": "Translate: 'क्या आप मुझे यह दिखा सकते हैं?'",
-      "questionHindi": "क्या आप मुझे यह दिखा सकते हैं?",
+      "id": 9,
+      "question": "Which word means 'the small container or pocket folder where you keep cash and cards'?",
       "options": [
-        "A) Show this to me.",
-        "B) Can you show me this?",
-        "C) May I see this?",
-        "D) Do you show this?"
+        "A) Wallet",
+        "B) Receipt",
+        "C) Counter",
+        "D) Quality"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 10,
+      "question": "Complete the decision at the counter: 'This jacket fits great. _____ take it!'",
+      "options": [
+        "A) I'm",
+        "B) I'll",
+        "C) I've",
+        "D) I"
       ],
       "correctIndex": 1
     },
     {
       "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
+      "question": "Which polite request should replace 'Give me the bill.'?",
       "options": [
-        "A) Help me.",
-        "B) Can you help me, please?",
-        "C) I need help.",
-        "D) You help me now."
+        "A) Paper bill fast.",
+        "B) Bill want me.",
+        "C) Could I have the bill and receipt, please?",
+        "D) Give money paper."
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     {
       "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
+      "question": "Fill in the blank: 'I am _____ for a gift for my mother's birthday.'",
       "options": [
-        "A) return",
-        "B) exchange",
-        "C) buy",
-        "D) keep"
+        "A) look",
+        "B) looked",
+        "C) looks",
+        "D) looking"
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
       "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
+      "question": "How do you ask the clerk to compare two phones politely?",
       "options": [
-        "A) Is card okay?",
-        "B) Do you accept cards?",
-        "C) Take card?",
-        "D) Payment by card?"
+        "A) Could you tell me the difference between these two models?",
+        "B) Phone good which?",
+        "C) Tell best phone fast.",
+        "D) Why two phones?"
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     },
     {
       "id": 14,
-      "question": "Which option is best for asking about the material of a cloth?",
-      "questionHindi": "कपड़े की सामग्री के बारे में पूछने के लिए कौन सा विकल्प सबसे अच्छा है?",
+      "question": "Which phrase politely states that a coat is over your budget?",
       "options": [
-        "A) What is this made of?",
-        "B) What material is this?",
-        "C) Is this cotton?",
-        "D) All of the above."
+        "A) Money too high.",
+        "B) That's a bit expensive for me; do you have something more affordable?",
+        "C) Price bad.",
+        "D) Very costly, no."
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
+      "question": "Which shop sells notebooks, dictionaries, and novels?",
       "options": [
-        "A) Is there a warranty?",
-        "B) Does it have a warranty?",
-        "C) What is the warranty period?",
-        "D) All of the above."
+        "A) Pharmacy",
+        "B) Bakery",
+        "C) Bookstore",
+        "D) Footwear shop"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 16,
+      "question": "Complete the polite request: 'Could you _____ this gift-wrapped, please?'",
+      "options": [
+        "A) packs",
+        "B) packed",
+        "C) packing",
+        "D) pack"
       ],
       "correctIndex": 3
     },
     {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) Sale is here?",
-        "B) Is there a sale going on here?",
-        "C) Any sale today?",
-        "D) Are you selling?"
-      ],
-      "correctIndex": 1
-    },
-    {
       "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
+      "question": "What do you say when the cashier asks 'Would you like a carry bag?' and you brought your own?",
       "options": [
-        "A) I see that watch?",
-        "B) Could I see that watch?",
-        "C) Watch see I?",
-        "D) Can watch see I?"
+        "A) No, thank you. I have my own bag.",
+        "B) No bag give.",
+        "C) Bag not want.",
+        "D) Don't put in bag."
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     },
     {
       "id": 18,
-      "question": "How do you ask for a bag for your items?",
-      "questionHindi": "अपने सामान के लिए बैग कैसे मांगें?",
+      "question": "Complete the sentence: 'Please check the _____ tag to see how much it costs.'",
       "options": [
-        "A) Give me a bag.",
-        "B) Can I have a bag, please?",
-        "C) Where is the bag?",
-        "D) Need a bag."
+        "A) wallet",
+        "B) price",
+        "C) cashier",
+        "D) change"
       ],
       "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
+      "question": "Which word means 'getting your money back when you return a product to a shop'?",
       "options": [
-        "A) color",
-        "B) style",
-        "C) size",
-        "D) All of the above"
+        "A) Brand",
+        "B) Counter",
+        "C) Refund",
+        "D) Discount"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 20,
+      "question": "Complete the question: 'How _____ do these running shoes cost?'",
+      "options": [
+        "A) many",
+        "B) price",
+        "C) money",
+        "D) much"
       ],
       "correctIndex": 3
     },
     {
-      "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
-      "options": [
-        "A) I am liking this.",
-        "B) I like this very much.",
-        "C) Like this I.",
-        "D) This is liked by me."
-      ],
-      "correctIndex": 1
-    },
-    {
       "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
+      "question": "Fix the error: 'Can I trying on these trousers?'",
       "options": [
-        "A) I am just browsing, thank you.",
-        "B) I look.",
-        "C) Looking only.",
-        "D) I don't want anything."
+        "A) Can I try on these trousers?",
+        "B) Can I tried on these trousers?",
+        "C) Can I to try on these trousers?",
+        "D) Can I tries on these trousers?"
       ],
       "correctIndex": 0
     },
     {
       "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
+      "question": "Complete the sentence: 'The cashier handed me my _____ along with the change.'",
       "options": [
-        "A) Where is the fitting room?",
-        "B) Fitting room where?",
-        "C) Need fitting room.",
-        "D) Is there a room?"
+        "A) customer",
+        "B) receipt",
+        "C) brand",
+        "D) size"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     {
       "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
+      "question": "Which polite phrase expresses satisfaction after trying on shoes?",
       "options": [
-        "A) Do you have any other variety?",
-        "B) Other variety here?",
-        "C) More variety?",
-        "D) Is there variety?"
+        "A) Shoes okay.",
+        "B) Good leg fit.",
+        "C) These fit very well!",
+        "D) Leg size fine."
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
+      "question": "What do you ask at a grocery shop when looking for fresh apples?",
       "options": [
-        "A) How much is the total?",
-        "B) Total bill?",
-        "C) How much to pay?",
-        "D) All of the above."
+        "A) Apples where?",
+        "B) Give me apples fast.",
+        "C) Apple shelf tell.",
+        "D) Excuse me, where can I find the fresh fruit section?"
       ],
       "correctIndex": 3
     },
     {
       "id": 25,
-      "question": "Translate: 'मैं यह लेना चाहूँगा।'",
-      "questionHindi": "मैं यह लेना चाहूँगा।",
+      "question": "Which word refers to the flat table/desk where customers pay in a shop?",
       "options": [
-        "A) I would like to take this.",
-        "B) I take this.",
-        "C) Taking this.",
-        "D) I will take this."
+        "A) Counter",
+        "B) Wallet",
+        "C) Receipt",
+        "D) Brand"
       ],
       "correctIndex": 0
     },
     {
       "id": 26,
-      "question": "How to ask if an item is on sale?",
-      "questionHindi": "यह पूछने के लिए कि क्या कोई वस्तु सेल पर है, कैसे कहें?",
+      "question": "Complete the sentence: 'They offer free home _____ on orders above 500 rupees.'",
       "options": [
-        "A) Is this on sale?",
-        "B) Sale this?",
-        "C) Is this discounted?",
-        "D) Both A and C."
+        "A) cashier",
+        "B) delivery",
+        "C) size",
+        "D) wallet"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 27,
+      "question": "Fix the error: 'Do you has this dress in medium?'",
+      "options": [
+        "A) Does you have this dress in medium?",
+        "B) Are you have this dress in medium?",
+        "C) Do you have this dress in medium?",
+        "D) Have you has this dress in medium?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 28,
+      "question": "What polite closing do you say to the shop staff as you leave?",
+      "options": [
+        "A) Give me discount next time.",
+        "B) Stop talking.",
+        "C) Money finished.",
+        "D) Thank you for your help. Have a nice day!"
       ],
       "correctIndex": 3
     },
     {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
-      "options": [
-        "A) Do you have any other options?",
-        "B) Other options?",
-        "C) Any more?",
-        "D) Options available?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
-      "options": [
-        "A) Thank you, have a nice day.",
-        "B) Bye.",
-        "C) Done.",
-        "D) Okay, thanks."
-      ],
-      "correctIndex": 0
-    },
-    {
       "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
+      "question": "Which word means 'coins or smaller notes kept ready for exact payments'?",
       "options": [
-        "A) Can I exchange this tomorrow?",
-        "B) Exchange tomorrow?",
-        "C) Change this tomorrow?",
-        "D) Return this tomorrow?"
+        "A) Change",
+        "B) Brand",
+        "C) Customer",
+        "D) Quality"
       ],
       "correctIndex": 0
     },
     {
       "id": 30,
-      "question": "Which is the most natural way to ask for a receipt?",
-      "questionHindi": "रसीद मांगने का सबसे स्वाभाविक तरीका कौन सा है?",
+      "question": "Complete the question: 'Is this cotton shirt machine _____?'",
       "options": [
-        "A) May I have the receipt, please?",
-        "B) Give me receipt.",
-        "C) Where is receipt?",
-        "D) Receipt please."
+        "A) wash",
+        "B) washable",
+        "C) washedly",
+        "D) washing"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     }
   ],
   "25": [
     {
       "id": 1,
-      "question": "How would you politely ask to reserve a table for four people?",
-      "questionHindi": "आप चार लोगों के लिए टेबल रिजर्व करने के लिए विनम्रतापूर्वक कैसे पूछेंगे?",
+      "question": "How do you politely book a table for four people at a restaurant?",
       "options": [
-        "A) I want a table for four.",
-        "B) Give me a table for four.",
-        "C) Reserve a table for four now.",
-        "D) Can I reserve a table for four, please?"
+        "A) Give four chairs.",
+        "B) I want table four.",
+        "C) I'd like to reserve a table for four, please.",
+        "D) Four seats keep now."
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 2,
-      "question": "Choose the correct phrase to ask about vegetarian options on the menu.",
-      "questionHindi": "मेन्यू में शाकाहारी विकल्पों के बारे में पूछने के लिए सही वाक्यांश चुनें।",
+      "question": "What do you say when the waiter asks, 'Are you ready to order?'",
       "options": [
-        "A) Is this food vegetarian?",
-        "B) I only eat vegetarian food.",
-        "C) Where is the vegetarian menu?",
-        "D) Do you have any vegetarian options?"
+        "A) Bring food.",
+        "B) Yes, give me paneer.",
+        "C) Food fast please.",
+        "D) Yes, I'd like to order the grilled paneer and naan, please."
       ],
       "correctIndex": 3
     },
     {
       "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
+      "question": "How do you ask politely about spicy ingredients in a dish?",
       "options": [
-        "A) I take the menu card.",
-        "B) Give me the menu card.",
-        "C) Will I have the menu card?",
-        "D) Could I have the menu card, please?"
+        "A) Excuse me, is this dish very spicy?",
+        "B) Chilli inside or not?",
+        "C) Spicy no put.",
+        "D) Why so hot food?"
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     },
     {
       "id": 4,
-      "question": "Which sentence is the most polite way to order a dish?",
-      "questionHindi": "डिश ऑर्डर करने का सबसे विनम्र तरीका कौन सा है?",
+      "question": "What polite sentence informs the waiter that an item in your order is missing?",
       "options": [
-        "A) I want the chicken curry.",
-        "B) Order me a chicken curry.",
-        "C) Give me the chicken curry.",
-        "D) I would like to have the chicken curry, please."
+        "A) Where is my roti?",
+        "B) Excuse me, we also ordered garlic naan, and it hasn't arrived yet.",
+        "C) You forgot food!",
+        "D) Bring naan right now!"
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
+      "question": "How do you politely ask the waiter for extra napkins?",
       "options": [
-        "A) How much spice is in this?",
-        "B) Do you put spice in this?",
-        "C) Is this dish not spicy?",
-        "D) Is this dish spicy?"
+        "A) Tissue give.",
+        "B) Bring paper fast.",
+        "C) Could we have some extra napkins, please?",
+        "D) Napkins put table."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 6,
+      "question": "How do you ask for the chef's special recommendation?",
+      "options": [
+        "A) Best food tell.",
+        "B) What good today?",
+        "C) Which dish expensive?",
+        "D) Could you recommend the chef's special today?"
       ],
       "correctIndex": 3
     },
     {
-      "id": 6,
-      "question": "Fill in the blank: 'Could you please _____ the bill?'",
-      "questionHindi": "रिक्त स्थान भरें: 'Could you please _____ the bill?'",
-      "options": [
-        "A) take",
-        "B) give",
-        "C) bring",
-        "D) make"
-      ],
-      "correctIndex": 2
-    },
-    {
       "id": 7,
-      "question": "Translate: 'क्या इसमें मूंगफली है? मुझे एलर्जी है।'",
-      "questionHindi": "Translate: 'क्या इसमें मूंगफली है? मुझे एलर्जी है।'",
+      "question": "Which polite reply praises the restaurant staff after a great dinner?",
       "options": [
-        "A) Does this have peanuts? I have an allergy.",
-        "B) Do you use peanuts? I have allergy.",
-        "C) Is there peanut in this? I am allergic.",
-        "D) Are peanuts in this? I am allergic."
+        "A) Everything was delicious! Thank you for the wonderful service.",
+        "B) Food okay, bill give.",
+        "C) Eating done, go now.",
+        "D) Not bad meal."
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 8,
-      "question": "How do you inform the waiter that your order is missing an item?",
-      "questionHindi": "आप वेटर को कैसे सूचित करेंगे कि आपके ऑर्डर में एक आइटम कम है?",
+      "question": "Complete the café order: 'Could I have a cup of hot masala tea, _____?'",
       "options": [
-        "A) My order is wrong.",
-        "B) You forgot my order.",
-        "C) Excuse me, I think one item is missing from my order.",
-        "D) Where is my food?"
+        "A) sorry",
+        "B) please",
+        "C) excuse",
+        "D) welcome"
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
+      "question": "What does 'bill' mean at the end of a restaurant meal?",
       "options": [
-        "A) I want the money now.",
-        "B) How much is the food?",
-        "C) Can I get the check, please?",
-        "D) Where is the bill counter?"
+        "A) The starter soup",
+        "B) The dessert spoon",
+        "C) The written statement showing the total amount to pay",
+        "D) The table number"
       ],
       "correctIndex": 2
     },
     {
       "id": 10,
-      "question": "Translate: 'क्या आप मुझे बता सकते हैं कि आज का स्पेशल क्या है?'",
-      "questionHindi": "Translate: 'क्या आप मुझे बता सकते हैं कि आज का स्पेशल क्या है?'",
+      "question": "Complete the dining question: 'Do you have any fresh _____ options on the menu?'",
       "options": [
-        "A) What is today special?",
-        "B) Tell me the special today.",
-        "C) Could you tell me what the special of the day is?",
-        "D) Is today a special day?"
+        "A) driver",
+        "B) luggage",
+        "C) platform",
+        "D) vegetarian"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
+      "question": "Fix the blunt demand: 'Give me cold coffee.'",
       "options": [
-        "A) I am ready.",
-        "B) No, I order now.",
-        "C) Yes, I will have the pasta.",
-        "D) Yes, I am ordering."
+        "A) I'd like a cold coffee, please.",
+        "B) Bring cold coffee fast.",
+        "C) Cold coffee give me.",
+        "D) I wanting cold coffee."
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
+      "question": "Complete the waiter's polite offer: 'Would you like to see the dessert _____?'",
       "options": [
-        "A) like",
-        "B) want",
-        "C) need",
-        "D) wish"
+        "A) receipt",
+        "B) menu",
+        "C) ticket",
+        "D) wallet"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     {
       "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
+      "question": "How do you ask whether tap water or bottled water is served?",
       "options": [
-        "A) Can you make it less spicy?",
-        "B) Make it not spicy.",
-        "C) Is it possible to be less spicy?",
-        "D) Can you reduce the spice?"
+        "A) Bottle water only?",
+        "B) Water how much?",
+        "C) Could I have a bottle of still water, please?",
+        "D) Give bottle fast."
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 14,
-      "question": "Which question asks about ingredients in a dish?",
-      "questionHindi": "कौन सा प्रश्न डिश में सामग्री (ingredients) के बारे में पूछता है?",
+      "question": "Complete the dining update using Simple Present: 'This soup _____ amazing!'",
       "options": [
-        "A) How is this cooked?",
-        "B) Is this dish good?",
-        "C) What ingredients are in this dish?",
-        "D) Can I have the recipe?"
+        "A) tasting",
+        "B) taste",
+        "C) are tasting",
+        "D) tastes"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
+      "question": "Which word refers to drinks like lemonade, coffee, or iced tea?",
       "options": [
-        "A) Give me the Wi-Fi password.",
-        "B) What is the Wi-Fi password?",
-        "C) Could you please tell me the Wi-Fi password?",
-        "D) I need the Wi-Fi."
+        "A) Beverages",
+        "B) Starters",
+        "C) Cutlery",
+        "D) Recipes"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 16,
+      "question": "How do you ask politely to pack leftover food to take home?",
+      "options": [
+        "A) Pack food fast.",
+        "B) Could you please pack this as takeaway?",
+        "C) Box give me.",
+        "D) Home parcel do."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 17,
+      "question": "Complete the question: 'Is service charge _____ in the bill?'",
+      "options": [
+        "A) include",
+        "B) including",
+        "C) included",
+        "D) includes"
       ],
       "correctIndex": 2
     },
     {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) Do you take cards?",
-        "B) Is card accepted here?",
-        "C) Can I pay by card?",
-        "D) Are cards accepted?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
-      "options": [
-        "A) This food is cold.",
-        "B) Excuse me, this dish is a bit cold. Could you heat it up?",
-        "C) Your food is cold.",
-        "D) I don't like cold food."
-      ],
-      "correctIndex": 1
-    },
-    {
       "id": 18,
-      "question": "Which option is correct for asking about the waiting time?",
-      "questionHindi": "वेटिंग टाइम के बारे में पूछने के लिए कौन सा विकल्प सही है?",
+      "question": "Which word means 'a small dish served at the beginning of a meal before the main dish'?",
       "options": [
-        "A) How long will it take?",
-        "B) When will the food come?",
-        "C) What is the time of food?",
-        "D) How much wait?"
+        "A) Dessert",
+        "B) Receipt",
+        "C) Bill",
+        "D) Starter"
       ],
-      "correctIndex": 0
+      "correctIndex": 3
     },
     {
       "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
+      "question": "How do you politely ask for a table near the window?",
       "options": [
-        "A) I want to book a table.",
-        "B) I would like to reserve a table.",
-        "C) I am booking a table.",
-        "D) Can I have a table?"
+        "A) Could we sit at a table by the window, if it's free?",
+        "B) Window table give.",
+        "C) We sit window only.",
+        "D) Change seat window."
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     },
     {
       "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
+      "question": "Complete the question about food allergies: 'Does this cake _____ any nuts?'",
       "options": [
-        "A) keep",
-        "B) have",
-        "C) stay",
-        "D) make"
+        "A) contains",
+        "B) contain",
+        "C) containing",
+        "D) contained"
       ],
       "correctIndex": 1
     },
     {
       "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
+      "question": "Which response politely turns down dessert after a filling meal?",
       "options": [
-        "A) What do you recommend?",
-        "B) Tell me the best food.",
-        "C) What is your best dish?",
-        "D) Give me something good."
+        "A) No sweet, go away.",
+        "B) Stomach full, stop asking.",
+        "C) I'm quite full, thank you—just the bill, please.",
+        "D) Never eat dessert."
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
+      "question": "Fill in the blank: 'Excuse me, could you bring us another _____ for the soup?'",
       "options": [
-        "A) What is in this?",
-        "B) Can you tell me what is in this?",
-        "C) Is there something in this?",
-        "D) Tell me the contents."
+        "A) menu",
+        "B) table",
+        "C) chair",
+        "D) spoon"
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
       "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
+      "question": "Which sentence asks politely about paying at the restaurant?",
       "options": [
-        "A) Is a table free?",
-        "B) Is there a table available?",
-        "C) Can I sit here?",
-        "D) Is this table empty?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
-      "options": [
-        "A) I would like a coffee, please.",
-        "B) I would have a coffee.",
-        "C) Would I have a coffee?",
-        "D) I would coffee like."
+        "A) Can I pay by UPI or card?",
+        "B) Card take or not?",
+        "C) Machine bring here.",
+        "D) Cash only why?"
       ],
       "correctIndex": 0
     },
     {
-      "id": 25,
-      "question": "Translate: 'क्या आप मुझे पानी का गिलास दे सकते हैं?'",
-      "questionHindi": "Translate: 'क्या आप मुझे पानी का गिलास दे सकते हैं?'",
+      "id": 24,
+      "question": "Fix the error: 'We was really enjoyed the dinner.'",
       "options": [
-        "A) Can I get a glass of water?",
-        "B) Could you give me a glass of water?",
-        "C) Give me a glass of water.",
-        "D) I want a glass of water."
+        "A) We really enjoying the dinner.",
+        "B) We really enjoyed the dinner.",
+        "C) We are really enjoyed the dinner.",
+        "D) We has really enjoyed the dinner."
       ],
       "correctIndex": 1
     },
     {
-      "id": 26,
-      "question": "Which is the most appropriate way to ask for the price of an item?",
-      "questionHindi": "किसी आइटम की कीमत पूछने का सबसे उपयुक्त तरीका कौन सा है?",
+      "id": 25,
+      "question": "What does 'main course' mean in a restaurant?",
       "options": [
-        "A) How much is this?",
-        "B) What is the cost?",
-        "C) How much does it cost?",
-        "D) All are correct."
+        "A) A small welcome drink",
+        "B) Ice cream after eating",
+        "C) The primary, filling dish of the meal",
+        "D) The tip left on the table"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 26,
+      "question": "Complete the waiter's greeting: 'Welcome! Do you have a _____ under your name?'",
+      "options": [
+        "A) passport",
+        "B) luggage",
+        "C) platform",
+        "D) reservation"
       ],
       "correctIndex": 3
     },
     {
       "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
+      "question": "How do you ask politely if the café offers fresh fruit juice?",
       "options": [
-        "A) would",
-        "B) will",
-        "C) can",
-        "D) could"
+        "A) Do you serve fresh fruit juice here?",
+        "B) Juice give me?",
+        "C) Fresh juice yes?",
+        "D) Bring juice menu."
       ],
       "correctIndex": 0
     },
     {
       "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
+      "question": "Complete the polite sentence: 'I'll _____ the vegetable biryani and a raita, please.'",
       "options": [
-        "A) Do you have a kids menu?",
-        "B) Is there a menu for children?",
-        "C) Have you got a child menu?",
-        "D) Do you serve kids food?"
+        "A) having",
+        "B) have",
+        "C) had",
+        "D) has"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     {
       "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
+      "question": "Which adjective describes food that has a pleasant, gentle level of spice?",
       "options": [
-        "A) No, I don't want it.",
-        "B) I'm fine, thank you.",
-        "C) Stop asking me.",
-        "D) No, not now."
+        "A) Bitter",
+        "B) Sour",
+        "C) Mild",
+        "D) Burnt"
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     {
       "id": 30,
-      "question": "Translate: 'यह खाना बहुत स्वादिष्ट था, धन्यवाद!'",
-      "questionHindi": "Translate: 'यह खाना बहुत स्वादिष्ट था, धन्यवाद!'",
+      "question": "How do you politely call the waiter over from across the room?",
       "options": [
-        "A) The food was very tasty, thanks!",
-        "B) That food was delicious, thank you!",
-        "C) The meal was good, thanks.",
-        "D) Food was nice, thank you."
+        "A) Hey waiter, come fast!",
+        "B) Whistle loudly.",
+        "C) Look here now!",
+        "D) Excuse me, when you have a moment!"
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     }
   ],
   "26": [
     {
       "id": 1,
-      "question": "How do you politely ask for a window seat at the airport check-in counter?",
-      "questionHindi": "एयरपोर्ट चेक-इन काउंटर पर आप विनम्रतापूर्वक विंडो सीट के लिए कैसे पूछेंगे?",
+      "question": "How do you politely request a window seat at the airport check-in counter?",
       "options": [
-        "A) Give me a window seat.",
-        "B) I want a window seat now.",
-        "C) Could I please have a window seat?",
-        "D) Window seat is required."
+        "A) Could I have a window seat, if possible?",
+        "B) Window seat give me.",
+        "C) Put me near window.",
+        "D) I want window only."
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 2,
-      "question": "Which sentence is correct for asking about city transport from the airport?",
-      "questionHindi": "एयरपोर्ट से शहर के परिवहन के बारे में पूछने के लिए कौन सा वाक्य सही है?",
+      "question": "Which question correctly asks about transport from the airport to the city?",
       "options": [
-        "A) Where is city center transport?",
-        "B) What is the transport to city?",
-        "C) How can I get to the city center?",
-        "D) Why I go to city center?"
+        "A) City car how go?",
+        "B) How can I get to the city centre from here?",
+        "C) Where transport city?",
+        "D) Which bus city go?"
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
+      "question": "What do you say at the baggage claim if your suitcase has not arrived?",
       "options": [
-        "A) My bag is finishing.",
-        "B) I lost my bag somewhere.",
-        "C) My luggage has not arrived.",
-        "D) The bag is too late."
+        "A) My bag stolen!",
+        "B) Give my bag fast!",
+        "C) Excuse me, my luggage hasn't arrived yet. Whom should I report this to?",
+        "D) Where luggage go?"
       ],
       "correctIndex": 2
     },
     {
       "id": 4,
-      "question": "How do you ask the hotel receptionist about the Wi-Fi password?",
-      "questionHindi": "होटल रिसेप्शनिस्ट से वाई-फाई पासवर्ड के बारे में आप कैसे पूछेंगे?",
+      "question": "How do you ask a hotel receptionist what time check-out is?",
       "options": [
-        "A) Tell me the Wi-Fi code.",
-        "B) I need internet access now.",
-        "C) What is the Wi-Fi password?",
-        "D) Where is the Wi-Fi?"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
-      "options": [
-        "A) Take me to the hotel now.",
-        "B) Is there a taxi nearby?",
-        "C) Can I get a taxi to this address?",
-        "D) I need a taxi to go home."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 6,
-      "question": "Which question correctly asks for directions to a tourist spot?",
-      "questionHindi": "किसी पर्यटन स्थल के लिए रास्ता पूछने वाला सही प्रश्न कौन सा है?",
-      "options": [
-        "A) How do I go to the museum?",
-        "B) Where is the museum located?",
-        "C) Can you tell me the way to the museum?",
-        "D) All of the above."
+        "A) Leave hotel when?",
+        "B) Out time what?",
+        "C) Room finish time?",
+        "D) What time is check-out tomorrow?"
       ],
       "correctIndex": 3
     },
     {
-      "id": 7,
-      "question": "Fill in the blank: 'Could you ______ me where the platform is?'",
-      "questionHindi": "रिक्त स्थान भरें: 'क्या आप मुझे बता सकते हैं कि प्लेटफॉर्म कहाँ है?'",
+      "id": 5,
+      "question": "How do you politely ask a taxi driver for the fare before starting?",
       "options": [
-        "A) say",
-        "B) speak",
-        "C) tell",
-        "D) talk"
+        "A) Could you tell me roughly how much the fare will be to the railway station?",
+        "B) How much money take?",
+        "C) Tell rupees now.",
+        "D) Station rate fast."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 6,
+      "question": "Which question politely asks for train ticket availability?",
+      "options": [
+        "A) Ticket there or no?",
+        "B) Are there any seats available on the 6 PM express train?",
+        "C) Train seat give me.",
+        "D) 6 PM train empty?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 7,
+      "question": "What do you ask an airline agent when your flight is delayed?",
+      "options": [
+        "A) Why plane slow?",
+        "B) Flight late why?",
+        "C) Could you let me know the updated departure time for this flight?",
+        "D) Fly now please."
       ],
       "correctIndex": 2
     },
     {
       "id": 8,
-      "question": "How do you politely ask for an early check-in at a hotel?",
-      "questionHindi": "होटल में जल्दी चेक-इन के लिए आप विनम्रतापूर्वक कैसे पूछेंगे?",
+      "question": "Which word refers to the official travel document needed to cross international borders?",
       "options": [
-        "A) I want early check-in.",
-        "B) Check me in now.",
-        "C) Can I check in early, please?",
-        "D) Why is my room not ready?"
+        "A) Receipt",
+        "B) Menu",
+        "C) Map",
+        "D) Passport"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
+      "question": "Complete the airport check-in dialogue: Staff: 'May I see your ID?' Traveller: 'Sure, _____.'",
       "options": [
-        "A) यात्रा टिकट",
-        "B) विमान में चढ़ने का परमिट",
-        "C) सामान का रसीद",
-        "D) होटल का पास"
+        "A) here it is",
+        "B) where is it",
+        "C) give me ID",
+        "D) ID not mine"
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     },
     {
       "id": 10,
-      "question": "Which sentence is appropriate when asking for the bill at a restaurant?",
-      "questionHindi": "रेस्तरां में बिल मांगते समय कौन सा वाक्य उचित है?",
+      "question": "Correct the broken phrase: 'Where bus stand?'",
       "options": [
-        "A) Give me the bill.",
-        "B) Can I have the bill, please?",
-        "C) Where is the money?",
-        "D) I want to pay now."
+        "A) Bus stand where is?",
+        "B) Excuse me, where is the nearest bus stand?",
+        "C) Where going bus stand?",
+        "D) Is where bus stand?"
       ],
       "correctIndex": 1
     },
     {
       "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
+      "question": "How do you ask a local guide for top places to visit?",
       "options": [
-        "A) Do you serve breakfast?",
-        "B) Is breakfast included in the rate?",
-        "C) I want free breakfast.",
-        "D) Breakfast is free, right?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) Give me a map.",
-        "B) I need a map.",
-        "C) Could I have a map, please?",
-        "D) Where is the map?"
+        "A) Good places tell.",
+        "B) Scenic spot where?",
+        "C) Which tourist attractions do you recommend visiting here?",
+        "D) Show tourist spots fast."
       ],
       "correctIndex": 2
     },
     {
-      "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
+      "id": 12,
+      "question": "What does 'boarding pass' mean at an airport?",
       "options": [
-        "A) Where am I?",
-        "B) Can you help me? I think I am lost.",
-        "C) Help me find my way.",
-        "D) Where is the police station?"
+        "A) A hotel room key",
+        "B) A restaurant bill",
+        "C) A city street map",
+        "D) The pass showing your gate and seat number to enter the plane"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 13,
+      "question": "Fill in the blank: 'The train to Chennai departs from _____ 5.'",
+      "options": [
+        "A) Platform",
+        "B) Menu",
+        "C) Wallet",
+        "D) Dessert"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 14,
+      "question": "Complete the hotel request: 'I'd like to _____ a single room for two nights, please.'",
+      "options": [
+        "A) booked",
+        "B) book",
+        "C) booking",
+        "D) books"
       ],
       "correctIndex": 1
     },
     {
-      "id": 14,
-      "question": "What is the best way to ask about the train departure time?",
-      "questionHindi": "ट्रेन के छूटने के समय के बारे में पूछने का सबसे अच्छा तरीका क्या है?",
-      "options": [
-        "A) When does the train leave?",
-        "B) Tell me the train time.",
-        "C) Why is the train late?",
-        "D) Is the train coming?"
-      ],
-      "correctIndex": 0
-    },
-    {
       "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
+      "question": "Which phrase politely asks for help finding a hotel?",
       "options": [
-        "A) book",
-        "B) take",
-        "C) give",
-        "D) make"
+        "A) Tell hotel way fast.",
+        "B) Hotel where?",
+        "C) Excuse me, could you help me find this hotel?",
+        "D) You know hotel?"
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
+      "question": "What does 'arrival time' show on a flight schedule?",
       "options": [
-        "A) Are there buses here?",
-        "B) Is there a bus service to the city?",
-        "C) Where do I catch a bus?",
-        "D) All of the above."
+        "A) When you pack your bags",
+        "B) When you buy the ticket",
+        "C) When the plane leaves the origin",
+        "D) When the plane lands at its destination"
       ],
       "correctIndex": 3
     },
     {
       "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
+      "question": "Complete the sentence: 'Do you have any checked _____, or only a cabin bag?'",
       "options": [
-        "A) How much is the fare to the station?",
-        "B) Give me a cheap ride.",
-        "C) I will pay you later.",
-        "D) Is the taxi expensive?"
+        "A) luggage",
+        "B) platforms",
+        "C) menus",
+        "D) waiters"
       ],
       "correctIndex": 0
     },
     {
       "id": 18,
-      "question": "What do you say when you reach the hotel for check-in?",
-      "questionHindi": "चेक-इन के लिए होटल पहुँचने पर आप क्या कहेंगे?",
+      "question": "Fix the error: 'How go to railway station?'",
       "options": [
-        "A) I have a reservation under the name...",
-        "B) I want a room.",
-        "C) Is the hotel open?",
-        "D) Where is my room?"
+        "A) How I go railway station?",
+        "B) How can I get to the railway station?",
+        "C) How going railway station?",
+        "D) Way to station how?"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
+      "question": "Which question asks if a museum is within walking distance?",
       "options": [
-        "A) Would you help me with my bags?",
-        "B) Would I go there?",
-        "C) Would you be there?",
-        "D) I would like a taxi."
+        "A) Far museum yes?",
+        "B) Walking how museum?",
+        "C) Is the museum far from here, or can I walk?",
+        "D) Distance how much museum?"
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
+      "question": "Complete the hotel check-in question: 'Is Wi-Fi _____ in the room?'",
       "options": [
-        "A) I want no noise.",
-        "B) Could I have a quiet room, please?",
-        "C) Make the room quiet.",
-        "D) Is this room noisy?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) हवाई जहाज से उतरना",
-        "B) टिकट दिखाना और सामान जमा करना",
-        "C) सुरक्षा जांच करना",
-        "D) सीट पर बैठना"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
-      "options": [
-        "A) How long is the flight?",
-        "B) When is the flight?",
-        "C) Why is the flight long?",
-        "D) Where is the flight?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) Where is the nearest ATM?",
-        "B) Can you show me an ATM?",
-        "C) I need money, where is an ATM?",
-        "D) All of the above."
+        "A) include",
+        "B) including",
+        "C) includes",
+        "D) included"
       ],
       "correctIndex": 3
     },
     {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
+      "id": 21,
+      "question": "Which friendly expression wishes a friend well before a flight?",
       "options": [
-        "A) keep",
-        "B) take",
-        "C) hold",
-        "D) store"
+        "A) Have a safe journey!",
+        "B) Drive fast!",
+        "C) Come back yesterday!",
+        "D) Don't lose bags!"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 22,
+      "question": "Complete the directions: 'Walk straight ahead and turn _____ at the traffic signal.'",
+      "options": [
+        "A) turned",
+        "B) right",
+        "C) turn",
+        "D) straightly"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 23,
+      "question": "What is a 'return ticket' in travel?",
+      "options": [
+        "A) A cancelled ticket",
+        "B) A luggage tag",
+        "C) A ticket covering both the trip there and the trip back",
+        "D) A boarding pass"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 24,
+      "question": "How do you ask a train attendant when your stop is coming?",
+      "options": [
+        "A) Stop when?",
+        "B) Station time tell.",
+        "C) How long train?",
+        "D) Could you let me know when we reach Agra?"
       ],
       "correctIndex": 3
     },
     {
       "id": 25,
-      "question": "Which is the most polite way to ask a stranger for directions?",
-      "questionHindi": "किसी अजनबी से रास्ता पूछने का सबसे विनम्र तरीका क्या है?",
+      "question": "Complete the sentence: 'I'm looking _____ Gate 12.'",
       "options": [
-        "A) Excuse me, could you tell me the way to...",
-        "B) Hey, where is...",
-        "C) Tell me where to go.",
-        "D) I need directions."
+        "A) for",
+        "B) to",
+        "C) of",
+        "D) with"
       ],
       "correctIndex": 0
     },
     {
       "id": 26,
-      "question": "How do you ask about the hotel checkout time?",
-      "questionHindi": "होटल के चेकआउट समय के बारे में आप कैसे पूछेंगे?",
+      "question": "Fix the error: 'Give me one ticket to Delhi.'",
       "options": [
-        "A) When do I have to leave?",
-        "B) What is the checkout time?",
-        "C) Can I stay longer?",
-        "D) Is checkout at noon?"
+        "A) One ticket Delhi fast.",
+        "B) I'd like to buy one ticket to Delhi, please.",
+        "C) Ticket Delhi give me.",
+        "D) Give one ticket Delhi."
       ],
       "correctIndex": 1
     },
     {
       "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
+      "question": "Which word means 'a small bag worn on your shoulders while travelling'?",
       "options": [
-        "A) I want vegetarian food.",
-        "B) Could I request a vegetarian meal?",
-        "C) Give me a veg meal.",
-        "D) Is the food vegetarian?"
+        "A) Passport",
+        "B) Platform",
+        "C) Backpack",
+        "D) Receipt"
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     {
       "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
+      "question": "Complete the taxi instruction politely: 'Could you drop me _____ the main entrance, please?'",
       "options": [
-        "A) Why is the flight delayed?",
-        "B) Is the flight on time?",
-        "C) How long is the delay?",
-        "D) All of the above."
+        "A) in",
+        "B) of",
+        "C) for",
+        "D) at"
       ],
       "correctIndex": 3
     },
     {
       "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
+      "question": "Which word means 'the final city or place you plan to reach on a trip'?",
       "options": [
-        "A) Can I have a receipt, please?",
-        "B) Give me a bill.",
-        "C) I need a paper.",
-        "D) Where is the receipt?"
+        "A) Destination",
+        "B) Departure",
+        "C) Counter",
+        "D) Luggage"
       ],
       "correctIndex": 0
     },
     {
       "id": 30,
-      "question": "Which phrase is used to ask for a place to sit at a crowded station?",
-      "questionHindi": "भीड़भाड़ वाले स्टेशन पर बैठने की जगह के लिए कौन सा वाक्यांश इस्तेमाल होता है?",
+      "question": "Complete the farewell phrase: 'Enjoy your _____ in Udaipur!'",
       "options": [
-        "A) Is this seat taken?",
-        "B) Can I sit here?",
-        "C) Is this seat free?",
-        "D) All of the above."
+        "A) platform",
+        "B) trip",
+        "C) bill",
+        "D) luggage"
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     }
   ],
   "27": [
     {
       "id": 1,
-      "question": "How do you professionally answer an office phone call?",
-      "questionHindi": "आप ऑफिस का फोन कॉल पेशेवर तरीके से कैसे उठाते हैं?",
+      "question": "How do you answer an official company phone call professionally?",
       "options": [
-        "A) Hello, who is this?",
-        "B) Yeah, what do you want?",
-        "C) Who are you calling?",
-        "D) Good morning, ABC Company, how may I help you?"
+        "A) Who is there?",
+        "B) Speak fast.",
+        "C) Good morning, Sunrise Solutions. How may I help you?",
+        "D) Hello, why calling?"
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 2,
-      "question": "Translate: 'क्या मैं मिस्टर शर्मा से बात कर सकता हूँ?'",
-      "questionHindi": "Translate: 'क्या मैं मिस्टर शर्मा से बात कर सकता हूँ?'",
+      "question": "How do you politely ask to speak with Mr. Sharma on the phone?",
       "options": [
-        "A) Can I talk to Mr. Sharma?",
-        "B) I want to talk to Mr. Sharma.",
-        "C) Will Mr. Sharma talk to me?",
-        "D) Could I speak to Mr. Sharma, please?"
+        "A) Give phone Mr. Sharma.",
+        "B) Sharma come phone.",
+        "C) Where is Sharma?",
+        "D) May I speak to Mr. Sharma, please?"
       ],
       "correctIndex": 3
     },
     {
       "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
+      "question": "How do you introduce yourself clearly when the other person picks up?",
       "options": [
-        "A) Wait here.",
-        "B) Go away.",
-        "C) Stop talking.",
-        "D) Hold on a minute."
+        "A) Hello, this is Vikram speaking.",
+        "B) Myself Vikram phone.",
+        "C) I Vikram talking.",
+        "D) Here Vikram call."
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     },
     {
       "id": 4,
-      "question": "Fill in the blank: 'Could you please _______ your name?'",
-      "questionHindi": "रिक्त स्थान भरें: 'क्या आप कृपया अपना नाम _______ सकते हैं?'",
+      "question": "How do you politely offer to take a message when a colleague is away from their desk?",
       "options": [
-        "A) say",
-        "B) tell",
-        "C) write",
-        "D) spell"
+        "A) He not here, cut call.",
+        "B) She's away from her desk right now. May I take a message?",
+        "C) Call tomorrow yourself.",
+        "D) Tell fast what want."
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
+      "question": "What do you say politely if the mobile network breaks up during a call?",
       "options": [
-        "A) Sorry, you dialed a wrong number.",
-        "B) You called the wrong person.",
-        "C) This is the wrong number.",
-        "D) Sorry, I think you have the wrong number."
+        "A) Your voice broken.",
+        "B) No network bad phone.",
+        "C) Sorry, the signal is weak and your voice is breaking up. Could you repeat that?",
+        "D) I cut call now."
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 6,
-      "question": "What is the polite way to ask someone to repeat what they said?",
-      "questionHindi": "किसी से यह कहने का विनम्र तरीका क्या है कि वे जो उन्होंने कहा उसे दोहराएं?",
+      "question": "How do you politely ask a caller to stay on the line for 15 seconds?",
       "options": [
-        "A) What did you say?",
-        "B) Speak louder.",
-        "C) I didn't hear you.",
-        "D) Could you please repeat that?"
+        "A) Wait!",
+        "B) Stop talking!",
+        "C) Don't move!",
+        "D) Could you please hold for a moment while I check?"
       ],
       "correctIndex": 3
     },
     {
       "id": 7,
-      "question": "How do you leave a message if the person is not available?",
-      "questionHindi": "यदि व्यक्ति उपलब्ध नहीं है तो आप संदेश कैसे छोड़ते हैं?",
+      "question": "How do you confirm an email address or date clearly over the phone?",
       "options": [
-        "A) I will call again.",
-        "B) Tell him to call me.",
-        "C) Could you please take a message?",
-        "D) Why is he not there?"
+        "A) Just to confirm, is our meeting at 3 PM on Thursday?",
+        "B) Say email fast.",
+        "C) Date confirm now.",
+        "D) Meeting 3 PM yes?"
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 8,
-      "question": "Translate: 'मैं बाद में कॉल करूँगा।'",
-      "questionHindi": "Translate: 'मैं बाद में कॉल करूँगा।'",
+      "question": "How do you wrap up a business phone call politely?",
       "options": [
-        "A) I call later.",
-        "B) I am calling later.",
-        "C) I will call back later.",
-        "D) I can call later."
+        "A) Okay, finish.",
+        "B) Thank you for calling. Have a pleasant day ahead!",
+        "C) Call cut now.",
+        "D) Bye fast."
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
+      "question": "Correct the blunt phone question: 'Who are you?'",
       "options": [
-        "A) I want to meet you now.",
-        "B) Come to meet me.",
-        "C) Can we schedule an appointment for tomorrow?",
-        "D) You should meet me."
+        "A) Tell your name.",
+        "B) Who calling me now?",
+        "C) May I ask who's calling, please?",
+        "D) Whose you are?"
       ],
       "correctIndex": 2
     },
     {
       "id": 10,
-      "question": "What do you say when the connection is bad?",
-      "questionHindi": "जब कनेक्शन खराब हो तो आप क्या कहते हैं?",
+      "question": "Correct the broken phrase: 'Call me.'",
       "options": [
-        "A) Your phone is bad.",
-        "B) Stop talking.",
-        "C) I can't hear you clearly.",
-        "D) I am hanging up."
+        "A) Phone me fast.",
+        "B) Return phone.",
+        "C) Calling back me.",
+        "D) Could you please call me back when you're free?"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
+      "question": "What do you say politely when someone calls the wrong number?",
       "options": [
-        "A) Will you call me back?",
-        "B) Why don't you call back?",
-        "C) Can you tell him to call me back?",
-        "D) Please call back."
+        "A) I'm sorry, I think you have the wrong number.",
+        "B) Why dial wrong?",
+        "C) Bad caller cut phone.",
+        "D) No such person ever."
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
+      "question": "Which word means 'putting a call on silent temporarily so the other person hears nothing from your microphone'?",
       "options": [
-        "A) in",
-        "B) at",
-        "C) on",
-        "D) to"
+        "A) Speaker",
+        "B) Mute",
+        "C) Voicemail",
+        "D) Signal"
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
+      "question": "Complete the polite phone request: 'Could you _____ me to the HR department?'",
       "options": [
-        "A) Bye.",
-        "B) I'm done.",
-        "C) Talk to you later, thank you.",
-        "D) See you."
+        "A) speak",
+        "B) hold",
+        "C) connect",
+        "D) callback"
       ],
       "correctIndex": 2
     },
     {
       "id": 14,
-      "question": "Translate: 'मैं आपकी कैसे सहायता कर सकता हूँ?'",
-      "questionHindi": "Translate: 'मैं आपकी कैसे सहायता कर सकता हूँ?'",
+      "question": "Complete the reply when returning a missed call: 'Hi Neha, I saw your missed call and I'm calling you _____.'",
       "options": [
-        "A) What do you want?",
-        "B) Can I help?",
-        "C) How can I help you?",
-        "D) How are you helping?"
+        "A) front",
+        "B) again tomorrow",
+        "C) down",
+        "D) back"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
+      "question": "Fix the error: 'She is not available in this moment.'",
       "options": [
-        "A) Cut the call.",
-        "B) Wait on the phone.",
-        "C) Speak loudly.",
-        "D) Disconnect the call."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) ask",
-        "B) tell",
-        "C) say",
-        "D) speak"
+        "A) She is not available at the moment.",
+        "B) She not available on moment.",
+        "C) She unavailable for moment.",
+        "D) She is not available to the moment."
       ],
       "correctIndex": 0
     },
     {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
+      "id": 16,
+      "question": "What does 'operator' mean on a helpline or company phone switchboard?",
       "options": [
-        "A) Can you talk to Mr. Gupta?",
-        "B) Could you please put me through to Mr. Gupta?",
-        "C) Tell Mr. Gupta to talk.",
-        "D) I want to speak to Mr. Gupta."
+        "A) A broken phone",
+        "B) The person who answers and connects calls to the right extension",
+        "C) A missed message",
+        "D) A SIM card"
       ],
       "correctIndex": 1
+    },
+    {
+      "id": 17,
+      "question": "Complete the promise on a call: 'I'll send you the address _____ WhatsApp right after this call.'",
+      "options": [
+        "A) inside",
+        "B) from",
+        "C) via",
+        "D) into"
+      ],
+      "correctIndex": 2
     },
     {
       "id": 18,
-      "question": "How do you ask someone to call back later?",
-      "questionHindi": "आप किसी से बाद में कॉल करने के लिए कैसे कहते हैं?",
+      "question": "How do you ask a caller politely to spell out a difficult surname?",
       "options": [
-        "A) Don't call me now.",
-        "B) Please call back later.",
-        "C) Call me later.",
-        "D) You call me again."
+        "A) Spell name fast.",
+        "B) Alphabet say now.",
+        "C) How spell you?",
+        "D) Could you please spell your last name for me?"
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
       "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
+      "question": "Complete the sentence: 'I left a _____ because nobody picked up.'",
       "options": [
-        "A) He is not here.",
-        "B) He is currently unavailable.",
-        "C) He is doing work.",
-        "D) He cannot talk."
+        "A) voicemail",
+        "B) speaker",
+        "C) signal",
+        "D) receipt"
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     },
     {
       "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
+      "question": "What do you say when someone asks, 'May I speak to Arjun?' and YOU are Arjun?",
       "options": [
-        "A) Sorry, speak slowly.",
-        "B) Could you please speak a bit slower?",
-        "C) Slow down your voice.",
-        "D) Can you speak quiet?"
+        "A) He is me.",
+        "B) Speaking.",
+        "C) Myself talking.",
+        "D) Yes, I Arjun."
       ],
       "correctIndex": 1
     },
     {
       "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
+      "question": "Fix the error: 'I am not hearing you clearly.' (natural phone phrasing)",
       "options": [
-        "A) Let me repeat that to be sure.",
-        "B) I heard you.",
-        "C) Okay, I know.",
-        "D) Whatever."
+        "A) I not hear.",
+        "B) Hearing no coming.",
+        "C) I can't hear you clearly.",
+        "D) I doesn't hear you."
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
+      "question": "Complete the question: 'Are you _____ to talk for two minutes right now?'",
       "options": [
-        "A) make",
-        "B) do",
-        "C) take",
-        "D) give"
+        "A) busy",
+        "B) hold",
+        "C) missed",
+        "D) free"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 23,
+      "question": "What do you say if you have to end a call politely because a meeting is starting?",
+      "options": [
+        "A) I'm sorry, I have to run into a meeting now. Can I call you back at 5 PM?",
+        "B) Stop talking, meeting now.",
+        "C) Cut phone immediately.",
+        "D) No time for you."
       ],
       "correctIndex": 0
     },
     {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) What is your name?",
-        "B) May I have your name, please?",
-        "C) Tell me your name.",
-        "D) Who are you?"
-      ],
-      "correctIndex": 1
-    },
-    {
       "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
+      "question": "Which phrase refers to a group call with several teammates speaking together?",
       "options": [
-        "A) Call me back.",
-        "B) Could you please ask him to call me back?",
-        "C) Tell him to call.",
-        "D) I need a call back."
+        "A) Missed call",
+        "B) Conference call",
+        "C) Wrong number",
+        "D) Voicemail"
       ],
       "correctIndex": 1
     },
     {
       "id": 25,
-      "question": "What is the correct response to 'Thank you for your help'?",
-      "questionHindi": "'Thank you for your help' का सही उत्तर क्या है?",
+      "question": "Complete the sentence: 'He's currently _____ another call. Would you like to hold?'",
       "options": [
-        "A) You're welcome.",
-        "B) No problem.",
-        "C) It's okay.",
-        "D) Whatever."
+        "A) in",
+        "B) at",
+        "C) on",
+        "D) for"
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 26,
-      "question": "Translate: 'मैं मिस्टर खन्ना की ओर से बोल रहा हूँ।'",
-      "questionHindi": "Translate: 'मैं मिस्टर खन्ना की ओर से बोल रहा हूँ।'",
+      "question": "Fix the mistake: 'Please telling him I called.'",
       "options": [
-        "A) I am speaking for Mr. Khanna.",
-        "B) I am calling on behalf of Mr. Khanna.",
-        "C) Mr. Khanna is calling.",
-        "D) I speak as Mr. Khanna."
+        "A) Please told him I called.",
+        "B) Please tells him I called.",
+        "C) Please to tell him I called.",
+        "D) Please tell him I called."
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
       "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
+      "question": "Which word refers to the saved list of people's names and phone numbers on your mobile?",
       "options": [
-        "A) This is Amit speaking.",
-        "B) I am Amit.",
-        "C) My name is Amit.",
-        "D) It's Amit."
+        "A) Contacts",
+        "B) Platform",
+        "C) Luggage",
+        "D) Menu"
       ],
       "correctIndex": 0
     },
     {
       "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
+      "question": "Complete the polite phone appointment request: 'I'd like to _____ an appointment with Dr. Mehta for Friday.'",
       "options": [
-        "A) pass",
-        "B) give",
-        "C) take",
-        "D) bring"
+        "A) booked",
+        "B) schedule",
+        "C) scheduling",
+        "D) schedules"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     {
       "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
+      "question": "Complete the polite response: 'Thank you for holding.' -> '_____.'",
       "options": [
-        "A) Are you free now?",
-        "B) Are you busy?",
-        "C) Can you talk?",
-        "D) Are you empty?"
+        "A) Why late?",
+        "B) Hurry up.",
+        "C) No problem at all.",
+        "D) Don't hold again."
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 30,
-      "question": "What do you say when you have reached the wrong number?",
-      "questionHindi": "जब आप गलत नंबर पर पहुँच जाते हैं तो आप क्या कहते हैं?",
+      "question": "Which sentence asks politely for someone's mobile number?",
       "options": [
-        "A) Oh, sorry, I have the wrong number.",
-        "B) Who is this?",
-        "C) You gave me the wrong number.",
-        "D) Hang up."
+        "A) Phone number give.",
+        "B) What number yours?",
+        "C) Tell mobile digits fast.",
+        "D) Could I have your phone number, please?"
       ],
-      "correctIndex": 0
+      "correctIndex": 3
     }
   ],
   "28": [
     {
       "id": 1,
-      "question": "How do you introduce yourself when the interviewer says, 'Tell me about yourself'?",
-      "questionHindi": "जब इंटरव्यू लेने वाला कहता है 'अपने बारे में बताएं', तो आप अपना परिचय कैसे देते हैं?",
+      "question": "How do you respond confidently when an interviewer says, 'Tell me about yourself'?",
       "options": [
-        "A) I am a person who likes to eat food.",
-        "B) My name is John and I live in Delhi.",
-        "C) I don't know what to say.",
-        "D) I have completed my degree and have a passion for marketing."
+        "A) Certainly. I am an engineering graduate with three years of experience in quality assurance.",
+        "B) My life is long story.",
+        "C) You read my paper.",
+        "D) Nothing much, I want job."
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     },
     {
       "id": 2,
-      "question": "Which sentence correctly uses mixed tenses to describe your experience?",
-      "questionHindi": "अपने अनुभव का वर्णन करने के लिए कौन सा वाक्य मिश्रित काल (mixed tenses) का सही उपयोग करता है?",
+      "question": "Which sentence uses mixed tenses properly to describe education and current experience?",
       "options": [
-        "A) I work here for two years and I will leave soon.",
-        "B) I worked here and I will work here.",
-        "C) I am work here for two years.",
-        "D) I have been working here for two years and I am learning a lot."
+        "A) I graduate in 2021 and working here since 2022.",
+        "B) I graduated in 2021, and I have worked as an analyst for three years.",
+        "C) I am graduate in 2021 and work since 2022.",
+        "D) I have graduated in 2021 and worked now."
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
+      "question": "How do you explain a professional strength convincingly with an example?",
       "options": [
-        "A) I am very lazy.",
-        "B) I don't have any weaknesses.",
-        "C) I am bad at everything.",
-        "D) I sometimes struggle with public speaking, so I have joined a club to improve."
+        "A) I am strong person.",
+        "B) My strength is everything.",
+        "C) My biggest strength is problem-solving; last year I streamlined our team's reporting process.",
+        "D) I have no weaknesses only strength."
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 4,
-      "question": "Translate: 'मेरी सबसे बड़ी ताकत मेरी समस्या सुलझाने की क्षमता है।'",
-      "questionHindi": "मेरी सबसे बड़ी ताकत मेरी समस्या सुलझाने की क्षमता है।",
+      "question": "How do you talk about a weakness honestly while showing self-improvement?",
       "options": [
-        "A) I have a big strength in solving problems.",
-        "B) My strength is that I solve problems.",
-        "C) I am strong at solving problems.",
-        "D) My biggest strength is my problem-solving ability."
+        "A) I am always lazy.",
+        "B) I hate deadlines.",
+        "C) I have zero flaws.",
+        "D) I used to feel nervous during presentations, so I joined a speaking club and now practice weekly."
       ],
       "correctIndex": 3
     },
     {
       "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
+      "question": "How do you politely answer 'Why do you want to work with our company?'",
       "options": [
-        "A) I want a lot of money.",
-        "B) I will quit after one year.",
-        "C) I don't have any goals.",
-        "D) I hope to contribute to your company while growing my skills."
+        "A) I admire your company's focus on innovation, and my skills match this role well.",
+        "B) Because I need salary fast.",
+        "C) Give me job anywhere.",
+        "D) Your office is near my home only."
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     },
     {
       "id": 6,
-      "question": "Complete the sentence: 'I ________ a challenging situation at college when I had to lead a team.'",
-      "questionHindi": "वाक्य पूरा करें: 'I ________ a challenging situation at college when I had to lead a team.'",
+      "question": "Correct the mistake: 'I have three year experience in accounting.'",
       "options": [
-        "A) am face",
-        "B) will face",
-        "C) am facing",
-        "D) faced"
+        "A) I has three years experience.",
+        "B) I have three years of experience in accounting.",
+        "C) I am having three year experience.",
+        "D) Three year experience I have."
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 7,
-      "question": "How would you ask about the salary expectations professionally?",
-      "questionHindi": "आप वेतन की उम्मीदों के बारे में पेशेवर तरीके से कैसे पूछेंगे?",
+      "question": "Correct the mistake: 'I am a MBA graduate.'",
       "options": [
-        "A) How much will you pay me?",
-        "B) Can you tell me the salary?",
-        "C) Could you please clarify the salary range for this position?",
-        "D) I want a high salary."
+        "A) I am MBA graduate.",
+        "B) I am graduate MBA.",
+        "C) I am an MBA graduate.",
+        "D) I graduated an MBA."
       ],
       "correctIndex": 2
     },
     {
       "id": 8,
-      "question": "Translate: 'क्या आप मुझे बता सकते हैं कि इस भूमिका में आपकी क्या अपेक्षाएं हैं?'",
-      "questionHindi": "क्या आप मुझे बता सकते हैं कि इस भूमिका में आपकी क्या अपेक्षाएं हैं?",
+      "question": "What thoughtful question can a candidate ask at the end of a job interview?",
       "options": [
-        "A) Do you expect from me in this role?",
-        "B) What is your expectation?",
-        "C) Can you tell me what are your expectations in this role?",
-        "D) Tell me your expectations."
+        "A) When is salary day and holidays?",
+        "B) Can I come late sometimes?",
+        "C) Did I get selected right now?",
+        "D) What does a typical week look like for someone in this role?"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
+      "question": "Complete the polite answer about future growth: 'In five years, I see myself _____ into a team lead role.'",
       "options": [
-        "A) might",
-        "B) shall",
-        "C) would",
-        "D) could"
+        "A) growing",
+        "B) grew",
+        "C) grows",
+        "D) grow"
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 10,
-      "question": "What is the best way to close an interview?",
-      "questionHindi": "इंटरव्यू खत्म करने का सबसे अच्छा तरीका क्या है?",
+      "question": "Fix the tense error: 'I work in this company since 2021.'",
       "options": [
-        "A) Okay, bye.",
-        "B) When will I get the money?",
-        "C) Thank you for your time; I look forward to hearing from you.",
-        "D) I am going now."
+        "A) I working in this company since 2021.",
+        "B) I have worked in this company since 2021.",
+        "C) I am work here since 2021.",
+        "D) I was worked here since 2021."
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
+      "question": "Which word refers to working smoothly with colleagues toward a shared target?",
       "options": [
-        "A) completing",
-        "B) complete",
-        "C) completed",
-        "D) completes"
+        "A) Salary",
+        "B) Weakness",
+        "C) Teamwork",
+        "D) Hesitation"
       ],
       "correctIndex": 2
     },
     {
       "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
+      "question": "How do you greet the interviewer when entering the room or joining the video call?",
       "options": [
-        "A) I want to improve my skills.",
-        "B) I am waiting to improve skills.",
-        "C) I am eager to improve my skills further.",
-        "D) I will improve my skills."
+        "A) Hi buddy!",
+        "B) Start interview.",
+        "C) Sit down please.",
+        "D) Good morning! Thank you for inviting me today."
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
+      "question": "Complete the sentence: 'I can _____ calmly under tight deadlines.'",
       "options": [
-        "A) I was a student and I am a student.",
-        "B) I work on projects.",
-        "C) I worked on a project last year, and now I am applying those skills.",
-        "D) I will work on projects."
+        "A) work",
+        "B) working",
+        "C) worked",
+        "D) works"
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 14,
-      "question": "Choose the professional word for 'काम करने का अनुभव'.",
-      "questionHindi": "'काम करने का अनुभव' के लिए पेशेवर शब्द चुनें।",
+      "question": "Which phrase politely summarizes what you learned at a previous company?",
       "options": [
-        "A) Job work",
-        "B) Doing work",
-        "C) Work experience",
-        "D) Job life"
+        "A) My past job boring.",
+        "B) From my previous experience, I developed strong client communication skills.",
+        "C) Before job I did.",
+        "D) Experience I have lot."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 15,
+      "question": "What does 'CV / Resume' mean?",
+      "options": [
+        "A) An office lunch pass",
+        "B) A travel ticket",
+        "C) A written summary of your education, skills, and job history",
+        "D) A monthly bill"
       ],
       "correctIndex": 2
     },
     {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) I am good at team work.",
-        "B) My key strength is my ability to work well in a team.",
-        "C) I like working with a team.",
-        "D) Team work is my strength."
-      ],
-      "correctIndex": 1
-    },
-    {
       "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
+      "question": "Complete the statement: 'I am confident that my skills will _____ positively to your team.'",
       "options": [
-        "A) What do you want to do?",
-        "B) Where do you see yourself in five years?",
-        "C) Are you rich?",
-        "D) Do you like this job?"
+        "A) contributing",
+        "B) contributed",
+        "C) contributes",
+        "D) contribute"
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
       "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
+      "question": "How do you politely ask the interviewer to repeat a question you didn't catch?",
       "options": [
-        "A) I was solving a hard situation.",
-        "B) I solved a tough situation smartly.",
-        "C) I will solve a tough situation.",
-        "D) I am solving a situation."
+        "A) Excuse me, could you please repeat that question?",
+        "B) Say again!",
+        "C) What you ask?",
+        "D) Speak louder fast."
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     },
     {
       "id": 18,
-      "question": "Fill in the blank: 'I am ________ to join a company that values innovation.'",
-      "questionHindi": "खाली स्थान भरें: 'I am ________ to join a company that values innovation.'",
+      "question": "Complete the sentence: 'During college, I _____ a student volunteer club of twenty members.'",
       "options": [
-        "A) exciting",
-        "B) excited",
-        "C) excite",
-        "D) excitement"
+        "A) lead",
+        "B) led",
+        "C) leading",
+        "D) leads"
       ],
       "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
+      "question": "Which polite closing shows professionalism as the interview finishes?",
       "options": [
-        "A) I wait for instructions.",
-        "B) I take initiative to solve problems.",
-        "C) I do only what I am told.",
-        "D) I don't like to work."
+        "A) Tell result fast.",
+        "B) Okay bye.",
+        "C) Thank you for your time. I look forward to hearing from you.",
+        "D) Call me tonight."
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     {
       "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
+      "question": "Which word means 'something important you successfully accomplished at work or university'?",
       "options": [
-        "A) Do you have any questions for me?",
-        "B) Have you questions for me?",
-        "C) Are there questions for me?",
-        "D) Will you ask me?"
+        "A) Salary",
+        "B) Delay",
+        "C) Mistake",
+        "D) Achievement"
       ],
-      "correctIndex": 0
+      "correctIndex": 3
     },
     {
       "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
+      "question": "Complete the sentence: 'I am a quick _____ and enjoy mastering new software tools.'",
       "options": [
-        "A) manage",
-        "B) managed",
-        "C) am managing",
-        "D) will manage"
+        "A) learner",
+        "B) learn",
+        "C) learned",
+        "D) learning"
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     },
     {
       "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
+      "question": "Fix the error: 'My name Sanjay.'",
       "options": [
-        "A) Talk about a real skill gap and how you are fixing it.",
-        "B) Say you have no weaknesses.",
-        "C) Tell them you are a perfectionist.",
-        "D) Blame others for your mistakes."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
-      "options": [
-        "A) Hey, what's up?",
-        "B) Good morning, thank you for having me today.",
-        "C) Hi there.",
-        "D) Yo, how are you?"
+        "A) Me name Sanjay.",
+        "B) My name is Sanjay.",
+        "C) Myself Sanjay is.",
+        "D) Name mine Sanjay."
       ],
       "correctIndex": 1
     },
     {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
+      "id": 23,
+      "question": "Complete the answer about why they should hire you: 'I am reliable, detail-oriented, and _____ to take on new responsibilities.'",
       "options": [
-        "A) I am thankful for this opportunity.",
-        "B) I am happy for this chance.",
-        "C) I like this opportunity.",
-        "D) This is a good opportunity."
+        "A) refuse",
+        "B) afraid",
+        "C) eager",
+        "D) lazy"
       ],
-      "correctIndex": 0
+      "correctIndex": 2
+    },
+    {
+      "id": 24,
+      "question": "Which word refers to your formal school and university background?",
+      "options": [
+        "A) Salary",
+        "B) Vacation",
+        "C) Traffic",
+        "D) Education"
+      ],
+      "correctIndex": 3
     },
     {
       "id": 25,
-      "question": "Fill in the blank: 'I ________ my skills by attending regular workshops.'",
-      "questionHindi": "खाली स्थान भरें: 'I ________ my skills by attending regular workshops.'",
+      "question": "Complete the sentence: 'I completed a six-month _____ programme in digital marketing.'",
       "options": [
-        "A) am enhancing",
-        "B) enhanced",
-        "C) will enhance",
-        "D) enhances"
+        "A) certification",
+        "B) certify",
+        "C) certifiedly",
+        "D) certificate is"
       ],
       "correctIndex": 0
     },
     {
       "id": 26,
-      "question": "Which tense is used to talk about your current role?",
-      "questionHindi": "आपकी वर्तमान भूमिका के बारे में बात करने के लिए किस काल का उपयोग किया जाता है?",
+      "question": "Which phrase politely introduces an explanation of a gap on your resume?",
       "options": [
-        "A) Past simple",
-        "B) Present simple or continuous",
-        "C) Future perfect",
-        "D) Past perfect"
+        "A) None of your business.",
+        "B) Let me explain—during that year, I cared for a family member while completing online courses.",
+        "C) I didn't want work.",
+        "D) Stop asking about gap."
       ],
       "correctIndex": 1
     },
     {
       "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
+      "question": "Fix the error: 'I want job in your company.'",
       "options": [
-        "A) I am always ready to learn new things.",
-        "B) I like learning.",
-        "C) I will learn new things.",
-        "D) I am learning."
+        "A) Give job me.",
+        "B) I wanting job here.",
+        "C) I would like to join your company and contribute to this role.",
+        "D) Job need me."
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
+      "question": "Complete the sentence: 'It was a pleasure _____ with your team today.'",
       "options": [
-        "A) Collaborative",
-        "B) Individualistic",
-        "C) Aggressive",
-        "D) Passive"
+        "A) speak",
+        "B) spoke",
+        "C) speaks",
+        "D) speaking"
       ],
-      "correctIndex": 0
+      "correctIndex": 3
     },
     {
       "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
+      "question": "Which word means 'the monthly pay and financial benefits for a job'?",
       "options": [
-        "A) I am very interested in working with this company.",
-        "B) I like working here.",
-        "C) I want to work with you.",
-        "D) I am interested in the company."
+        "A) Salary",
+        "B) Resume",
+        "C) Qualification",
+        "D) Leadership"
       ],
       "correctIndex": 0
     },
     {
       "id": 30,
-      "question": "Complete the sentence: 'Could you ________ tell me more about the team culture?'",
-      "questionHindi": "वाक्य पूरा करें: 'Could you ________ tell me more about the team culture?'",
+      "question": "Complete the sentence: 'Thank you very much for this _____.'",
       "options": [
-        "A) please",
-        "B) kindly",
-        "C) maybe",
-        "D) also"
+        "A) delay",
+        "B) opportunity",
+        "C) complaint",
+        "D) weakness"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     }
   ],
   "29": [
     {
       "id": 1,
-      "question": "Choose the best translation for: 'क्या हम कल सुबह की बैठक को फिर से शेड्यूल कर सकते हैं?'",
-      "questionHindi": "इस वाक्य का सबसे अच्छा अनुवाद चुनें: 'क्या हम कल सुबह की बैठक को फिर से शेड्यूल कर सकते हैं?'",
+      "question": "How do you politely ask to move tomorrow's morning meeting to another time?",
       "options": [
-        "A) Will we rescheduling tomorrow morning meeting?",
-        "B) Can we schedule again tomorrow morning meetings?",
-        "C) Do we reschedule tomorrow morning's meeting?",
-        "D) Can we reschedule tomorrow morning's meeting?"
+        "A) Cancel meeting tomorrow!",
+        "B) Change meeting time fast.",
+        "C) Could we reschedule tomorrow morning's meeting to the afternoon?",
+        "D) Morning meeting no."
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 2,
-      "question": "Which phrase is most professional for giving a project update?",
-      "questionHindi": "प्रोजेक्ट अपडेट देने के लिए कौन सा वाक्यांश सबसे अधिक पेशेवर है?",
+      "question": "Which professional sentence gives a clear three-tense project status update?",
       "options": [
-        "A) I am doing the work now.",
-        "B) I finished some things but not all things yet.",
-        "C) Everything is okay with the project.",
-        "D) The project is currently on track and meeting all milestones."
+        "A) Report done, slide doing, tomorrow finish.",
+        "B) I complete report, working slides, finish later.",
+        "C) Report is finishing by me soon.",
+        "D) I've completed the data analysis, I'm currently preparing the slides, and I'll send everything by 5 PM."
       ],
       "correctIndex": 3
     },
     {
       "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
+      "question": "How do you politely disagree with a teammate's proposal and suggest an alternative?",
       "options": [
-        "A) I am agree to your propose, but we must thinking about budget.",
-        "B) I agree with your proposal, but we needing to consider budget.",
-        "C) I agreed with your proposal, but we need considering the budget.",
-        "D) I agree with your proposal, but we need to consider the budget."
+        "A) That's an interesting point, though another option might be launching a smaller pilot first.",
+        "B) Your idea won't work at all.",
+        "C) Bad plan, listen to me.",
+        "D) Wrong thinking."
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     },
     {
       "id": 4,
-      "question": "Complete the sentence: 'Could you please _______ me the latest report by EOD?'",
-      "questionHindi": "वाक्य पूरा करें: 'क्या आप कृपया मुझे ईओडी (दिन के अंत) तक नवीनतम रिपोर्ट _______ कर सकते हैं?'",
+      "question": "How do you politely follow up with a partner on an overdue task?",
       "options": [
-        "A) forwarding",
-        "B) forwards",
-        "C) forwarded",
-        "D) forward"
+        "A) Why haven't you sent it yet?!",
+        "B) Hi Aman, just following up politely on the proposal—do you have an update?",
+        "C) Send file immediately!",
+        "D) You always forget deadlines."
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
+      "question": "What do you say to encourage a quiet teammate to share their opinion in a meeting?",
       "options": [
-        "A) Your idea is wrong.",
-        "B) I don't like what you said.",
-        "C) I disagree because I am right.",
-        "D) I see your point, however, I have a different perspective."
+        "A) Why are you silent?",
+        "B) Speak fast!",
+        "C) Priya, we'd love to hear your thoughts on this.",
+        "D) Say something now."
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 6,
-      "question": "Translate: 'हमें इस प्रोजेक्ट को शुक्रवार तक पूरा करना होगा।'",
-      "questionHindi": "अनुवाद करें: 'हमें इस प्रोजेक्ट को शुक्रवार तक पूरा करना होगा।'",
+      "question": "How do you respond professionally when your manager gives constructive feedback?",
       "options": [
-        "A) We should finished this project by Friday.",
-        "B) We are complete this project until Friday.",
-        "C) We must complete this project by Friday.",
-        "D) We have to completing this project by Friday."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 7,
-      "question": "Which WH-question is correct for asking about a deadline?",
-      "questionHindi": "समय सीमा (deadline) के बारे में पूछने के लिए कौन सा WH-प्रश्न सही है?",
-      "options": [
-        "A) Who is the deadline for this task?",
-        "B) Where is the deadline for this task?",
-        "C) When is the deadline for this task?",
-        "D) Why is the deadline for this task?"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 8,
-      "question": "Choose the correct professional closing for an email.",
-      "questionHindi": "ईमेल के लिए सही पेशेवर समापन (closing) चुनें।",
-      "options": [
-        "A) Bye bye,",
-        "B) Thanks for everything,",
-        "C) See you soon,",
-        "D) Best regards,"
+        "A) That's not my fault.",
+        "B) You are too strict.",
+        "C) Why blame me?",
+        "D) Thank you for the feedback. I will apply those changes right away."
       ],
       "correctIndex": 3
     },
     {
-      "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
+      "id": 7,
+      "question": "Correct the blunt office demand: 'Send report fast.'",
       "options": [
-        "A) Can you helping me with this task?",
-        "B) Will you assisted me in this task?",
-        "C) Could you please assist me with this task?",
-        "D) Do you assist me with this task?"
+        "A) Could you please send the report as soon as possible?",
+        "B) Report send quick.",
+        "C) Give report fast now.",
+        "D) Send report fastly."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 8,
+      "question": "Complete the email promise: 'I'll _____ you once the client approves the design.'",
+      "options": [
+        "A) updating",
+        "B) update",
+        "C) updated",
+        "D) updates"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 9,
+      "question": "Complete the polite request: 'Could you please attach the Excel sheet _____ your email?'",
+      "options": [
+        "A) in",
+        "B) on",
+        "C) to",
+        "D) for"
       ],
       "correctIndex": 2
     },
     {
       "id": 10,
-      "question": "How do you respond professionally to constructive feedback?",
-      "questionHindi": "आप रचनात्मक फीडबैक (constructive feedback) पर पेशेवर रूप से कैसे प्रतिक्रिया देते हैं?",
+      "question": "What does 'ASAP' stand for in workplace messages?",
       "options": [
-        "A) I will try to do better next time.",
-        "B) Thank you for the feedback; I will work on these areas.",
-        "C) It was not my fault.",
-        "D) I don't agree with your feedback."
+        "A) Always Stay At Post",
+        "B) After Some Afternoon Plans",
+        "C) All Staff Are Present",
+        "D) As Soon As Possible"
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
       "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
+      "question": "Complete the workplace offer: 'I'll take _____ of sending the invites to all clients.'",
       "options": [
-        "A) looking",
+        "A) care",
         "B) look",
-        "C) looked",
-        "D) looks"
+        "C) mind",
+        "D) help"
       ],
       "correctIndex": 0
     },
     {
       "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
+      "question": "Which word refers to helpful comments given to improve someone's work?",
       "options": [
-        "A) I am in a call now, can I call you later?",
-        "B) I am on a call right now; may I call you back later?",
-        "C) I was on a call, can I call you back?",
-        "D) I am on call now, will I call you later?"
+        "A) Deadline",
+        "B) Feedback",
+        "C) Ticket",
+        "D) Luggage"
       ],
       "correctIndex": 1
     },
     {
       "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
+      "question": "Fix the error: 'We making good progress on the software release.'",
       "options": [
-        "A) Must",
-        "B) Would",
-        "C) Should",
-        "D) Will"
+        "A) We is making good progress.",
+        "B) We making well progress.",
+        "C) We are making good progress on the software release.",
+        "D) We make good progressing."
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     {
       "id": 14,
-      "question": "Translate: 'प्रस्तुति (presentation) दोपहर 2 बजे शुरू होगी।'",
-      "questionHindi": "अनुवाद करें: 'प्रस्तुति (presentation) दोपहर 2 बजे शुरू होगी।'",
+      "question": "How do you open a morning team meeting smoothly?",
       "options": [
-        "A) The presentation will start at 2 PM.",
-        "B) The presentation starts on 2 PM.",
-        "C) The presentation shall starting at 2 PM.",
-        "D) The presentation will starting at 2 PM."
+        "A) Quiet everyone!",
+        "B) Sit and listen.",
+        "C) Time waste stop.",
+        "D) Good morning, everyone. Let's get started with today's agenda."
       ],
-      "correctIndex": 0
+      "correctIndex": 3
     },
     {
       "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
+      "question": "Which word means 'the different sections inside a large company, such as HR, Sales, and Finance'?",
       "options": [
-        "A) I don't understand.",
-        "B) What did you say?",
-        "C) Could you please clarify what you meant by that?",
-        "D) Say it again."
+        "A) Departments",
+        "B) Passengers",
+        "C) Beverages",
+        "D) Waiters"
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
+      "question": "Complete the collaboration phrase: 'Let's work _____ to meet Friday's deadline.'",
       "options": [
-        "A) We need to focus on teamwork.",
-        "B) We needing to focus on teamwork.",
-        "C) We needs to focusing on teamwork.",
-        "D) We need focusing on teamwork."
+        "A) single",
+        "B) together",
+        "C) alone",
+        "D) away"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     {
       "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
+      "question": "Fix the tense error: 'I have just complete the monthly summary.'",
       "options": [
-        "A) inform",
-        "B) informed",
-        "C) informing",
-        "D) informs"
+        "A) I just complete the summary.",
+        "B) I have just completing the summary.",
+        "C) I have just completed the monthly summary.",
+        "D) I completed just now it."
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     {
       "id": 18,
-      "question": "Translate: 'क्या आप मुझे इस ईमेल का जवाब देने में मदद कर सकते हैं?'",
-      "questionHindi": "अनुवाद करें: 'क्या आप मुझे इस ईमेल का जवाब देने में मदद कर सकते हैं?'",
+      "question": "What polite phrase tells a client you will investigate their question and reply soon?",
       "options": [
-        "A) Can you help me for replying this email?",
-        "B) Could you help me in reply this email?",
-        "C) Could you help me respond to this email?",
-        "D) Will you help me responding this email?"
+        "A) Don't call me again.",
+        "B) Wait forever.",
+        "C) Ask Google.",
+        "D) I'll check with my team and get back to you shortly."
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
+      "question": "Complete the sentence: '_____ to the project schedule, testing begins next Monday.'",
       "options": [
-        "A) Late",
-        "B) Punctual",
-        "C) Slow",
-        "D) Quick"
+        "A) According",
+        "B) Because",
+        "C) Inside",
+        "D) Around"
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     },
     {
       "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
+      "question": "How do you delegate a task politely to a junior colleague?",
       "options": [
-        "A) I am responsible for this project.",
-        "B) I am responsibility for this project.",
-        "C) I have responsible for this project.",
-        "D) I am responsible of this project."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
-      "options": [
-        "A) schedule",
-        "B) scheduling",
-        "C) scheduled",
-        "D) schedules"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
-      "options": [
-        "A) Sorry for late.",
-        "B) I am sorry for the delay.",
-        "C) Apologize for delay.",
-        "D) Sorry for delaying."
+        "A) Do this work fast!",
+        "B) Could you please handle the slide formatting while I prepare the data?",
+        "C) Format slides now.",
+        "D) Why haven't you done slides?"
       ],
       "correctIndex": 1
     },
     {
-      "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
+      "id": 21,
+      "question": "Which word means 'the fixed time and date by which a task must be finished'?",
       "options": [
-        "A) Listen to my idea.",
-        "B) I want to say something.",
-        "C) I would like to propose an idea.",
-        "D) My idea is the best."
+        "A) Menu",
+        "B) Vacation",
+        "C) Deadline",
+        "D) Passport"
       ],
       "correctIndex": 2
     },
     {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
+      "id": 22,
+      "question": "Complete the meeting wrap-up: 'Thank you all for joining today. Let's keep each other _____.'",
       "options": [
-        "A) Please keeping me updated.",
-        "B) Please keep me updated.",
-        "C) Please keep me update.",
-        "D) Please kept me updated."
+        "A) updating",
+        "B) update",
+        "C) updates",
+        "D) updated"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 23,
+      "question": "Which response politely approves a coworker's idea?",
+      "options": [
+        "A) That's a great idea—let's go ahead with it.",
+        "B) Idea okayish.",
+        "C) No other choice.",
+        "D) Fine, whatever."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 24,
+      "question": "Complete the sentence: 'I'm having trouble _____ the sales chart; could you take a quick look?'",
+      "options": [
+        "A) format",
+        "B) formatting",
+        "C) formatted",
+        "D) formats"
       ],
       "correctIndex": 1
     },
     {
       "id": 25,
-      "question": "Choose the correct sentence for delegating a task.",
-      "questionHindi": "किसी कार्य को सौंपने (delegate) के लिए सही वाक्य चुनें।",
+      "question": "Which word means 'a person or organisation that pays for professional work or services'?",
       "options": [
-        "A) You do this work now.",
-        "B) I am giving you this work.",
-        "C) I would like you to take the lead on this task.",
-        "D) Take this work and finish it."
+        "A) Cashier",
+        "B) Driver",
+        "C) Client",
+        "D) Tourist"
       ],
       "correctIndex": 2
     },
     {
       "id": 26,
-      "question": "Translate: 'क्या आप इस बिंदु को फिर से समझा सकते हैं?'",
-      "questionHindi": "अनुवाद करें: 'क्या आप इस बिंदु को फिर से समझा सकते हैं?'",
+      "question": "Fix the error: 'Please sending me the invoice before 4 PM.'",
       "options": [
-        "A) Can you explain this point again?",
-        "B) Could you please explain this point again?",
-        "C) Will you explaining this point again?",
-        "D) Do you explain this point again?"
+        "A) Please sent me the invoice.",
+        "B) Please sends me the invoice.",
+        "C) Please to send me the invoice.",
+        "D) Please send me the invoice before 4 PM."
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
       "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
+      "question": "How do you ask politely to clarify a point during a presentation?",
       "options": [
-        "A) meet",
-        "B) meeting",
-        "C) met",
-        "D) meets"
+        "A) Excuse me, could you clarify the timeline for Phase 2?",
+        "B) Stop talking, explain!",
+        "C) What timeline?!",
+        "D) Slide is confusing."
       ],
       "correctIndex": 0
     },
     {
       "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
+      "question": "Complete the sentence: 'We are expecting the client's final _____ this afternoon.'",
       "options": [
-        "A) He is a very good team player.",
-        "B) He is very good teams player.",
-        "C) He was a very good team player.",
-        "D) He is a goodly team player."
+        "A) approve",
+        "B) approval",
+        "C) approving",
+        "D) approved"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     {
       "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
+      "question": "Which phrase introduces a quick summary before closing a presentation?",
       "options": [
-        "A) I am starting now.",
-        "B) Look at the screen.",
-        "C) Thank you all for coming; today I will discuss...",
-        "D) Hello, I am here."
+        "A) Wait yesterday...",
+        "B) Forget everything...",
+        "C) To wrap up, here are our three key takeaways.",
+        "D) Start from zero..."
       ],
       "correctIndex": 2
     },
     {
       "id": 30,
-      "question": "Translate: 'मैं इस बारे में सोचूंगा और आपको बताऊंगा।'",
-      "questionHindi": "अनुवाद करें: 'मैं इस बारे में सोचूंगा और आपको बताऊंगा।'",
+      "question": "Complete the polite email sign-off: 'Thank you for your continued _____.'",
       "options": [
-        "A) I will think about it and let you know.",
-        "B) I am thinking about it and tell you.",
-        "C) I will thought about it and let you know.",
-        "D) I think about it and will tell you."
+        "A) complain",
+        "B) delay",
+        "C) hesitate",
+        "D) support"
       ],
-      "correctIndex": 0
+      "correctIndex": 3
     }
   ],
   "30": [
     {
       "id": 1,
-      "question": "How do you introduce yourself to a new client at a networking event?",
-      "questionHindi": "नेटवर्किंग इवेंट में आप एक नए क्लाइंट को अपना परिचय कैसे देते हैं?",
+      "question": "How do you introduce yourself warmly to a new contact at a networking event?",
       "options": [
-        "A) Hi, I am Rahul. Nice to meet you.",
-        "B) Give me your card.",
-        "C) Where do you work?",
-        "D) Who are you?"
+        "A) Hi! I'm Kunal, and I work in digital marketing. Lovely to meet you!",
+        "B) Tell your job fast.",
+        "C) Myself Kunal marketing.",
+        "D) Who are you here?"
       ],
       "correctIndex": 0
     },
     {
       "id": 2,
-      "question": "Which phrase is best to initiate small talk in a professional conversation?",
-      "questionHindi": "व्यावसायिक बातचीत (conversation) में अनौपचारिक बातचीत शुरू करने के लिए कौन सा वाक्यांश सबसे अच्छा है?",
+      "question": "Which natural small-talk opener works well at a conference coffee break?",
       "options": [
-        "A) How are you enjoying the event so far?",
-        "B) I am bored here.",
-        "C) Why are you here?",
-        "D) What is your salary?"
+        "A) What is your salary?",
+        "B) Have you been enjoying the sessions so far today?",
+        "C) Why are you standing here?",
+        "D) Coffee is bad."
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     {
       "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
+      "question": "How do you ask a potential client politely about their main business goals?",
       "options": [
-        "A) I have been working in this industry for five years.",
-        "B) I am working here five years.",
-        "C) I worked here for five years.",
-        "D) I work in this industry for five years."
+        "A) Tell company problems.",
+        "B) Money how much make?",
+        "C) What priorities is your team focusing on this quarter?",
+        "D) Why need help?"
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 4,
-      "question": "Which question helps you understand a client's business challenges?",
-      "questionHindi": "क्लाइंट की व्यावसायिक चुनौतियों को समझने के लिए कौन सा प्रश्न सहायक है?",
+      "question": "Which phrase smoothly adds a clarifying detail in conversation: 'Actually, I've _____ finished that task.'?",
       "options": [
-        "A) What are your biggest priorities this year?",
-        "B) Do you like coffee?",
-        "C) How much money do you have?",
-        "D) Are you tired?"
+        "A) yet",
+        "B) still",
+        "C) tomorrow",
+        "D) already"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 5,
+      "question": "How do you transition politely from small talk into a business topic?",
+      "options": [
+        "A) By the way, I'd love to hear more about your upcoming launch.",
+        "B) Stop chatting, work now.",
+        "C) Time finished, buy product.",
+        "D) Never mind that."
       ],
       "correctIndex": 0
     },
     {
-      "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
-      "options": [
-        "A) complete",
-        "B) have completed",
-        "C) am completing",
-        "D) completed"
-      ],
-      "correctIndex": 3
-    },
-    {
       "id": 6,
-      "question": "How do you articulate your unique value proposition clearly?",
-      "questionHindi": "आप अपने अद्वितीय मूल्य प्रस्ताव (value proposition) को स्पष्ट रूप से कैसे व्यक्त करते हैं?",
+      "question": "Complete the fluent reply: 'Are you attending the workshop tomorrow?' -> 'Of _____. I'll see you at 10 AM.'",
       "options": [
-        "A) I am good at many things.",
-        "B) I think I am the best.",
-        "C) Just hire me.",
-        "D) I help companies streamline operations to increase efficiency by 20%."
+        "A) sure",
+        "B) course",
+        "C) yes",
+        "D) problem"
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 7,
-      "question": "Translate: 'Could you please clarify what you mean by these requirements?'",
-      "questionHindi": "स्पष्टीकरण मांगने का अनुवाद करें: 'क्या आप कृपया स्पष्ट कर सकते हैं (clarify what you mean)?'",
+      "question": "Fix the common mistake: 'Explain me this rule.'",
       "options": [
-        "A) Tell me what you want.",
-        "B) Why do you need this?",
-        "C) Give me your requirements.",
-        "D) Could you please tell me more about your requirements?"
+        "A) Explain me it.",
+        "B) Me explain rule.",
+        "C) Please explain this rule to me.",
+        "D) Explain to I this rule."
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 8,
-      "question": "Which sentence correctly uses future tense for a follow-up meeting?",
-      "questionHindi": "फॉलो-अप मीटिंग के लिए भविष्य काल (future tense) का सही उपयोग करने वाला वाक्य कौन सा है?",
+      "question": "Fix the common mistake: 'I am agree with your plan.'",
       "options": [
-        "A) I am meeting you tomorrow.",
-        "B) I sent an email yesterday.",
-        "C) I meet you tomorrow.",
-        "D) I will send you an email tomorrow to schedule our next chat."
+        "A) I am agreeing with your plan.",
+        "B) Me agree your plan.",
+        "C) I agrees with your plan.",
+        "D) I agree with your plan."
       ],
       "correctIndex": 3
     },
     {
       "id": 9,
-      "question": "Choose the correct phrase to repair a misunderstanding in a conversation:",
-      "questionHindi": "बातचीत में गलतफहमी को सुधारने (conversational repair) के लिए सही वाक्यांश चुनें:",
+      "question": "Which phrase buys natural thinking time without awkward silence when asked a tough question?",
       "options": [
-        "A) Anyway, let's talk business.",
-        "B) Stop talking about the weather.",
-        "C) What is your budget?",
-        "D) I'd love to hear more about how your company approaches these challenges."
+        "A) That's a great question—let me think about that for a moment.",
+        "B) Silence please.",
+        "C) I don't answer that.",
+        "D) Wait one minute stop."
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     },
     {
       "id": 10,
-      "question": "Translate: 'It was a pleasure meeting you today.'",
-      "questionHindi": "'आज आपसे मिलकर खुशी हुई।' का अनुवाद करें।",
+      "question": "Complete the real-life conversation: A: 'Sorry I couldn't reply earlier.' B: '_____. I know you've been busy.'",
       "options": [
-        "A) Nice to meet you today.",
-        "B) I met you today.",
-        "C) Meeting you is good.",
-        "D) It was a pleasure meeting you today."
+        "A) Big mistake",
+        "B) No problem at all",
+        "C) Why late",
+        "D) Don't do again"
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
+      "question": "Which sentence combines Present Perfect Continuous and a future plan naturally?",
       "options": [
-        "A) achieve",
-        "B) achieved",
-        "C) are achieving",
-        "D) will achieve"
+        "A) I learning English six months and apply job tomorrow.",
+        "B) I have been learn English since six months.",
+        "C) I have been learning English for six months, and I'm going to apply for an international role soon.",
+        "D) I am learning English for six months and will applied."
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 12,
-      "question": "Which polite phrase is used to say 'pardon' when you didn't hear someone clearly in a conversation?",
-      "questionHindi": "बातचीत में दोबारा सुनने के लिए 'Pardon' (माफ कीजिए) कहने का विनम्र तरीका कौन सा है?",
+      "question": "How do you close a networking conversation warmly while agreeing on a follow-up?",
       "options": [
-        "A) Give me your number.",
-        "B) What is your number?",
-        "C) Write your number here.",
-        "D) Could I have your contact details, please?"
+        "A) Okay go now.",
+        "B) Don't forget me.",
+        "C) Send message fast.",
+        "D) It was great talking with you! Let's reconnect next week by email."
       ],
       "correctIndex": 3
     },
     {
       "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
+      "question": "Complete the balanced reply: 'Should we travel by train or flight?' -> 'It _____ on how much time we have.'",
       "options": [
-        "A) What is your goal now?",
-        "B) Do you have goals?",
-        "C) What are your main goals for this quarter?",
-        "D) Tell me your goals."
+        "A) depends",
+        "B) depend",
+        "C) depending",
+        "D) is depend"
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 14,
-      "question": "Which sentence shows a past experience related to work?",
-      "questionHindi": "कौन सा वाक्य काम से संबंधित पिछले अनुभव को दर्शाता है?",
+      "question": "Fix the error: 'He didn't went to the client office yesterday.'",
       "options": [
-        "A) I am working on a new project.",
-        "B) I will lead a team.",
-        "C) I led a team of ten developers last year.",
-        "D) I like my team."
+        "A) He didn't gone to the client office.",
+        "B) He didn't go to the client office yesterday.",
+        "C) He doesn't went to the client office.",
+        "D) He not went yesterday."
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
+      "question": "Which polite question asks a friend if there is a pharmacy nearby?",
       "options": [
-        "A) I know, it was great.",
-        "B) It was easy.",
-        "C) Thank you, I appreciate that.",
-        "D) Whatever."
+        "A) Medicine shop where?",
+        "B) Tell pharmacy fast.",
+        "C) Excuse me, is there a pharmacy nearby?",
+        "D) Pharmacy near yes?"
       ],
       "correctIndex": 2
     },
     {
       "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
+      "question": "Complete the sentence: 'In _____, I sent the updated proposal earlier this morning.'",
       "options": [
-        "A) come",
-        "B) am coming",
-        "C) came",
-        "D) was come"
+        "A) truth",
+        "B) real",
+        "C) true",
+        "D) fact"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 17,
-      "question": "Which phrase is used to clarify an understanding during a business conversation?",
-      "questionHindi": "व्यावसायिक बातचीत में समझ को स्पष्ट करने (clarify) के लिए किस वाक्यांश का उपयोग किया जाता है?",
+      "question": "How do you show active listening when a colleague explains an issue?",
       "options": [
-        "A) So, what you're saying is...",
-        "B) You are wrong.",
-        "C) I don't understand.",
-        "D) Tell me again."
+        "A) I understand. Let me know how I can help.",
+        "B) Stop talking now.",
+        "C) Boring issue.",
+        "D) Tell someone else."
       ],
       "correctIndex": 0
     },
     {
       "id": 18,
-      "question": "Translate: 'I am looking forward to our collaboration.'",
-      "questionHindi": "'मैं हमारे सहयोग के लिए उत्सुक हूँ।' का अनुवाद करें।",
+      "question": "Complete the sentence: 'Speak clearly and steadily—confidence comes from daily _____.'",
       "options": [
-        "A) I wait for our work.",
-        "B) I want to work with you.",
-        "C) I am looking forward to our collaboration.",
-        "D) Looking forward to work."
+        "A) silent",
+        "B) practice",
+        "C) complain",
+        "D) fear"
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "Which option is an effective conversational repair phrase: 'What I actually mean is...'?",
-      "questionHindi": "अपनी बात को स्पष्ट करने और सुधारने (conversational repair) के लिए कौन सा विकल्प सही है?",
+      "question": "Fix the mistake: 'I have went to Delhi three times.'",
       "options": [
-        "A) Bye.",
-        "B) I have to go now.",
-        "C) It was great connecting with you. Let's stay in touch.",
-        "D) See you later."
+        "A) I have go to Delhi three times.",
+        "B) I am went to Delhi three times.",
+        "C) I have been to Delhi three times.",
+        "D) I going to Delhi three times."
       ],
       "correctIndex": 2
     },
     {
       "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
+      "question": "Which polite response handles an objection from a client constructively?",
       "options": [
-        "A) provide",
-        "B) provides",
-        "C) is provide",
-        "D) providing"
+        "A) You don't understand our product.",
+        "B) That objection makes no sense.",
+        "C) Buy it anyway.",
+        "D) I hear your concern. Let me share how our support team handles that."
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
       "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
+      "question": "Complete the sentence: 'As _____ as I know, the workshop starts at 10 AM.'",
       "options": [
-        "A) Did you face challenges?",
-        "B) Have you faced any challenges recently?",
-        "C) Are you facing challenges?",
-        "D) What challenges do you have?"
+        "A) far",
+        "B) long",
+        "C) near",
+        "D) soon"
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     },
     {
       "id": 22,
-      "question": "Which sentence expresses polite agreement in a professional discussion: 'I completely agree with you.'?",
-      "questionHindi": "व्यावसायिक चर्चा में विनम्र सहमति (polite agreement) व्यक्त करने वाला वाक्य कौन सा है?",
+      "question": "Which word means 'the ability to speak smoothly without hesitating over every word'?",
       "options": [
-        "A) I have been finish the task.",
-        "B) I have finished the task.",
-        "C) I has finished the task.",
-        "D) I finish the task already."
+        "A) Hesitation",
+        "B) Fluency",
+        "C) Delay",
+        "D) Silence"
       ],
       "correctIndex": 1
     },
     {
       "id": 23,
-      "question": "Which question asks a speaker to clarify what they mean: 'What do you mean by that?'?",
-      "questionHindi": "वक्ता से अर्थ स्पष्ट करने (clarify what they mean) के लिए कौन सा प्रश्न सही है?",
+      "question": "Complete the polite offer: 'Don't worry about carrying those folders; _____ take care of them.'",
       "options": [
-        "A) What do you think about our new strategy?",
-        "B) Is the strategy good?",
-        "C) Why this strategy?",
-        "D) Who made this strategy?"
+        "A) I'm",
+        "B) I've",
+        "C) I'll",
+        "D) I was"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 24,
+      "question": "Which sentence shows polite disagreement?",
+      "options": [
+        "A) Completely false.",
+        "B) You know nothing.",
+        "C) Stop saying that.",
+        "D) I respectfully have a different perspective on this."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 25,
+      "question": "Complete the restaurant request politely: 'Excuse me, _____ we have the bill, please?'",
+      "options": [
+        "A) could",
+        "B) did",
+        "C) are",
+        "D) were"
       ],
       "correctIndex": 0
     },
     {
-      "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
+      "id": 26,
+      "question": "Fix the error: 'There are much people waiting outside the hall.'",
       "options": [
-        "A) My specialty is digital marketing.",
-        "B) I specialize in digital marketing.",
-        "C) I work in digital marketing.",
-        "D) Digital marketing is my work."
+        "A) There is many people waiting.",
+        "B) There are many people waiting outside the hall.",
+        "C) There are much persons waiting.",
+        "D) There has many people waiting."
       ],
       "correctIndex": 1
-    },
-    {
-      "id": 25,
-      "question": "How do you politely disagree in a business conversation: 'I see your point, but I respectfully disagree.'?",
-      "questionHindi": "बातचीत में विनम्रता से असहमति (respectfully disagree) व्यक्त करने का सही तरीका कौन सा है?",
-      "options": [
-        "A) have",
-        "B) had",
-        "C) will have",
-        "D) has"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 26,
-      "question": "Which sentence expresses a future goal?",
-      "questionHindi": "कौन सा वाक्य भविष्य के लक्ष्य को व्यक्त करता है?",
-      "options": [
-        "A) I wanted to expand my business.",
-        "B) I am expanding my business.",
-        "C) I plan to expand my business globally by next year.",
-        "D) I expanded my business."
-      ],
-      "correctIndex": 2
     },
     {
       "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
+      "question": "Complete the daily reflection: 'Every conversation is a great _____ to learn something new.'",
       "options": [
-        "A) What do you do there?",
-        "B) What is your role at the company?",
-        "C) Why do you work there?",
-        "D) Are you a boss?"
+        "A) mistake",
+        "B) complaint",
+        "C) opportunity",
+        "D) problem"
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     {
       "id": 28,
-      "question": "Which phrase is used to smoothly continue a conversation and clarify details: 'Let me clarify further.'?",
-      "questionHindi": "बातचीत जारी रखने और विवरण स्पष्ट करने (clarify details) के लिए कौन सा वाक्यांश उपयुक्त है?",
+      "question": "Which sentence is grammatically accurate across past and present?",
       "options": [
-        "A) Ask me if you have questions.",
-        "B) Let me know if you have any questions.",
-        "C) Tell me your questions.",
-        "D) Do you have questions?"
+        "A) Yesterday I go to the store and buy milk.",
+        "B) Yesterday I gone to the store.",
+        "C) Tomorrow I went to the store.",
+        "D) Yesterday I visited the bookstore, and today I'm reading my new novel."
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
       "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
+      "question": "Complete the encouraging phrase: 'No rush—take your _____.'",
       "options": [
-        "A) Hey, what's up?",
-        "B) It was a pleasure meeting you at the event.",
-        "C) Yo, remember me?",
-        "D) See you."
+        "A) time",
+        "B) clock",
+        "C) watch",
+        "D) speed"
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     },
     {
       "id": 30,
-      "question": "Fill in the blank: 'She ______ for the position for three months.'",
-      "questionHindi": "रिक्त स्थान भरें: 'वह तीन महीने से इस पद के लिए ______।'",
+      "question": "How do you follow up warmly after meeting a new professional contact?",
       "options": [
-        "A) prepared",
-        "B) has been preparing",
-        "C) is preparing",
-        "D) prepares"
+        "A) Reply fast.",
+        "B) Hi Meera, it was wonderful meeting you yesterday—let's stay in touch!",
+        "C) Why didn't you call?",
+        "D) Give me a job."
       ],
       "correctIndex": 1
     }
@@ -10869,725 +9969,665 @@ const HINDI_QUIZ_BANK = {
   "31": [
     {
       "id": 1,
-      "question": "If someone asks for your opinion and you want to be polite but honest, what is the best opening phrase?",
-      "questionHindi": "अगर कोई आपसे आपकी राय पूछे और आप विनम्र लेकिन ईमानदार होना चाहते हैं, तो सबसे अच्छा शुरुआती वाक्यांश क्या है?",
+      "question": "If someone asks for your honest view softly, which natural opener works best?",
       "options": [
-        "A) Actually, I hate it.",
-        "B) You are wrong.",
-        "C) I don't care.",
-        "D) To be honest, I think it could be better."
+        "A) Shut up and listen...",
+        "B) You are wrong...",
+        "C) To be honest...",
+        "D) Lie to you..."
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 2,
-      "question": "Which phrase is a natural way to buy time while thinking of an answer?",
-      "questionHindi": "जवाब सोचने के दौरान समय लेने का एक स्वाभाविक तरीका कौन सा वाक्यांश है?",
+      "question": "Which conversational filler helps you pause naturally while thinking of your answer?",
       "options": [
-        "A) Let me think about it.",
-        "B) I don't know.",
-        "C) Wait for a second.",
-        "D) That's a good question, let me see."
+        "A) Stop now...",
+        "B) End...",
+        "C) Wait forever...",
+        "D) Well, let me think..."
       ],
       "correctIndex": 3
     },
     {
       "id": 3,
-      "question": "While I ________ dinner, the phone rang.",
-      "questionHindi": "वाक्य पूरा करें: 'जब मैं रात का खाना बना रहा था (was cooking), फोन बजा।'",
+      "question": "Which natural reaction sounds much warmer than simply saying 'Okay' when accepting a friend's plan?",
       "options": [
-        "A) Actually, I didn't like the movie.",
-        "B) Frankly, the movie was bad.",
-        "C) In fact, the movie was boring.",
-        "D) To be honest, I wasn't that impressed by the movie."
+        "A) Sounds great!",
+        "B) Okaying.",
+        "C) Is okay.",
+        "D) Fine yes."
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     },
     {
       "id": 4,
-      "question": "How would you soften the direct statement 'I disagree' in a professional meeting?",
-      "questionHindi": "पेशेवर मीटिंग में 'I disagree' (मैं असहमत हूँ) जैसे सीधे बयान को आप अधिक विनम्र कैसे बनाएंगे?",
+      "question": "What casual, friendly phrase replaces 'Wait' when you need 10 seconds?",
       "options": [
-        "A) You are completely wrong.",
-        "B) No, that is not true.",
-        "C) I don't agree with you at all.",
-        "D) I see your point, but I have a different perspective."
+        "A) Stop moving.",
+        "B) Hang on a second.",
+        "C) Stand there.",
+        "D) Don't go."
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 5,
-      "question": "Choose the correct option: 'My brother ________ (play) video games when I entered the room.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं कमरे में आया, मेरा भाई वीडियो गेम खेल रहा था (was playing)।'",
+      "question": "What friendly expression replaces 'It's okay, don't feel sorry'?",
       "options": [
-        "A) I suppose that is okay.",
-        "B) I guess so.",
-        "C) Sure, whatever.",
-        "D) Yeah, that sounds like a great idea!"
+        "A) Never mind bad.",
+        "B) Problem big.",
+        "C) No worries!",
+        "D) Do not say sorry."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 6,
+      "question": "How do native speakers express warm gratitude instead of a stiff 'Thanks a lot'?",
+      "options": [
+        "A) Thanks done.",
+        "B) Too much thank.",
+        "C) Giving thanks.",
+        "D) I really appreciate it."
       ],
       "correctIndex": 3
     },
     {
-      "id": 6,
-      "question": "Which phrase is best used to add information that contradicts a previous assumption?",
-      "questionHindi": "पिछली धारणा के विपरीत जानकारी जोड़ने के लिए कौन सा वाक्यांश सबसे अच्छा है?",
-      "options": [
-        "A) I think it is fine.",
-        "B) To be fair, it is okay.",
-        "C) As a matter of fact, I actually enjoyed it.",
-        "D) For instance, I liked it."
-      ],
-      "correctIndex": 2
-    },
-    {
       "id": 7,
-      "question": "Translate: 'क्या आप मुझे थोड़ा और विस्तार से बता सकते हैं?' (Polite request)",
-      "questionHindi": "क्या आप मुझे थोड़ा और विस्तार से बता सकते हैं?",
+      "question": "Which casual phrase means 'I completely understand what you just explained'?",
       "options": [
-        "A) Tell me more about it.",
-        "B) Why are you saying that?",
-        "C) Could you elaborate on that a bit?",
-        "D) Give me more details."
+        "A) Got it!",
+        "B) Held it!",
+        "C) Caught me!",
+        "D) Taken it!"
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 8,
-      "question": "Which filler is often used to start a sentence when you are about to share a surprising fact?",
-      "questionHindi": "जब आप कोई आश्चर्यजनक तथ्य साझा करने वाले हों, तो वाक्य शुरू करने के लिए किस 'फिलर' का उपयोग किया जाता है?",
+      "question": "Which diplomatic phrase softens disagreement instead of saying 'No' directly?",
       "options": [
-        "A) Basically,",
-        "B) So,",
-        "C) Actually,",
-        "D) Well,"
+        "A) Never ever!",
+        "B) I see your point, but...",
+        "C) False!",
+        "D) Bad point!"
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
+      "question": "Which casual phrase apologizes lightly for a tiny mistake like forgetting to send an attachment?",
       "options": [
-        "A) Oh, okay.",
-        "B) I don't care.",
-        "C) That sounds really tough, I'm sorry to hear that.",
-        "D) That's life."
+        "A) Your bad.",
+        "B) Very sorry big fault.",
+        "C) My bad! I'll attach it right now.",
+        "D) Not my fault."
       ],
       "correctIndex": 2
     },
     {
       "id": 10,
-      "question": "Fill in the blank: 'I was going to go to the gym, but ________, I stayed home to rest.'",
-      "questionHindi": "खाली स्थान भरें: 'मैं जिम जाने वाला था, लेकिन ________, मैं आराम करने के लिए घर पर ही रहा।'",
+      "question": "When a friend tells you they passed an important exam, what enthusiastic reply fits best?",
       "options": [
-        "A) as a matter of fact",
-        "B) to be honest",
-        "C) to be fair",
-        "D) in other words"
+        "A) Ordinary news.",
+        "B) Wait a second.",
+        "C) My bad.",
+        "D) That's awesome! Good for you!"
       ],
-      "correctIndex": 0
+      "correctIndex": 3
     },
     {
       "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
+      "question": "Which natural workplace phrase means 'Please keep sharing updates with me'?",
       "options": [
-        "A) You made a mistake.",
-        "B) You are wrong about this.",
-        "C) I think there might be a slight misunderstanding here.",
-        "D) This is completely incorrect."
+        "A) Keep me posted.",
+        "B) Post me fast.",
+        "C) Hold my mail.",
+        "D) Forget updates."
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
+      "question": "Complete the workplace assurance: 'Leave that bug with me; I'll look _____ it right away.'",
       "options": [
-        "A) By the way, what happened with the meeting yesterday?",
-        "B) Actually, what about the meeting?",
-        "C) To be honest, what was the meeting?",
-        "D) In fact, did the meeting happen?"
+        "A) on",
+        "B) into",
+        "C) at",
+        "D) from"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     {
       "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
+      "question": "Which natural reaction expresses surprise at amazing news?",
       "options": [
-        "A) Basically, what I'm saying is...",
-        "B) To be fair...",
-        "C) As a matter of fact...",
-        "D) Actually..."
+        "A) Yes way!",
+        "B) Go away!",
+        "C) No way! Really?",
+        "D) Why tell me?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 14,
+      "question": "Which conversational connector clarifies what you really meant to say: '_____, we don't have to rush.'?",
+      "options": [
+        "A) I shout",
+        "B) I silent",
+        "C) I tell",
+        "D) I mean"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 15,
+      "question": "Which phrase summarizes a core idea simply: '_____, consistency is what makes the difference.'?",
+      "options": [
+        "A) Basically",
+        "B) Complexly",
+        "C) Hardly",
+        "D) Falsely"
       ],
       "correctIndex": 0
     },
     {
-      "id": 14,
-      "question": "Choose the most natural way to ask for a favor.",
-      "questionHindi": "मदद मांगने का सबसे स्वाभाविक तरीका चुनें।",
-      "options": [
-        "A) Do this for me.",
-        "B) Help me now.",
-        "C) Would you mind helping me with this?",
-        "D) I need you to do this."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
-      "options": [
-        "A) I totally disagree.",
-        "B) That's not right.",
-        "C) I see your point, but have you considered...?",
-        "D) You are wrong."
-      ],
-      "correctIndex": 2
-    },
-    {
       "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
+      "question": "What casual phrase tells someone you are completely ready to leave?",
       "options": [
-        "A) Actually, we have no time.",
-        "B) The thing is, we're really short on time.",
-        "C) To be honest, time is less.",
-        "D) Basically, time is over."
+        "A) I'm confused.",
+        "B) I'm all set!",
+        "C) I'm gone yesterday.",
+        "D) I'm waiting never."
       ],
       "correctIndex": 1
     },
     {
       "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
+      "question": "How do you ask a friend warmly how their day or week is going?",
       "options": [
-        "A) You are welcome.",
-        "B) No worries, happy to help!",
-        "C) It was nothing.",
-        "D) Don't mention it."
+        "A) Tell life fast.",
+        "B) What your day?",
+        "C) Hey! How's it going?",
+        "D) Why you here?"
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     {
       "id": 18,
-      "question": "Which expression is used to acknowledge that you understand someone's feeling?",
-      "questionHindi": "किसी की भावना को समझने के लिए किस अभिव्यक्ति का उपयोग किया जाता है?",
+      "question": "Complete the friendly reply to 'How's it going?': 'Pretty _____! How about you?'",
       "options": [
-        "A) I know what you mean.",
-        "B) You are right.",
-        "C) Okay.",
-        "D) I agree."
+        "A) nicely",
+        "B) welling",
+        "C) bestest",
+        "D) good"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 19,
+      "question": "Which phrase agrees warmly with a friend's suggestion to grab coffee at 5 PM?",
+      "options": [
+        "A) That works for me!",
+        "B) Time bad for me.",
+        "C) Works not.",
+        "D) No working."
       ],
       "correctIndex": 0
     },
     {
-      "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
-      "options": [
-        "A) to be fair",
-        "B) to be honest",
-        "C) as a matter of fact",
-        "D) basically"
-      ],
-      "correctIndex": 1
-    },
-    {
       "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
+      "question": "Complete the encouraging reply when a friend asks if they should apply for a dream job:",
       "options": [
-        "A) Speak slowly.",
-        "B) Could you please speak a bit slower?",
-        "C) You are too fast.",
-        "D) Slow down your talking."
+        "A) Stop trying.",
+        "B) Go for it!",
+        "C) Go back home.",
+        "D) Don't try."
       ],
       "correctIndex": 1
     },
     {
       "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
+      "question": "Which softer expression replaces a blunt 'I don't know'?",
       "options": [
-        "A) I am hanging up now.",
-        "B) It was great catching up with you!",
-        "C) Bye.",
-        "D) Talk later."
+        "A) Zero knowledge.",
+        "B) Ask someone else.",
+        "C) I'm not sure, let me double-check.",
+        "D) Mind blank."
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     {
       "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
+      "question": "Which phrase expresses emphatic agreement instead of plain 'Yes'?",
       "options": [
-        "A) I don't know.",
-        "B) I'm not entirely sure, but I think...",
-        "C) Maybe.",
-        "D) I doubt it."
+        "A) Maybe never.",
+        "B) Seldom.",
+        "C) Hardly.",
+        "D) Definitely!"
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     {
       "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
+      "question": "Complete the workplace thank-you: 'Thanks for _____ me know about the schedule change.'",
       "options": [
-        "A) Anyway, speaking of that...",
-        "B) Stop talking about this.",
-        "C) Change the topic.",
-        "D) Let's talk about something else."
+        "A) letting",
+        "B) making",
+        "C) giving",
+        "D) telling to"
       ],
       "correctIndex": 0
     },
     {
       "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
+      "question": "Which phrase naturally introduces a gentle correction: '_____, the meeting moved to Room 4.'?",
       "options": [
-        "A) I don't know much about this, but I feel...",
-        "B) I'm not an expert, but my take is...",
-        "C) I have no idea.",
-        "D) I'm not sure, but it is."
+        "A) Wrongly",
+        "B) Actually",
+        "C) Fake",
+        "D) Never"
       ],
       "correctIndex": 1
     },
     {
       "id": 25,
-      "question": "Which filler helps to soften a direct 'No'?",
-      "questionHindi": "सीधे 'No' (ना) को नरम बनाने में कौन सा फिलर मदद करता है?",
+      "question": "Which polite phrase shows you understood someone's logical reasoning?",
       "options": [
-        "A) Actually, I'd love to, but...",
-        "B) No.",
-        "C) I can't.",
-        "D) Not today."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": 26,
-      "question": "What is a natural way to ask if someone is busy?",
-      "questionHindi": "यह पूछने का स्वाभाविक तरीका क्या है कि क्या कोई व्यस्त है?",
-      "options": [
-        "A) Are you busy?",
-        "B) Are you doing something?",
-        "C) Is now a good time to talk?",
-        "D) Why are you busy?"
+        "A) No sense at all.",
+        "B) Why say that?",
+        "C) That makes sense.",
+        "D) Stop talking."
       ],
       "correctIndex": 2
     },
     {
-      "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
+      "id": 26,
+      "question": "Complete the parting wish when a friend says they are starting a new course: '_____ luck!'",
       "options": [
-        "A) That's a fair point.",
-        "B) I don't think so.",
-        "C) You are wrong.",
-        "D) Whatever you say."
+        "A) Bad",
+        "B) Poor",
+        "C) Small",
+        "D) Best of"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 27,
+      "question": "Which natural phrase tells a colleague you are travelling and will arrive soon?",
+      "options": [
+        "A) I'm on my way.",
+        "B) I'm stopped forever.",
+        "C) Way mine is.",
+        "D) On road me."
       ],
       "correctIndex": 0
     },
     {
       "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
+      "question": "Which friendly closing suggests staying connected after a workshop?",
       "options": [
-        "A) I thought it was a great idea.",
-        "B) It was a good idea.",
-        "C) I liked the idea.",
-        "D) I think so."
+        "A) Forget my number.",
+        "B) Let's stay in touch!",
+        "C) Don't message.",
+        "D) Goodbye forever."
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     {
       "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
+      "question": "Complete the casual reply: 'Want to practise speaking together at 6 PM?' -> 'Sounds like a _____!'",
       "options": [
-        "A) I see.",
-        "B) Yeah.",
-        "C) Go on.",
-        "D) I'm with you so far."
+        "A) problem",
+        "B) delay",
+        "C) plan",
+        "D) mistake"
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 30,
-      "question": "What is a polite way to interrupt someone?",
-      "questionHindi": "किसी को बीच में टोकने का विनम्र तरीका क्या है?",
+      "question": "Which phrase naturally acknowledges a helpful comment during a chat?",
       "options": [
-        "A) Stop talking.",
-        "B) Sorry to interrupt, but...",
-        "C) Wait.",
-        "D) Let me speak."
+        "A) Bad comment.",
+        "B) Why speak?",
+        "C) I disagree always.",
+        "D) Good point!"
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     }
   ],
   "32": [
     {
       "id": 1,
-      "question": "Which phrase is most appropriate to express a confident professional opinion in a debate?",
-      "questionHindi": "बहस (debate) या मीटिंग में एक मजबूत पेशेवर राय (confident opinion) व्यक्त करने के लिए कौन सा वाक्यांश सबसे उपयुक्त है?",
+      "question": "Which strong opening phrase states a well-considered viewpoint in a professional debate?",
       "options": [
-        "A) I guess maybe it is okay",
-        "B) I think so, maybe",
-        "C) Whatever you say",
-        "D) I am firmly of the opinion that"
+        "A) From my perspective, continuous learning is essential in every career.",
+        "B) Listen me fast.",
+        "C) You must agree me.",
+        "D) Brain says this."
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     },
     {
       "id": 2,
-      "question": "Which rhetorical transition is best to persuade your audience during a keynote speech?",
-      "questionHindi": "भाषण (speech) के दौरान अपने श्रोताओं को मनाने (persuade) के लिए कौन सा परिवर्तन सबसे अच्छा है?",
+      "question": "Which rhetorical transition summarizes key takeaways at the close of a presentation?",
       "options": [
-        "A) My career vision is to learn and innovate.",
-        "B) I want to learn and innovate in my career.",
-        "C) My vision is continuous learning for career.",
-        "D) My main vision for my career is continuous learning and innovation."
+        "A) Start from beginning...",
+        "B) To sum up, consistent daily practice leads to lasting fluency.",
+        "C) End story now...",
+        "D) Wait yesterday..."
       ],
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "id": 3,
-      "question": "Which sentence is best for a confident speaker to conclude a formal presentation?",
-      "questionHindi": "एक आत्मविश्वासी वक्ता द्वारा प्रेजेंटेशन समाप्त (conclude) करने के लिए सबसे अच्छा वाक्य कौन सा है?",
+      "question": "Which polished expression shows 100% agreement with a speaker's point?",
       "options": [
-        "A) Furthermore",
-        "B) Consequently",
-        "C) Similarly",
-        "D) On the other hand"
+        "A) Yes, I am agree.",
+        "B) Maybe right.",
+        "C) I couldn't agree more.",
+        "D) Agreeing too much."
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "id": 4,
-      "question": "How do you articulate a strategic leadership vision with confidence in a high-stakes meeting?",
-      "questionHindi": "उच्च स्तरीय बैठक में आत्मविश्वास के साथ नेतृत्व दृष्टि (leadership vision) कैसे व्यक्त करें?",
+      "question": "Which diplomatic phrase disagrees politely in a boardroom without sounding rude?",
       "options": [
-        "A) By means of",
-        "B) Through the lens of",
-        "C) In spite of",
-        "D) By committing to"
+        "A) Your idea makes zero sense.",
+        "B) Stop talking nonsense.",
+        "C) You are completely wrong.",
+        "D) I'm afraid I have a slightly different perspective on that."
       ],
       "correctIndex": 3
     },
     {
       "id": 5,
-      "question": "Which phrase is used to respectfully counter an opposing opinion in a formal debate?",
-      "questionHindi": "औपचारिक बहस (debate) में विरोधी राय (opposing opinion) का सम्मानपूर्वक खंडन करने के लिए कौन सा वाक्यांश उपयुक्त है?",
+      "question": "Which expression emphasizes a surprising real-life fact: '_____, I started speaking fluently within six months of daily practice.'?",
       "options": [
-        "A) I see what you mean, but...",
-        "B) Maybe you are right.",
-        "C) I am not sure about that.",
-        "D) I couldn't agree more with your perspective."
+        "A) Believe it or not",
+        "B) Fake story",
+        "C) Never trust",
+        "D) Lie or not"
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     },
     {
       "id": 6,
-      "question": "Translate: 'एक नेता के रूप में, मेरा मानना है कि सहानुभूति और पारदर्शिता सबसे महत्वपूर्ण मूल्य हैं।'",
-      "questionHindi": "Translate: 'एक नेता के रूप में, मेरा मानना है कि सहानुभूति और पारदर्शिता सबसे महत्वपूर्ण मूल्य हैं।'",
+      "question": "Which connector draws listeners' attention to the central truth: '_____, confidence grows through real conversations.'?",
       "options": [
-        "A) Being a leader, empathy is good.",
-        "B) I think transparency is a value for leaders.",
-        "C) As a leader, I believe empathy and transparency are paramount values.",
-        "D) Leaders need empathy and transparency."
+        "A) Ear give me",
+        "B) Here's the thing",
+        "C) Listen fast",
+        "D) Look here always"
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 7,
-      "question": "Which expression is used to transition to a new point in a presentation?",
-      "questionHindi": "प्रेजेंटेशन में किसी नए बिंदु पर जाने के लिए किस अभिव्यक्ति का उपयोग किया जाता है?",
+      "question": "Complete the advanced opinion phrase: 'As far as I'm _____, clear communication builds stronger teams.'",
       "options": [
-        "A) In conclusion",
-        "B) To sum up",
-        "C) Moving on to the next point",
-        "D) I am done"
+        "A) concern",
+        "B) concerning",
+        "C) concerned",
+        "D) concerns"
       ],
       "correctIndex": 2
     },
     {
       "id": 8,
-      "question": "Select the most professional way to disagree with a colleague.",
-      "questionHindi": "किसी सहकर्मी से असहमत होने का सबसे पेशेवर तरीका चुनें।",
+      "question": "How do you politely ask to speak and add an extra point during a group discussion?",
       "options": [
-        "A) You are completely wrong.",
-        "B) That is a bad idea.",
-        "C) I see your point, however, I have a different perspective.",
-        "D) I don't think so at all."
+        "A) Stop, my turn!",
+        "B) Listen to me now!",
+        "C) Wait, you missed something!",
+        "D) I'd like to add something to that point."
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 9,
-      "question": "Fill in the blank: 'They ________ (watch) a movie while I was sleeping.'",
-      "questionHindi": "रिक्त स्थान भरें: 'जब मैं सो रहा था, वे फिल्म देख रहे थे (were watching)।'",
+      "question": "How do you offer politely to clear up confusion during Q&A?",
       "options": [
-        "A) optional",
-        "B) secondary",
-        "C) integral",
-        "D) avoidable"
+        "A) Allow me to clarify that.",
+        "B) Clear brain now.",
+        "C) Stop confusing.",
+        "D) Listen my clear."
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     {
       "id": 10,
-      "question": "Translate: 'चुनौतियों का सामना करना मुझे सिखाता है कि लचीलापन (resilience) सफलता की कुंजी है।'",
-      "questionHindi": "Translate: 'चुनौतियों का सामना करना मुझे सिखाता है कि लचीलापन (resilience) सफलता की कुंजी है।'",
+      "question": "How do you graciously thank a colleague who spotted a flaw in your slide?",
       "options": [
-        "A) I face challenges and I succeed.",
-        "B) Resilience is good for success.",
-        "C) Facing challenges teaches me that resilience is key to success.",
-        "D) Challenges make me strong."
+        "A) Why pointing mistakes?",
+        "B) Thank you for pointing that out—I'll update it right away.",
+        "C) Don't watch my slides.",
+        "D) Small mistake only."
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "id": 11,
-      "question": "Choose the correct phrase: 'My father ____ a blue car.'",
-      "questionHindi": "सही विकल्प चुनें: 'मेरे पिता के पास एक नीली कार है।' ('has' का प्रयोग)",
+      "question": "Which phrase transitions neatly from a detailed story to the bottom-line point?",
       "options": [
-        "A) I think maybe",
-        "B) Sort of",
-        "C) It is worth noting that",
-        "D) If I am not mistaken"
+        "A) Big story long...",
+        "B) End everything...",
+        "C) Long story short...",
+        "D) Forget middle..."
       ],
       "correctIndex": 2
     },
     {
       "id": 12,
-      "question": "What ________ you doing when the lights went out?",
-      "questionHindi": "वाक्य पूरा करें: 'जब बत्ती चली गई, तब आप क्या कर रहे थे (were you doing)?'",
+      "question": "Complete the balanced perspective: 'At the _____ of the day, regular practice matters more than memorizing rules.'",
       "options": [
-        "A) put it briefly",
-        "B) put it mildly",
-        "C) put it simply",
-        "D) put it clearly"
+        "A) night",
+        "B) top",
+        "C) start",
+        "D) end"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     {
       "id": 13,
-      "question": "Choose the best fit: 'While I ________ (wait) for the bus, it started to rain.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैं बस का इंतज़ार कर रहा था (was waiting), बारिश शुरू हो गई।'",
+      "question": "Which phrase introduces a thoughtful caveat rather than a blunt 'no'?",
       "options": [
-        "A) Can you explain it small?",
-        "B) Can you elaborate on my proposal?",
-        "C) Tell me about proposal.",
-        "D) What is the proposal?"
+        "A) Not necessarily.",
+        "B) Always false.",
+        "C) Never true.",
+        "D) Impossible always."
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     },
     {
       "id": 14,
-      "question": "Which connector shows a cause-and-effect relationship?",
-      "questionHindi": "कौन सा कनेक्टर कारण-और-प्रभाव संबंध दिखाता है?",
+      "question": "Complete the professional accountability statement: 'I'll take _____ for fixing this issue before tomorrow.'",
       "options": [
-        "A) Furthermore",
-        "B) Consequently",
-        "C) However",
-        "D) In addition"
+        "A) responsible",
+        "B) responsibility",
+        "C) responsibly",
+        "D) response"
       ],
       "correctIndex": 1
     },
     {
       "id": 15,
-      "question": "Choose the correct option: '____ shoes are very comfortable.' (indicating shoes far away)",
-      "questionHindi": "सही विकल्प चुनें: 'वे जूते बहुत आरामदायक हैं।' (दूर की वस्तु दर्शाने के लिए 'Those')",
+      "question": "Which phrase means 'Let me give a real case to make this clear'?",
       "options": [
-        "A) Shut up, let me speak.",
-        "B) Could I just jump in here for a moment?",
-        "C) Stop talking.",
-        "D) Wait, I want to say."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 16,
-      "question": "Complete: 'While she ________ (drive) to work, she saw a dog on the road.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब वह काम पर गाड़ी चला कर जा रही थी (was driving), उसने सड़क पर एक कुत्ता देखा।'",
-      "options": [
-        "A) We should find a solution together.",
-        "B) We need to work together to find a solution to this problem.",
-        "C) Let's work on the problem.",
-        "D) Working together is needed."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": 17,
-      "question": "Which option completes the sentence: 'They ________ (play) football when it started raining.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब बारिश शुरू हुई, वे फुटबॉल खेल रहे थे (were playing)।'",
-      "options": [
-        "A) Maybe",
-        "B) Possibly",
-        "C) Undoubtedly",
-        "D) Perhaps"
+        "A) Example no need.",
+        "B) Hear one thing.",
+        "C) Let me give you an example.",
+        "D) Story tell me."
       ],
       "correctIndex": 2
     },
     {
-      "id": 18,
-      "question": "Fill in the blank: 'I __________ agree with your assessment of the current market trends.'",
-      "questionHindi": "खाली स्थान भरें: 'मैं मौजूदा बाजार के रुझानों के आपके आकलन से __________ सहमत हूँ।'",
+      "id": 16,
+      "question": "How do you respond confidently when asked a challenging question at the end of a talk?",
       "options": [
-        "A) lightly",
-        "B) strongly",
-        "C) barely",
-        "D) hardly"
+        "A) Don't ask tough questions.",
+        "B) Ask someone else.",
+        "C) Bad question.",
+        "D) That's a great question. From my experience, the key factor is consistency."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 17,
+      "question": "Which word means 'showing reliable, respectful behaviour and high standards at work'?",
+      "options": [
+        "A) Professionalism",
+        "B) Hesitation",
+        "C) Complaint",
+        "D) Confusion"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 18,
+      "question": "Complete the persuasive sentence: 'The main _____ why teamwork succeeds is open communication.'",
+      "options": [
+        "A) result",
+        "B) reason",
+        "C) mistake",
+        "D) problem"
       ],
       "correctIndex": 1
     },
     {
       "id": 19,
-      "question": "What ________ he doing when the accident happened?",
-      "questionHindi": "वाक्य पूरा करें: 'जब दुर्घटना हुई, वह क्या कर रहा था (was he doing)?'",
+      "question": "Which verb means 'to convince someone with clear, logical reasons and confidence'?",
       "options": [
-        "A) For example",
-        "B) In summary",
-        "C) Moreover",
-        "D) However"
+        "A) Confuse",
+        "B) Hesitate",
+        "C) Persuade",
+        "D) Complain"
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     {
       "id": 20,
-      "question": "Choose the correct phrase: 'While I ________, my mother was cooking.'",
-      "questionHindi": "सही वाक्यांश चुनें: 'जब मैं पढ़ रहा था (was studying), मेरी माँ खाना बना रही थीं।'",
+      "question": "Complete the collaborative problem-solving phrase: 'We can _____ this out together.'",
       "options": [
-        "A) I believe soft skills are important with technical skills.",
-        "B) I think technical skills are good.",
-        "C) Soft skills are okay.",
-        "D) I believe that alongside technical skills, soft skills are equally vital."
+        "A) working",
+        "B) worked",
+        "C) works",
+        "D) work"
       ],
       "correctIndex": 3
     },
     {
       "id": 21,
-      "question": "Choose the correct grammar: '____ pictures on the wall are beautiful.'",
-      "questionHindi": "सही व्याकरण चुनें: 'दीवार पर लगी वे तस्वीरें सुंदर हैं।' ('Those' का प्रयोग)",
+      "question": "Which expression introduces a viewpoint based strictly on your personal angle: 'The _____ I see it, preparation reduces nervousness.'?",
       "options": [
-        "A) You are wrong.",
-        "B) That is an interesting point of view.",
-        "C) I don't care.",
-        "D) That is irrelevant."
+        "A) way",
+        "B) eye",
+        "C) road",
+        "D) look"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 22,
+      "question": "How do you express nuanced disagreement while showing respect for the other view?",
+      "options": [
+        "A) Wrong view.",
+        "B) That's one way to look at it, though we should also consider the cost.",
+        "C) Nobody agrees.",
+        "D) Forget that angle."
       ],
       "correctIndex": 1
     },
     {
-      "id": 22,
-      "question": "Identify the error: 'They was playing cricket while it was raining.'",
-      "questionHindi": "व्याकरण की त्रुटि पहचानें: 'वे बारिश में क्रिकेट खेल रहे थे।' (They were playing)",
-      "options": [
-        "A) Moreover",
-        "B) Therefore",
-        "C) Nevertheless",
-        "D) Otherwise"
-      ],
-      "correctIndex": 0
-    },
-    {
       "id": 23,
-      "question": "What were you ________ (do) before the meeting started?",
-      "questionHindi": "वाक्य पूरा करें: 'मीटिंग शुरू होने से पहले आप क्या कर रहे थे (were you doing)?'",
+      "question": "Complete the promise to check back after a discussion: 'I'll follow _____ on that action item tomorrow morning.'",
       "options": [
-        "A) We must be prepared for future challenges.",
-        "B) We need to be ready.",
-        "C) Future is challenging.",
-        "D) Let's prepare for the future."
+        "A) down",
+        "B) off",
+        "C) up",
+        "D) out"
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 24,
-      "question": "Choose the correct structure: 'While ________ (we/eat), the door opened.'",
-      "questionHindi": "सही संरचना चुनें: 'जब हम खाना खा रहे थे (we were eating), दरवाजा खुला।'",
+      "question": "Which polite expression welcomes constructive feedback after a speech?",
       "options": [
-        "A) What is your take on this?",
-        "B) Do you have any idea?",
-        "C) Tell me.",
-        "D) Give me your answer."
+        "A) Don't judge me.",
+        "B) Stop criticising.",
+        "C) Keep opinions quiet.",
+        "D) I really appreciate your feedback."
       ],
-      "correctIndex": 0
+      "correctIndex": 3
     },
     {
       "id": 25,
-      "question": "Fill in the blank: '__________ global competition, companies must innovate constantly.'",
-      "questionHindi": "खाली स्थान भरें: '__________ वैश्विक प्रतिस्पर्धा, कंपनियों को लगातार नवाचार करना चाहिए।'",
+      "question": "Complete the assertive closing phrase: 'What I'd like to _____ is that everyone here can reach fluency.'",
       "options": [
-        "A) In light of",
-        "B) By the way",
-        "C) Instead of",
-        "D) Because"
+        "A) say",
+        "B) said",
+        "C) saying",
+        "D) says"
       ],
       "correctIndex": 0
     },
     {
       "id": 26,
-      "question": "Which word is a professional synonym for 'big'?",
-      "questionHindi": "'बड़ा' के लिए कौन सा शब्द एक पेशेवर पर्यायवाची है?",
+      "question": "Which phrase means 'the ability to guide and inspire positive change in others'?",
       "options": [
-        "A) Small",
-        "B) Significant",
-        "C) Tiny",
-        "D) Little"
+        "A) Hesitation",
+        "B) Influence",
+        "C) Delay",
+        "D) Silence"
       ],
       "correctIndex": 1
     },
     {
       "id": 27,
-      "question": "Complete the sentence: 'While the teacher ________ (speak), the students were writing.'",
-      "questionHindi": "वाक्य पूरा करें: 'जब शिक्षक बोल रहे थे (was speaking), छात्र लिख रहे थे।'",
+      "question": "Complete the sentence: 'Active _____ helps a speaker understand the audience's real concerns.'",
       "options": [
-        "A) Networking is a great way to enhance career opportunities.",
-        "B) Networking is good for job.",
-        "C) I like networking.",
-        "D) Career needs networking."
+        "A) talking",
+        "B) ignoring",
+        "C) listening",
+        "D) arguing"
       ],
-      "correctIndex": 0
+      "correctIndex": 2
     },
     {
       "id": 28,
-      "question": "Complete the sentence: '____ is my favorite book.'",
-      "questionHindi": "वाक्य पूरा करें: 'यह मेरी पसंदीदा किताब है।' (पास की वस्तु के लिए 'This')",
+      "question": "How do you ask for a brief pause to organize your thoughts before giving a final statement?",
       "options": [
-        "A) Thank you for your time and attention.",
-        "B) Okay, bye.",
-        "C) See you later.",
-        "D) That is all."
+        "A) Silence all!",
+        "B) Wait long time!",
+        "C) Brain stopped!",
+        "D) Give me a quick moment to put my thoughts together."
       ],
-      "correctIndex": 0
+      "correctIndex": 3
     },
     {
       "id": 29,
-      "question": "Choose the correct option: 'I ________ (walk) home when I saw the accident.'",
-      "questionHindi": "सही विकल्प चुनें: 'जब मैंने दुर्घटना देखी, मैं घर जा रहा था (was walking)।'",
+      "question": "Complete the sentence: 'Strong _____ skills empower you to share ideas clearly in any setting.'",
       "options": [
-        "A) However",
-        "B) Furthermore",
-        "C) Also",
-        "D) Consequently"
+        "A) communication",
+        "B) complain",
+        "C) silence",
+        "D) confusion"
       ],
       "correctIndex": 0
     },
     {
       "id": 30,
-      "question": "Translate: 'मेरा नेतृत्व दर्शन (leadership philosophy) विश्वास और जवाबदेही पर आधारित है।'",
-      "questionHindi": "Translate: 'मेरा नेतृत्व दर्शन (leadership philosophy) विश्वास और जवाबदेही पर आधारित है।'",
+      "question": "Which closing sentence ends a formal talk politely and memorably?",
       "options": [
-        "A) My leadership philosophy is based on trust and accountability.",
-        "B) I lead with trust.",
-        "C) Trust is good for leadership.",
-        "D) My philosophy is accountability."
+        "A) Talk finished, bye.",
+        "B) Thank you very much for your time and attention today.",
+        "C) Go home now.",
+        "D) That is all I tell."
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     }
   ]
 };
@@ -11595,9 +10635,6 @@ const HINDI_QUIZ_BANK = {
 if (typeof window !== 'undefined') {
   window.HINDI_QUIZ_BANK = HINDI_QUIZ_BANK;
 }
-if (typeof globalThis !== 'undefined') {
-  globalThis.HINDI_QUIZ_BANK = HINDI_QUIZ_BANK;
-}
 if (typeof module !== 'undefined' && module.exports) {
-  module.exports = { HINDI_QUIZ_BANK };
+  module.exports = HINDI_QUIZ_BANK;
 }

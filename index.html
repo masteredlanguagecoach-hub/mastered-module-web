@@ -108,8 +108,8 @@
 
   <script src="assets/modulesData.js?v=2.0"></script>
   <script src="assets/hindiModulesData.js?v=2.0"></script>
-  <script src="assets/quizData.js?v=2.0" defer></script>
-  <script src="assets/hindiQuizData.js?v=2.0" defer></script>
+  <script src="assets/quizData.js?v=3.0" defer></script>
+  <script src="assets/hindiQuizData.js?v=3.0" defer></script>
   <script src="assets/aiCoach/curriculum.js?v=1.0"></script>
   <script src="assets/aiCoach/engine.js?v=1.0"></script>
   <script src="assets/aiCoach/speech.js?v=1.0"></script>
@@ -230,7 +230,7 @@
         });
       }
 
-      const isReadAction = ['getStudents', 'getRequests', 'getAllStudentProgress', 'getModules', 'ping', 'getStudentProgress', 'debugSheets'].includes(action);
+      const isReadAction = ['getStudents', 'getRequests', 'getAllStudentProgress', 'getModules', 'getQuizzes', 'ping', 'getStudentProgress', 'debugSheets'].includes(action);
 
       // 1. If read action, try direct GET first (fastest, best redirect handling in browsers without CORS preflights)
       if (isReadAction) {
@@ -264,7 +264,7 @@
         const json = await response.json();
         if (json && json.success !== undefined) {
           // Feature F17: Clean matching pending item from queue on successful save
-          if (action === 'saveStudentProgress' || action === 'updateProgress') {
+          if (action === 'saveStudentProgress' || action === 'updateProgress' || action === 'submitQuizScore') {
             try {
               const rawQ = safeStorage.getItem('mastered_pending_sync_queue');
               if (rawQ) {
@@ -294,7 +294,7 @@
           const json = await response.json();
           if (json && json.success !== undefined) {
             // Feature F17: Clean matching pending item on successful fallback
-            if (action === 'saveStudentProgress' || action === 'updateProgress') {
+            if (action === 'saveStudentProgress' || action === 'updateProgress' || action === 'submitQuizScore') {
               try {
                 const rawQ = safeStorage.getItem('mastered_pending_sync_queue');
                 if (rawQ) {
@@ -313,7 +313,7 @@
       }
 
       // Persistent Offline Queue: buffer failed progress saves if both attempts fail (Feature F17)
-      if (action === 'saveStudentProgress' || action === 'updateProgress') {
+      if (action === 'saveStudentProgress' || action === 'updateProgress' || action === 'submitQuizScore') {
         try {
           const queue = JSON.parse(safeStorage.getItem('mastered_pending_sync_queue') || '[]');
           queue.push({ action, payload, timestamp: new Date().toISOString() });
@@ -369,12 +369,27 @@
       window.addEventListener('beforeunload', handleEmergencyBeaconUnload);
     }
 
+    function getActiveQuizBank(preferredCourse) {
+      if (typeof window === 'undefined') {
+        return typeof QUIZ_BANK !== 'undefined' ? QUIZ_BANK : {};
+      }
+      if (!preferredCourse && window.ACTIVE_QUIZ_BANK && Object.keys(window.ACTIVE_QUIZ_BANK).length > 0) {
+        return window.ACTIVE_QUIZ_BANK;
+      }
+      const course = preferredCourse || window.ACTIVE_COURSE || safeStorage.getItem('mastered_selected_course') || 'MAL TO ENG';
+      if (String(course).toUpperCase().includes('HIND')) {
+        if (window.ACTIVE_HINDI_QUIZ_BANK && Object.keys(window.ACTIVE_HINDI_QUIZ_BANK).length > 0) return window.ACTIVE_HINDI_QUIZ_BANK;
+        if (window.HINDI_QUIZ_BANK && Object.keys(window.HINDI_QUIZ_BANK).length > 0) return window.HINDI_QUIZ_BANK;
+        if (typeof HINDI_QUIZ_BANK !== 'undefined' && Object.keys(HINDI_QUIZ_BANK).length > 0) return HINDI_QUIZ_BANK;
+      }
+      if (window.ACTIVE_MAL_QUIZ_BANK && Object.keys(window.ACTIVE_MAL_QUIZ_BANK).length > 0) return window.ACTIVE_MAL_QUIZ_BANK;
+      if (window.QUIZ_BANK && Object.keys(window.QUIZ_BANK).length > 0) return window.QUIZ_BANK;
+      return typeof QUIZ_BANK !== 'undefined' ? QUIZ_BANK : {};
+    }
+
     // Interactive Student Quiz Component
-    function StudentQuizView({ moduleNumber, moduleTitle, onClose, onSaveScore }) {
-      const getActiveBank = () => {
-        if (typeof window === 'undefined') return typeof QUIZ_BANK !== 'undefined' ? QUIZ_BANK : {};
-        return window.ACTIVE_QUIZ_BANK || window.HINDI_QUIZ_BANK || window.QUIZ_BANK || (typeof QUIZ_BANK !== 'undefined' ? QUIZ_BANK : {});
-      };
+    function StudentQuizView({ moduleNumber, moduleTitle, course, onClose, onSaveScore }) {
+      const getActiveBank = () => getActiveQuizBank(course);
 
       const [quizBank, setQuizBank] = useState(() => getActiveBank());
 
@@ -392,10 +407,11 @@
           }, 150);
           return () => clearInterval(checkTimer);
         }
-      }, [moduleNumber]);
+      }, [moduleNumber, course]);
 
       const quizQuestions = quizBank[moduleNumber] || [];
-      const sessionKey = `mastered_quiz_session_mod_${moduleNumber}`;
+      const activeCourseKey = String(course || (typeof window !== 'undefined' && window.ACTIVE_COURSE) || 'MAL TO ENG').toUpperCase().includes('HIND') ? 'hind' : 'mal';
+      const sessionKey = `mastered_quiz_session_${activeCourseKey}_mod_${moduleNumber}`;
 
       // FAIL-SAFE PERSISTENCE: Restore question index & attended answers across screen turn-off, sleep or reload
       const [userAnswers, setUserAnswers] = useState(() => {
@@ -608,11 +624,6 @@
                   <h3 className="text-base sm:text-lg font-extrabold text-slate-900 leading-snug">
                     {currentQ.id || (currentIdx + 1)}. {currentQ.question}
                   </h3>
-                  {currentQ.questionMl && (
-                    <p className="text-xs sm:text-sm text-slate-600 italic font-medium bg-amber-50/80 border border-amber-200/60 p-2.5 rounded-xl">
-                      💡 {currentQ.questionMl}
-                    </p>
-                  )}
                 </div>
 
                 {/* Options List */}
@@ -732,7 +743,6 @@
                               {isCorrect ? '✓ Correct' : '✕ Incorrect'}
                             </span>
                           </div>
-                          {q.questionMl && <p className="text-slate-600 italic">💡 {q.questionMl}</p>}
                           <div className="space-y-1 pt-1">
                             {q.options.map((opt, oIdx) => {
                               const isUserChoice = userAns === oIdx;
@@ -777,7 +787,7 @@
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {modules.map(m => {
               const modNum = m.moduleNumber;
-              const bank = (typeof window !== 'undefined' && (window.ACTIVE_QUIZ_BANK || window.HINDI_QUIZ_BANK || window.QUIZ_BANK)) || (typeof QUIZ_BANK !== 'undefined' ? QUIZ_BANK : {});
+              const bank = getActiveQuizBank();
               const quizQuestions = bank[modNum] || [];
               const modKey = `MOD-${modNum < 10 ? '0' + modNum : modNum}`;
               const modKeyShort = `MOD-${modNum}`;
@@ -817,7 +827,7 @@
                       {scoreData ? (
                         <div className="p-2.5 bg-emerald-50 border border-emerald-200 rounded-xl flex justify-between items-center text-xs font-bold text-emerald-900">
                           <span>📝 Quiz Score:</span>
-                          <span>{scoreData.score}/{scoreData.total || (quizQuestions && quizQuestions.length) || 23} ({scoreData.percentage}%)</span>
+                          <span>{scoreData.score}/{scoreData.total || (quizQuestions && quizQuestions.length) || 30} ({scoreData.percentage}%)</span>
                         </div>
                       ) : (
                         <p className="text-[11px] text-slate-500 italic">Quiz Pending (85%+ target)</p>
@@ -844,11 +854,16 @@
     }
 
     // Admin Quiz Manager Component
-    function AdminQuizManager({ modules, quizBank, onSaveModuleQuiz }) {
+    function AdminQuizManager({ modules, quizBank, onSaveModuleQuiz, course }) {
       const [selectedModNum, setSelectedModNum] = useState(1);
       const [searchQuery, setSearchQuery] = useState('');
       const [editingQuestion, setEditingQuestion] = useState(null);
       const [editingIdx, setEditingIdx] = useState(-1);
+
+      const moduleCount = (modules && modules.length) || 32;
+      useEffect(() => {
+        if (selectedModNum > moduleCount) setSelectedModNum(1);
+      }, [moduleCount, selectedModNum]);
 
       const currentQuestions = (quizBank && quizBank[selectedModNum]) || [];
 
@@ -857,7 +872,6 @@
         const query = searchQuery.toLowerCase();
         return (
           q.question.toLowerCase().includes(query) ||
-          (q.questionMl && q.questionMl.toLowerCase().includes(query)) ||
           q.options.some(opt => opt.toLowerCase().includes(query))
         );
       });
@@ -867,7 +881,6 @@
         setEditingQuestion({
           id: q ? q.id : currentQuestions.length + 1,
           question: q ? q.question : '',
-          questionMl: q ? q.questionMl : '',
           options: q ? [...q.options] : ['', '', '', ''],
           correctIndex: q ? q.correctIndex : 0
         });
@@ -901,9 +914,9 @@
           {/* Header */}
           <div className="bg-slate-900 text-white p-5 sm:p-8 rounded-2xl sm:rounded-3xl shadow-xl flex flex-col sm:flex-row justify-between sm:items-center gap-3 border-l-4 border-red-600">
             <div>
-              <span className="text-[10px] sm:text-xs font-bold text-red-400 uppercase tracking-wider">Admin Quiz Management</span>
+              <span className="text-[10px] sm:text-xs font-bold text-red-400 uppercase tracking-wider">Admin Quiz Management ({course || 'MAL TO ENG'})</span>
               <h2 className="text-xl sm:text-2xl font-extrabold mt-0.5">Edit Module Quizzes & Answer Keys</h2>
-              <p className="text-xs text-slate-300 mt-1">Add, modify, or correct questions for any of the 32 curriculum modules.</p>
+              <p className="text-xs text-slate-300 mt-1">Add, modify, or correct questions for any of the {moduleCount} curriculum modules.</p>
             </div>
             <button
               onClick={() => handleOpenEdit(null, -1)}
@@ -922,7 +935,7 @@
                 onChange={e => setSelectedModNum(Number(e.target.value))}
                 className="w-full p-3 rounded-xl border border-slate-300 font-extrabold text-slate-900 text-xs focus:border-red-500 outline-none bg-slate-50"
               >
-                {Array.from({ length: 32 }, (_, i) => i + 1).map(num => {
+                {Array.from({ length: moduleCount }, (_, i) => i + 1).map(num => {
                   const mObj = modules.find(m => m.moduleNumber === num);
                   const qCount = (quizBank && quizBank[num]) ? quizBank[num].length : 0;
                   return (
@@ -938,7 +951,7 @@
               <label className="block text-xs font-bold text-slate-700 mb-1">Search Questions</label>
               <input
                 type="text"
-                placeholder="Search question text or Malayalam..."
+                placeholder="Search question text or options..."
                 value={searchQuery}
                 onChange={e => setSearchQuery(e.target.value)}
                 className="w-full p-3 rounded-xl border border-slate-300 text-xs text-slate-900 focus:border-red-500 outline-none"
@@ -969,11 +982,6 @@
                         <div className="space-y-1">
                           <span className="px-2 py-0.5 bg-slate-100 text-slate-700 text-[10px] font-bold rounded-md font-mono">Q{q.id || (actualIdx + 1)}</span>
                           <h4 className="font-extrabold text-sm sm:text-base text-slate-900 leading-snug">{q.question}</h4>
-                          {q.questionMl && (
-                            <p className="text-xs text-slate-600 italic bg-amber-50 border border-amber-200/60 p-2 rounded-xl">
-                              💡 {q.questionMl}
-                            </p>
-                          )}
                         </div>
 
                         <div className="flex space-x-2 shrink-0">
@@ -1035,17 +1043,6 @@
                       className="w-full p-3 border rounded-xl font-semibold text-slate-900 outline-none focus:border-red-500"
                       placeholder="e.g. Which sentence is grammatically correct?"
                     ></textarea>
-                  </div>
-
-                  <div>
-                    <label className="block font-bold text-slate-800 mb-1">Malayalam Translation / Hint (Optional)</label>
-                    <input
-                      type="text"
-                      value={editingQuestion.questionMl}
-                      onChange={e => setEditingQuestion({ ...editingQuestion, questionMl: e.target.value })}
-                      className="w-full p-3 border rounded-xl text-slate-900 outline-none focus:border-red-500"
-                      placeholder="e.g. വാചകം തിരുത്തുക..."
-                    />
                   </div>
 
                   <div className="space-y-2 pt-2 border-t">
@@ -3573,15 +3570,67 @@
         return (typeof window !== 'undefined' && window.EXACT_32_MODULES) || (typeof EXACT_32_MODULES !== 'undefined' ? EXACT_32_MODULES : []);
       });
 
-      const [customQuizBank, setCustomQuizBank] = useState(() => {
-        const saved = safeStorage.getItem('mastered_custom_quiz_bank');
-        if (saved) {
-          try {
-            return JSON.parse(saved);
-          } catch(e) {}
-        }
-        return (typeof window !== 'undefined' && window.QUIZ_BANK) || (typeof QUIZ_BANK !== 'undefined' ? QUIZ_BANK : {});
-      });
+      const QUIZ_BANK_VERSION = '2026-12-14-v3';
+      const loadQuizOverrides = (storageKey) => {
+        try {
+          if (safeStorage.getItem('mastered_quiz_bank_version') !== QUIZ_BANK_VERSION) {
+            safeStorage.removeItem('mastered_custom_quiz_bank');
+            safeStorage.removeItem('mastered_custom_hindi_quiz_bank');
+            safeStorage.setItem('mastered_quiz_bank_version', QUIZ_BANK_VERSION);
+            return {};
+          }
+          const saved = safeStorage.getItem(storageKey);
+          if (saved) {
+            const parsed = JSON.parse(saved);
+            if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+              // Strip legacy questionMl fields if any existed in cached edits
+              const cleaned = {};
+              for (const k of Object.keys(parsed)) {
+                if (Array.isArray(parsed[k])) {
+                  cleaned[k] = parsed[k].map((q, idx) => ({
+                    id: q.id || (idx + 1),
+                    question: q.question,
+                    options: Array.isArray(q.options) ? q.options : [],
+                    correctIndex: typeof q.correctIndex === 'number' ? q.correctIndex : 0
+                  }));
+                }
+              }
+              return cleaned;
+            }
+          }
+        } catch(e) {}
+        return {};
+      };
+
+      const [malQuizOverrides, setMalQuizOverrides] = useState(() => loadQuizOverrides('mastered_custom_quiz_bank'));
+      const [hindQuizOverrides, setHindQuizOverrides] = useState(() => loadQuizOverrides('mastered_custom_hindi_quiz_bank'));
+      const [staticQuizTick, setStaticQuizTick] = useState(0);
+
+      useEffect(() => {
+        if (typeof window === 'undefined') return;
+        const hasMal = window.QUIZ_BANK && Object.keys(window.QUIZ_BANK).length > 0;
+        const hasHind = window.HINDI_QUIZ_BANK && Object.keys(window.HINDI_QUIZ_BANK).length > 0;
+        if (hasMal && hasHind) return;
+        const timer = setInterval(() => {
+          const malReady = window.QUIZ_BANK && Object.keys(window.QUIZ_BANK).length > 0;
+          const hindReady = window.HINDI_QUIZ_BANK && Object.keys(window.HINDI_QUIZ_BANK).length > 0;
+          if (malReady || hindReady) {
+            setStaticQuizTick(t => t + 1);
+          }
+          if (malReady && hindReady) clearInterval(timer);
+        }, 120);
+        return () => clearInterval(timer);
+      }, []);
+
+      const customQuizBank = useMemo(() => {
+        const base = (typeof window !== 'undefined' && window.QUIZ_BANK) || (typeof QUIZ_BANK !== 'undefined' ? QUIZ_BANK : {});
+        return { ...base, ...malQuizOverrides };
+      }, [malQuizOverrides, staticQuizTick]);
+
+      const customHindiQuizBank = useMemo(() => {
+        const base = (typeof window !== 'undefined' && window.HINDI_QUIZ_BANK) || (typeof HINDI_QUIZ_BANK !== 'undefined' ? HINDI_QUIZ_BANK : {});
+        return { ...base, ...hindQuizOverrides };
+      }, [hindQuizOverrides, staticQuizTick]);
 
       useEffect(() => {
         if (currentUser && currentUser.course) {
@@ -3593,6 +3642,11 @@
       }, [currentUser]);
 
       useEffect(() => {
+        if (typeof window !== 'undefined') {
+          window.ACTIVE_COURSE = selectedCourse;
+          window.ACTIVE_MAL_QUIZ_BANK = customQuizBank;
+          window.ACTIVE_HINDI_QUIZ_BANK = customHindiQuizBank;
+        }
         if (selectedCourse === 'HIND TO ENG') {
           const savedHind = safeStorage.getItem('mastered_custom_modules_hind');
           let hindMods = null;
@@ -3603,8 +3657,7 @@
             hindMods = (typeof window !== 'undefined' && window.HINDI_30_MODULES) || (typeof HINDI_30_MODULES !== 'undefined' ? HINDI_30_MODULES : []);
           }
           setModules(hindMods);
-          const hindQuizzes = (typeof window !== 'undefined' && window.HINDI_QUIZ_BANK) || (typeof HINDI_QUIZ_BANK !== 'undefined' ? HINDI_QUIZ_BANK : {});
-          window.ACTIVE_QUIZ_BANK = hindQuizzes;
+          window.ACTIVE_QUIZ_BANK = customHindiQuizBank;
         } else {
           const savedMal = safeStorage.getItem('mastered_custom_modules_mal');
           let malMods = null;
@@ -3615,26 +3668,49 @@
             malMods = (typeof window !== 'undefined' && window.EXACT_32_MODULES) || (typeof EXACT_32_MODULES !== 'undefined' ? EXACT_32_MODULES : []);
           }
           setModules(malMods);
-          const malQuizzes = (customQuizBank && Object.keys(customQuizBank).length > 0) ? customQuizBank : ((typeof window !== 'undefined' && window.QUIZ_BANK) || (typeof QUIZ_BANK !== 'undefined' ? QUIZ_BANK : {}));
-          window.ACTIVE_QUIZ_BANK = malQuizzes;
+          window.ACTIVE_QUIZ_BANK = customQuizBank;
         }
-      }, [selectedCourse, customQuizBank]);
+      }, [selectedCourse, customQuizBank, customHindiQuizBank]);
 
       useEffect(() => {
-        if (customQuizBank && Object.keys(customQuizBank).length > 0) {
-          window.QUIZ_BANK = customQuizBank;
-          safeStorage.setItem('mastered_custom_quiz_bank', JSON.stringify(customQuizBank));
+        if (malQuizOverrides && Object.keys(malQuizOverrides).length > 0) {
+          safeStorage.setItem('mastered_custom_quiz_bank', JSON.stringify(malQuizOverrides));
+        } else {
+          safeStorage.removeItem('mastered_custom_quiz_bank');
         }
-      }, [customQuizBank]);
+      }, [malQuizOverrides]);
+
+      useEffect(() => {
+        if (hindQuizOverrides && Object.keys(hindQuizOverrides).length > 0) {
+          safeStorage.setItem('mastered_custom_hindi_quiz_bank', JSON.stringify(hindQuizOverrides));
+        } else {
+          safeStorage.removeItem('mastered_custom_hindi_quiz_bank');
+        }
+      }, [hindQuizOverrides]);
 
       const handleSaveModuleQuiz = async (modNum, questions) => {
-        setCustomQuizBank(prev => {
-          const updated = { ...prev, [modNum]: questions };
-          window.QUIZ_BANK = updated;
-          return updated;
+        const sanitized = (questions || []).map((q, idx) => ({
+          id: q.id || (idx + 1),
+          question: (q.question || '').toString().trim(),
+          options: Array.isArray(q.options) ? q.options : ['', '', '', ''],
+          correctIndex: typeof q.correctIndex === 'number' ? q.correctIndex : 0
+        }));
+        const courseToSave = selectedCourse === 'HIND TO ENG' ? 'HIND TO ENG' : 'MAL TO ENG';
+        if (courseToSave === 'HIND TO ENG') {
+          setHindQuizOverrides(prev => ({ ...prev, [modNum]: sanitized }));
+        } else {
+          setMalQuizOverrides(prev => ({ ...prev, [modNum]: sanitized }));
+        }
+        const res = await callAppsScript('adminSaveQuiz', {
+          course: courseToSave,
+          moduleNumber: modNum,
+          questions: sanitized
         });
-        showToast(`✅ Saved ${questions.length} questions for Module ${modNum}!`);
-        await callAppsScript('adminSaveQuiz', { moduleNumber: modNum, questions });
+        if (res && res.success && res.moduleNumber) {
+          showToast(`✅ Saved ${sanitized.length} questions for Module ${modNum} (${courseToSave}) to database!`);
+        } else {
+          showToast(`⚠️ Saved ${sanitized.length} questions locally; check Apps Script deployment for cloud quiz sync.`);
+        }
       };
 
 
@@ -4003,7 +4079,7 @@
 
       const currentStudentProg = getCurrentStudentProgressMap();
 
-      const handleSaveQuizScore = (modNum, scoreObj) => {
+      const handleSaveQuizScore = async (modNum, scoreObj) => {
         const modKey = `MOD-${modNum < 10 ? '0' + modNum : modNum}`;
         const modKeyShort = `MOD-${modNum}`;
         const hindKey = `HIND-MOD-${modNum < 10 ? '0' + modNum : modNum}`;
@@ -4014,8 +4090,9 @@
 
         // Monotonic quiz score: never downgrade a higher score
         const existingQ = quizScores[modNum] || {};
-        const maxPct = Math.max(Number(existingQ.percentage) || 0, Number(scoreObj.percentage) || 0);
-        const bestScoreObj = (maxPct === (Number(scoreObj.percentage) || 0)) ? scoreObj : existingQ;
+        const incomingPct = Number(scoreObj.percentage) || 0;
+        const maxPct = Math.max(Number(existingQ.percentage) || 0, incomingPct);
+        const bestScoreObj = (maxPct === incomingPct) ? scoreObj : existingQ;
         quizScores[modNum] = {
           ...bestScoreObj,
           percentage: maxPct,
@@ -4035,11 +4112,12 @@
           [hindKeyShort]: updatedModData
         };
 
-        syncStudentProgressToCloud(updatedStudentProg);
         showToast(`🎉 Quiz score saved: ${scoreObj.score}/${scoreObj.total} (${scoreObj.percentage}%)!`);
-        callAppsScript('submitQuizScore', {
+        await syncStudentProgressToCloud(updatedStudentProg);
+        await callAppsScript('submitQuizScore', {
           admissionNumber: currentUser ? currentUser.admissionNumber : '',
           studentName: currentUser ? currentUser.name : '',
+          course: normalizeCourseName((currentUser && currentUser.course) || selectedCourse),
           moduleNumber: modNum,
           score: scoreObj.score,
           total: scoreObj.total,
@@ -4251,9 +4329,28 @@
         } catch(e) {}
       };
 
+      const syncQuizzesFromCloud = async () => {
+        try {
+          const qRes = await callAppsScript('getQuizzes');
+          if (qRes && qRes.success && qRes.data && !Array.isArray(qRes.data)) {
+            if (qRes.data.malayalam && typeof qRes.data.malayalam === 'object' && Object.keys(qRes.data.malayalam).length > 0) {
+              setMalQuizOverrides(qRes.data.malayalam);
+            }
+            if (qRes.data.hindi && typeof qRes.data.hindi === 'object' && Object.keys(qRes.data.hindi).length > 0) {
+              setHindQuizOverrides(qRes.data.hindi);
+            }
+          }
+        } catch(e) {}
+      };
+
+      useEffect(() => {
+        syncQuizzesFromCloud();
+      }, []);
+
       const handleManualRefresh = async () => {
         showToast('🔄 Syncing live data from Google Sheets...');
         await refreshLiveData();
+        await syncQuizzesFromCloud();
         showToast('✅ Admin Dashboard synchronized live across devices!');
       };
 
@@ -5267,6 +5364,7 @@
                   <StudentQuizView
                     moduleNumber={activeQuizModNumber}
                     moduleTitle={activeQuizModTitle}
+                    course={selectedCourse}
                     onClose={() => setActiveQuizModNumber(null)}
                     onSaveScore={handleSaveQuizScore}
                   />
@@ -6257,8 +6355,9 @@
                   {activeTab === 'admin-quizzes' && (
                     <AdminQuizManager
                       modules={modules}
-                      quizBank={customQuizBank}
+                      quizBank={selectedCourse === 'HIND TO ENG' ? customHindiQuizBank : customQuizBank}
                       onSaveModuleQuiz={handleSaveModuleQuiz}
+                      course={selectedCourse}
                     />
                   )}
 
